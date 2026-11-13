@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
 breadcrumb-title: ""
 description: Utilice el nodo SVG para importar y procesar gráficos vectoriales de SVG como texturas para crear elementos gráficos escalables.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -57,12 +57,12 @@ Puede crear el nodo desde cero o soltar un archivo de SVG en la vista de gráfic
 > Este nodo depende de un recurso externo, por lo que hay algunos puntos que deben tenerse en cuenta al trabajar con ellos:
 > 
 > * Los nodos SVG pueden devolver color o escala de grises, pero el valor predeterminado es color incluso si el recurso es un vector de escala de grises. Esto puede afectar al rendimiento y la complejidad del gráfico, así que asegúrese siempre de cambiar al [modo de color](#parameters) de escala de grises si es necesario.
-> * Al eliminar un nodo de SVG no se elimina el [recurso de SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) en el [paquete](../../../../learning-tutorials/essentials/glossary/glossary.md#package), tienes que hacerlo manualmente en el [Explorador](../../../../interface/the-explorer-window/the-explorer-window.md).
-> * Las formas de SVG se [teselan](../../../../learning-tutorials/essentials/glossary/glossary.md#tessellation) en geometría/polígonos y, a continuación, se *rasterizan* para utilizarlas en Substance como mapas de bits. La tecnología utilizada para estas operaciones no admite varias propiedades vectoriales, como contornos. Obtenga más información sobre estas limitaciones [aquí](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
+> * Al eliminar un nodo de SVG no se elimina el [recurso de SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) en el [paquete](../../../../glossary/glossary.md), tienes que hacerlo manualmente en el [Explorador](../../../../interface/the-explorer-window/the-explorer-window.md).
+> * Las formas de SVG se [teselan](../../../../glossary/glossary.md) en geometría/polígonos y, a continuación, se *rasterizan* para utilizarlas en Substance como mapas de bits. La tecnología utilizada para estas operaciones no admite varias propiedades vectoriales, como contornos. Obtenga más información sobre estas limitaciones [aquí](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
 
 >[!WARNING]
 >
-> Las formas de SVG se [teselan](../../../../learning-tutorials/essentials/glossary/glossary.md#tessellation) en geometría/polígonos y, a continuación, se *rasterizan* para utilizarlas en Substance como mapas de bits.
+> Las formas de SVG se [teselan](../../../../glossary/glossary.md) en geometría/polígonos y, a continuación, se *rasterizan* para utilizarlas en Substance como mapas de bits.
 > 
 > La tecnología utilizada para estas operaciones no admite varias propiedades vectoriales, como contornos.
 > 

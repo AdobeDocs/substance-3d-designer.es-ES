@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
 breadcrumb-title: ""
 description: Descubra cómo funciona la herencia en Substance que componen gráficos para crear jerarquías y variaciones de gráficos reutilizables.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Herencia en gráficos de Substance
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1681'
 ht-degree: 0%
@@ -128,7 +128,7 @@ El elemento principal de un gráfico es el *contexto* en el que existe:
 >[!WARNING]
 >
 > La asociación se *aplica tal cual* al publicar un paquete en archivos de recursos de Substance 3D (SBSAR). Esto significa que si se establece cualquier parámetro en el método de herencia *Absolute*, se *bloqueará* ese parámetro con su valor actual en el activo publicado.\
-> Si bien esto es deseable para [nodos Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) o [propósitos de optimización](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md), por ejemplo, *recomendamos encarecidamente* el uso de métodos de herencia *Relativo a...* al trabajar en gráficos de Substance, a menos que haya un *propósito claro y deliberado* al hacer lo contrario.
+> Si bien esto es deseable para [nodos Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) o [propósitos de optimización](../../best-practices/performance-optimization/performance-optimization-guidelines.md), por ejemplo, *recomendamos encarecidamente* el uso de métodos de herencia *Relativo a...* al trabajar en gráficos de Substance, a menos que haya un *propósito claro y deliberado* al hacer lo contrario.
 
 ### EDICIÓN EN CONTEXTO
 

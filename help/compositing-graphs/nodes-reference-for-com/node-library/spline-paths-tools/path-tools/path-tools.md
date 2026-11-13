@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools.html"
 breadcrumb-title: ""
 description: Acceda a todos los nodos de la herramienta Trazado para crear, manipular y convertir trazados en los gráficos de Substance.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Herramientas de trazado
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '135'
 ht-degree: 1%
@@ -26,7 +26,7 @@ Echa un vistazo a este tutorial para empezar:
 
 >[!TIP]
 >
-> Se recomienda obtener información sobre [cómo trabajar con Path y Herramientas de spline](../../../../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) para aprovechar al máximo el conjunto de herramientas.
+> Se recomienda obtener información sobre [cómo trabajar con Path y Herramientas de spline](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) para aprovechar al máximo el conjunto de herramientas.
 > 
 > Para usuarios avanzados, la [Especificación de formato de trazados](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md) explica cómo se codifican los datos de los trazados en imágenes en color y proporciona sugerencias para manipular estos datos directamente.
 

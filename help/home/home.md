@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Aprende a usar Substance 3D Designer para crear materiales, texturas y recursos 3D procedimientos con flujos de trabajo basados en nodos.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Guía del usuario de Substance 3D Designer
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '650'
 ht-degree: 89%
@@ -22,7 +22,7 @@ ht-degree: 89%
 
 [Substance 3D Designer](https://www.adobe.com/es/products/substance3d-designer.html) es un software de creación de materiales. Permite utilizar un gráfico de nodos para generar texturas a partir de patrones y sonidos procedimientos, así como manipular mapas de bits.
 
-¿Una palabra o concepto usado en Designer no le resulta familiar? Vaya a nuestro [glosario](../learning-tutorials/essentials/glossary/glossary.md) para obtener más información.
+¿Una palabra o concepto usado en Designer no le resulta familiar? Vaya a nuestro [glosario](../glossary/glossary.md) para obtener más información.
 
 Si tiene alguna pregunta que no se responda en este manual, no dude en preguntar en nuestro [foro de soporte de la comunidad](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer). También puede descargar nuestra [guía de renderizado basado en física](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1) (PBR) si desea obtener más información sobre la PBR.
 
@@ -66,7 +66,7 @@ Si tiene alguna pregunta que no se responda en este manual, no dude en preguntar
 
 ## Gráficos de Substance
 
-* [Conceptos clave de gráficos de Substance](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+* [Conceptos clave de gráficos de Substance](../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
 * [Creación de un gráfico de Substance](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
 * [Exposición de un parámetro](../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)
 * [Parámetros de gráficos](../compositing-graphs/graph-parameters/graph-parameters.md)

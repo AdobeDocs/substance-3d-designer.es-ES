@@ -1,7 +1,7 @@
 ---
 title: Establecer material
 description: Establezca el color base, la rugosidad y la metalidad del material de una escena de SDF.
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '111'
 ht-degree: 5%
@@ -32,7 +32,7 @@ Estos valores se pueden recuperar para todas las formas SDF salpicadas en los re
 
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
 
 ## Entradas
 

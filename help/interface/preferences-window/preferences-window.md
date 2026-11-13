@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: Acceda a la ventana Preferencias de Substance 3D Designer para personalizar la configuración y el comportamiento de la aplicación.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Preferencias
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1973'
 ht-degree: 1%
@@ -76,7 +76,7 @@ Puede establecer el tamaño máximo de caché asignado a las miniaturas y las im
 | <b>Presupuesto de memoria</b>  *Valor predeterminado: Automático* | Esta asignación se calcula automáticamente a aproximadamente el 75% del total del grupo de memoria del sistema. Para establecer este valor manualmente, seleccione la opción &#39;*Custom*&#39; y establezca un valor en el campo de entrada adyacente. |
 
 Tenga en cuenta que escribir en el disco es *órdenes de magnitud más lento* que escribir en la memoria del sistema. Por lo tanto, el tiempo de procesamiento del gráfico *aumentará exponencialmente*, ya que los datos desbordados deben escribirse en la carpeta temporal.\
-Para evitar que esto suceda, recomendamos consultar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Directrices de optimización del rendimiento](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
+Para evitar que esto suceda, recomendamos consultar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Directrices de optimización del rendimiento](../../best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
 
 #### Programador de trabajos
 
@@ -125,7 +125,7 @@ Tenga en cuenta que los guardados automáticos deben abrirse *después de moverl
 
 >[!NOTE]
 >
-> Recomendamos examinar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Performance Optimization Guidelines](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
+> Recomendamos examinar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Performance Optimization Guidelines](../../best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
 
 ## Proyectos
 
@@ -189,7 +189,7 @@ Consulte la página [Configuración de proyectos](../../interface/preferences-wi
 
 |  |  |
 | --- | --- |
-| <b>Trazado de rayos de GPU</b>  *Valor predeterminado: Comprobado* | Si se marca, el trazado de rayos se realizará en la GPU para [bakeres compatibles](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/features/gpu-raytracing).   Los siguientes backends de Trazado de rayos de GPU serán los predeterminados según la arquitectura de GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing y más reciente</li> <li data-preserve-html="true"><i>Optix</i>: Pascal y Maxwell</li> </ul>  **Nota:** Encontrarás más información sobre bakeres impulsados por GPU en la sección [Trazado de rayos de GPU](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/features/gpu-raytracing) de la documentación de [Substance Bakers](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/home).  **Sugerencia:** Puede usar los siguientes *argumentos de línea de comandos* al iniciar la aplicación para *forzar* el uso de un motor de Trazado de rayos de GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>: force-optix</code> : forzar el uso de Optix en Nvidia Turing o en GPU más nuevas</li> <li data-preserve-html="true"><code>: force-dxr</code> : forzar el uso de DXR en las GPU Nvidia Pascal</li> </ul> |
+| <b>Trazado de rayos de GPU</b>  *Valor predeterminado: Comprobado* | Si se marca, el trazado de rayos se realizará en la GPU para [bakeres compatibles](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing).   Los siguientes backends de Trazado de rayos de GPU serán los predeterminados según la arquitectura de GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing y más reciente</li> <li data-preserve-html="true"><i>Optix</i>: Pascal y Maxwell</li> </ul>  **Nota:** Encontrarás más información sobre bakeres impulsados por GPU en la sección [Trazado de rayos de GPU](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) de la documentación de [Substance Bakers](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home).  **Sugerencia:** Puede usar los siguientes *argumentos de línea de comandos* al iniciar la aplicación para *forzar* el uso de un motor de Trazado de rayos de GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>: force-optix</code> : forzar el uso de Optix en Nvidia Turing o en GPU más nuevas</li> <li data-preserve-html="true"><code>: force-dxr</code> : forzar el uso de DXR en las GPU Nvidia Pascal</li> </ul> |
 
 ## Biblioteca
 

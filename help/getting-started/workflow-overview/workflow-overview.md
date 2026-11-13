@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/getting-started/workflow-overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/workflow-overview.html"
 breadcrumb-title: ""
 description: Descubre el flujo de trabajo esencial para crear materiales procedimientos en Substance 3D Designer de principio a fin.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Descripción general del flujo de trabajo
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%
@@ -46,7 +46,7 @@ Para obtener más información sobre las instancias de gráficos, hay una [secci
 Cualquier nodo de la cadena de operaciones tendrá algún tipo de control: botones, reguladores, ajustes que puede modificar para influir en el resultado final.\
 Si crea un subgráfico o desea exportar el archivo de Substance a otra aplicación, puede crear su propio &quot;panel de control&quot; para los , lo que permite a otros usuarios modificarlos con un panel de control totalmente exclusivo.
 
-Obtén información sobre el concepto general de los parámetros personalizados [aquí](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md), o usa más información en profundidad y [empieza a exponer los parámetros](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
+Obtén información sobre el concepto general de los parámetros personalizados [aquí](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md), o usa más información en profundidad y [empieza a exponer los parámetros](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
 
 ## Tipos de gráficos
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versión 16.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '2246'
 ht-degree: 0%
@@ -115,7 +115,7 @@ Una vez más, los usuarios avanzados pueden configurar *asignaciones de textura 
             <p>La <b>muestra de material</a> de <a href="../../compositing-graphs/creating-compositing-gra/material-samples/material-samples.md">Rusty bolt</b> está disponible para saltar la familia de nodos Shape splatter v2 y sus características.</p><p>El gráfico se organiza y se anota para guiarle a través de su estructura, configuración de nodos y técnicas.</p><p>También es <i>totalmente editable</i>, por lo que se puede usar como espacio aislado para obtener una comprensión más práctica del conjunto de herramientas de Shape splatter v2. Puedes crear tantos gráficos de muestra como quieras, así que siéntete libre de jugar.</p>
         </td>
         <td style="border: none; width: 20%; vertical-align: top; text-align: right">
-            <img src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Función de marco delimitador del nodo del visor 3D, para Funciones SDF." />
+            <img src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Función de marco delimitador del nodo del visor 3D, para Funciones SDF." />
         </td>
     </tr>
 </table>
@@ -144,9 +144,9 @@ Las Funciones SDF incluyen una [nueva familia de nodos](../../function-graphs/no
 
 >[!INFO]
 > 
-> Vaya a la página [Trabajando con Funciones SDF](../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md) para empezar a trabajar con estos nodos.
+> Vaya a la página [Trabajando con Funciones SDF](../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md) para empezar a trabajar con estos nodos.
 
-<img style="display: block; margin: auto" src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="nodos de Función SDF" />
+<img style="display: block; margin: auto" src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="nodos de Función SDF" />
 
 Los nodos livianos con iconos claros y legibles hacen que la creación de Funciones SDF 3D sea más fácil de lo que crees, especialmente con esta próxima adición al conjunto de herramientas...
 

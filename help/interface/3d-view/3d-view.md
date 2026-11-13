@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/3d-view.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view.html"
 breadcrumb-title: ""
 description: Utilice la vista 3D de Substance 3D Designer para previsualizar materiales en objetos 3D y probar las condiciones de iluminación.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Vista 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '3549'
 ht-degree: 1%
@@ -157,13 +157,13 @@ Puede ver cualquier resultado de gráfico individual expandiendo el recurso de g
 Designer ofrece una docena de mallas preestablecidas. Estas mallas tienen coordenadas UV uniformes y utilizables y sirven para la mayoría de los escenarios de texturas de mosaico. También es posible importar y ver sus propias mallas 3D.\
 Elija cualquiera de las mallas predeterminadas en el menú desplegable <b>Escena</b> de la barra superior.
 
-Para escenas 3D personalizadas, vaya a la sección [Trabajar con escenas 3D](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md).
+Para escenas 3D personalizadas, vaya a la sección [Trabajar con escenas 3D](../../working-with-3d-scenes/working-with-3d-scenes.md).
 
 ![Cambio de propiedades de material](3d-view.resources/3d-materials.gif "Cambio de propiedades de material")
 
 ## Cambiar las propiedades del sombreador
 
-Hay varios [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#shader) diferentes disponibles de forma predeterminada en Designer, y cada sombreador tiene opciones que van más allá de los canales de textura. Se pueden configurar individualmente.
+Hay varios [sombreadores](../../glossary/glossary.md) diferentes disponibles de forma predeterminada en Designer, y cada sombreador tiene opciones que van más allá de los canales de textura. Se pueden configurar individualmente.
 
 Tenga en cuenta que los sombreadores son diferentes en los [procesadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) de Designer y que solo se conservarán los ajustes marcados con una etiqueta &quot;Común&quot; al cambiar de procesador.
 
@@ -187,7 +187,7 @@ Los sombreadores se pueden restablecer mediante las acciones &quot;Restablecer m
 
 ## Exportar escena
 
-Obtenga información sobre la exportación de escenas 3D en [esta página](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Obtenga información sobre la exportación de escenas 3D en [esta página](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 ### Exportar malla teselada (solo procesador OpenGL)
 
@@ -220,7 +220,7 @@ Para exportar la malla de Vista 3D, vaya a <b>Escena > Exportar malla teselada..
 >
 > **TDR (solo Windows)**
 > 
-> Esta característica requiere que <b>Detección y recuperación de tiempo de espera (TDR)</b> coincida con los valores recomendados en [esta página](https://experienceleague.adobe.com/es/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) de nuestra documentación, como se indica en [Requisitos técnicos](../../getting-started/system-requirements/system-requirements.md) de Designer.
+> Esta característica requiere que <b>Detección y recuperación de tiempo de espera (TDR)</b> coincida con los valores recomendados en [esta página](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) de nuestra documentación, como se indica en [Requisitos técnicos](../../getting-started/system-requirements/system-requirements.md) de Designer.
 
 ## Barra de menús
 
@@ -269,18 +269,18 @@ El menú <b>Escena</b> trata de la geometría (recurso 3D) mostrada y de los est
 
 <b>Crear recurso 3D a partir de la escena actual...:</b> Crea un nuevo [recurso de escena 3D](../../resources/3d-scene-resource/3d-scene-resource.md) en un paquete a partir de la escena actual.
 
-<b>Cargar archivo de estado...: </b>Carga un [archivo de estado de escena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). No reemplaza la malla 3D, solo carga la configuración del procesador 3D, la cámara y las luces.
+<b>Cargar archivo de estado...: </b>Carga un [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). No reemplaza la malla 3D, solo carga la configuración del procesador 3D, la cámara y las luces.
 
-<b>Cargar archivo de estado con malla...:</b> Carga un [archivo de estado de escena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). Carga la configuración del procesador 3D, la cámara y las luces, junto con sus referencias de la escena 3D. .
+<b>Cargar archivo de estado con malla...:</b> Carga un [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). Carga la configuración del procesador 3D, la cámara y las luces, junto con sus referencias de la escena 3D. .
 
-<b>Guardar archivo de estado...: </b>Guarda el estado actual de la vista 3D en un [archivo de estado de escena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
+<b>Guardar archivo de estado...: </b>Guarda el estado actual de la vista 3D en un [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
 
-<b>Guardar el estado actual como predeterminado: </b>Establezca el estado actual de la vista 3D como [archivo de estado de escena](../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) que se usará de forma predeterminada al crear nuevas vistas 3D. Este archivo se carga cada vez que se restablece o se inicializa la vista 3D y se puede establecer en [Configuración del proyecto](../../interface/preferences-window/project-settings/project-settings.md).
+<b>Guardar el estado actual como predeterminado: </b>Establezca el estado actual de la vista 3D como [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) que se usará de forma predeterminada al crear nuevas vistas 3D. Este archivo se carga cada vez que se restablece o se inicializa la vista 3D y se puede establecer en [Configuración del proyecto](../../interface/preferences-window/project-settings/project-settings.md).
 
-<b>Exportar escena:</b> *(Solo procesadores de rasterizado/Trazador de ruta de GPU)* Exporta la escena actual como una [escena alisada](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), donde solo se escribe la escena resultante y se pierden todas las referencias a la escena original. El contenido de la escena exportada depende de las funciones admitidas por el formato de exportación seleccionado.\
+<b>Exportar escena:</b> *(Solo procesadores de rasterizado/Trazador de ruta de GPU)* Exporta la escena actual como una [escena alisada](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), donde solo se escribe la escena resultante y se pierden todas las referencias a la escena original. El contenido de la escena exportada depende de las funciones admitidas por el formato de exportación seleccionado.\
 Formatos disponibles: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>Exportar escena con capas:</b> *(Solo procesadores rasterizer/Trazador de ruta de GPU)*Exporta la escena actual como una [escena con capas](../../learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), en la que todas las ediciones realizadas en la escena original se guardan en archivos independientes en un flujo de trabajo no destructivo. Solo está disponible para formatos de archivo USD.\
+<b>Exportar escena con capas:</b> *(Solo procesadores rasterizer/Trazador de ruta de GPU)*Exporta la escena actual como una [escena con capas](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), en la que todas las ediciones realizadas en la escena original se guardan en archivos independientes en un flujo de trabajo no destructivo. Solo está disponible para formatos de archivo USD.\
 Los formatos disponibles son: USDC, USD, USDA.
 
 <b>Exportar geometría teselada:</b> *(Solo procesador OpenGL)* Exporta la escena actual con teselación como geometría RAW, consulte la sección Exportar escena.
@@ -300,19 +300,19 @@ El menú &quot;Materiales&quot; muestra una lista de todos los materiales asigna
 
 <b>Editar</b>: edita la configuración del material actual en la ventana Propiedades.
 
-<b>Lista de sombreadores</b>: todos los [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#shader) disponibles para el [procesador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) actual.
+<b>Lista de sombreadores</b>: todos los [sombreadores](../../glossary/glossary.md) disponibles para el [procesador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) actual.
 
 <b>Cargar definición...: </b>(solo procesador OpenGL) Permite cargar su propio sombreador [GLSLFX personalizado.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) El sombreador se añade a la lista anterior.
 
-<b>Restablecer parámetros comunes:</b> Restablece todos los parámetros comunes entre los sombreadores. Por ejemplo, al cambiar entre los procesadores Rasterizer/Trazador de ruta de GPU y OpenGL, se transfieren varios valores de parámetro del [Adobe Standard Material](https://experienceleague.adobe.com/es/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
+<b>Restablecer parámetros comunes:</b> Restablece todos los parámetros comunes entre los sombreadores. Por ejemplo, al cambiar entre los procesadores Rasterizer/Trazador de ruta de GPU y OpenGL, se transfieren varios valores de parámetro del [Adobe Standard Material](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
 
 <b>Cambiar nombre:</b> Cambie la etiqueta de este material.
 
 <b>Restablecer material:</b> Restablece todos los parámetros de sombreador a sus valores predeterminados. Si las texturas están conectadas a cualquiera de los muestreadores del sombreador, se desconectan.
 
-<b>Restablecer el material al estado de escena: </b>*(solo procesadores de rasterizado/Trazador de ruta de GPU)* Restablece todas las propiedades de [materiales modificados](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) a sus valores originales de la escena, incluidas las texturas originales si las hubiera.
+<b>Restablecer el material al estado de escena: </b>*(solo procesadores de rasterizado/Trazador de ruta de GPU)* Restablece todas las propiedades de [materiales modificados](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) a sus valores originales de la escena, incluidas las texturas originales si las hubiera.
 
-<b>Agregar: </b>Agrega un nuevo material a la lista. No se usa de forma predeterminada y puede estar [conectado a un material de escena](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) mediante el [explorador de escenas](../../interface/3d-view/scene-browser/scene-browser.md).
+<b>Agregar: </b>Agrega un nuevo material a la lista. No se usa de forma predeterminada y puede estar [conectado a un material de escena](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) mediante el [explorador de escenas](../../interface/3d-view/scene-browser/scene-browser.md).
 
 +++
 
