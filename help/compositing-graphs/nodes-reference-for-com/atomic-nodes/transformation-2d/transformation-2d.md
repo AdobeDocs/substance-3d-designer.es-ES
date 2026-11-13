@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Transformación 2D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 5%
@@ -47,7 +47,7 @@ Es bastante similar a Transformar (Ctrl-T) en Photoshop o a usar el manipulador 
 
 Este es un nodo extremadamente útil y ampliamente aplicado, que permite aumentar el mosaico, eliminar el mosaico, colocar una imagen en una posición específica, estirar o aplastar una entrada, etc.
 
-Sin embargo, no puede ser una coincidencia perfecta para ciertas aplicaciones, por lo que los siguientes nodos pueden ser de interés: [Transformación segura](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/safe-transform/safe-transform.md), [Transformación no cuadrada](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/non-square-transform/non-square-transform.md), [Transformación cuádruple](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/quad-transform/quad-transform.md) y [Transformación trapezoide](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/trapezoid-transform/trapezoid-transform.md).
+Sin embargo, no puede ser una coincidencia perfecta para ciertas aplicaciones, por lo que los siguientes nodos pueden ser de interés: [Transformo seguro](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/safe-transform/safe-transform.md), [Transformo no cuadrado](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/non-square-transform/non-square-transform.md), [Transformo cuádruple](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/quad-transform/quad-transform.md) y [Transformo trapezoide](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/trapezoid-transform/trapezoid-transform.md).
 
 
 >[!TIP]
@@ -67,18 +67,18 @@ Sin embargo, no puede ser una coincidencia perfecta para ciertas aplicaciones, p
 
 |  |  |
 | --- | --- |
-| <b>Matriz de transformación</b> *Float4* | Abra el transformar matriz subyacente para la edición directa. Permite cambiar la rotación y la escala. También se puede ajustar mediante el gizmo en la vista 2D.   Advertencia: no se correlacionan directamente con la vista y son ajustes relativos que se pueden aplicar por pasos. |
-| <b>Desplazamiento</b> *Float2* | Define el desplazamiento 2D de la imagen. Permite cambiar la posición o el desplazamiento También se puede ajustar mediante el gizmo en la vista 2D.   Se relaciona directamente con la salida de la vista 2D. |
+| <b>Matriz de transformación</b> *Flotante4* | Abra el transformar matriz subyacente para la edición directa. Permite cambiar la rotación y la escala. También se puede ajustar a través del gizmo de la Vista 2D.   Advertencia: no se correlacionan directamente con la vista y son ajustes relativos que se pueden aplicar por pasos. |
+| <b>Desplazamiento</b> *Flotante2* | Define el desplazamiento 2D de la imagen. Permite cambiar la posición o el desplazamiento También se puede ajustar mediante el gizmo en el Vista 2D.   Se relaciona directamente con la salida de Vista 2D. |
 | <b>Modo Mipmap</b> *Entero* | Permite cambiar a un nivel manual [mipmap](../../../../glossary/glossary.md), que reduce los artefactos de una imagen mediante el filtrado de texturas. |
 | <b>Nivel de mapa MIP</b> *Entero* | Establece el nivel [mipmap](../../../../glossary/glossary.md) que se va a usar.     *Disponible cuando &#39;Mipmap mode&#39; está establecido en &#39;Manual&#39;* |
-| <b>Color mate</b> *Float4* | El color utilizado como fondo cuando el mosaico de la transformación está desactivado. Es decir, establece el color utilizado cuando la entrada transformada no cubre un área de la salida.   Se puede hacer transparente si se trabaja en color RGBA. |
+| <b>Color mate</b> *Flotante4* | El color utilizado como fondo cuando el mosaico de la transformación está desactivado. Es decir, establece el color utilizado cuando la entrada transformada no cubre un área de la salida.   Se puede hacer transparente si se trabaja en color RGBA. |
 | <b>Filtrado</b> *Entero* | Define el método de disminución de resolución utilizado. No funciona particularmente bien con la reducción del Nivel de mapa MIP. |
 
 ## Conectores de entrada
 
 |  |  |
 | --- | --- |
-| <b>Entrada</b> *Escala de grises/Color* PRINCIPAL | La imagen que se va a transformar. |
+| <b>Entrada</b> *Escala de grises/Color* PRINCIPAL | Imagen que se va a transformar. |
 
 
 ## Ejemplos

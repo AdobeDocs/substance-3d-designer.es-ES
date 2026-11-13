@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Problemas de Vista 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1723'
 ht-degree: 0%
@@ -112,7 +112,7 @@ Puede seguir utilizando el procesador OpenGL de forma predeterminada, utilizando
 4. Establezca la opción &quot;Procesador predeterminado&quot; en &quot;OpenGL (obsoleto)&quot;.
 5. Haga clic en Aceptar para validar los cambios
 
-Ahora, toda la nueva vista 3D utilizará el procesador OpenGL de forma predeterminada, lo que le permitirá seguir trabajando como antes.
+Ahora, todas las Vista 3D nuevas utilizarán el procesador OpenGL de forma predeterminada, lo que le permitirá seguir trabajando como antes.
 
 >[!NOTE]
 >
@@ -213,7 +213,7 @@ Después de actualizar Designer a la versión 15.0.0, no puedo encontrar el par�
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 
-Al utilizar los nuevos procesadores (rasterizador y Trazador de ruta de GPU), el &quot;factor de teselación&quot; se encuentra en las propiedades de estos procesadores. En la vista 3D, vaya a <b>Procesador > Editar configuración</b>. La propiedad se mostrará en el conjunto acoplado Propiedades.
+Al utilizar los nuevos procesadores (rasterizador y Trazador de ruta de GPU), el &quot;factor de teselación&quot; se encuentra en las propiedades de estos procesadores. En la Vista 3D, vaya a <b>Procesador > Editar configuración</b>. La propiedad se mostrará en el conjunto acoplado Propiedades.
 
 >[!NOTE]
 >
@@ -244,11 +244,11 @@ Para escenas exportadas a formatos USD hace un tiempo: Vuelva a exportar la esce
 
 Cuando [se reemplaza un material](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), Designer procesa la malla y calcula los datos que faltan en relación con sus normales, tangentes y binormales. Si la escala y el sesgo predeterminados de Designer coinciden con los requeridos para la malla, la malla se verá correcta cuando se reemplace.
 
-## Bloqueo al iniciar la vista 3D
+## Bloqueo al iniciar la Vista 3D
 
 ![(error)](3d-view-issues.resources/error.svg) **Problema**
 
-Designer se bloquea al iniciar la vista 3D, al crear un proyecto, cargar un proyecto o iniciar manualmente una vista 3D.
+Designer crea bloqueos en el momento de iniciar el Vista 3D, al crear un proyecto, al cargar un proyecto o al iniciar manualmente un Vista 3D.
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 

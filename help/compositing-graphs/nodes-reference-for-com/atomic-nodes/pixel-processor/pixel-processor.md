@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Procesador de píxeles
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 1%
@@ -70,7 +70,7 @@ Para cualquiera que esté acostumbrado a crear funciones de [sombreador](../../.
 |  |  |
 | --- | --- |
 | <b>Modo de color</b> *Booleano* | Alterna entre una imagen de salida en escala de grises y en color. |
-| <b>Función por píxel</b> *Float/Float4* | [Gráfico de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) por píxel en la imagen de salida.   Use el nodo [Get Flotante2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) establecido en la variable <b>$pos</b> para tener acceso a la posición [normalizada](../../../../glossary/glossary.md) del píxel actual. |
+| <b>Función por píxel</b> *Flotante/Flotante4* | [Gráfico de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) por píxel en la imagen de salida.   Use el nodo [Get Flotante2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) establecido en la variable <b>$pos</b> para tener acceso a la posición [normalizada](../../../../glossary/glossary.md) del píxel actual. |
 
 ## Conectores de entrada
 

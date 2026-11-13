@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/function-graphs/sample-function-graphs.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Explora ejemplos de gráficos de funciones en Substance 3D Designer para aprender técnicas avanzadas y prácticas recomendadas.
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Sample function graphs
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Gráficos de funciones de muestra
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '102'
 ht-degree: 5%
-
 ---
-
 
 # Gráficos de funciones de muestra
 

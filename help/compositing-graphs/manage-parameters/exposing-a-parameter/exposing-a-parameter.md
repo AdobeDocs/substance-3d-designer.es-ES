@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Aprenda a exponer parámetros en gráficos de composición de Substance 3D Designer para hacer que los materiales sean personalizables y reutilizables.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exposing a parameter
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Exposición de un parámetro
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 69056338cc47db71e0754c72495d33a2a3c36dea
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 4%
-
 ---
-
 
 # Exposición de un parámetro
 
@@ -91,9 +89,9 @@ Al exponer un parámetro, este método será un poco más lento que el anterior.
 1. Elija <b>Parámetros de exposición por lotes...</b> en el menú desplegable
 1. Aparece el cuadro de diálogo <b>Exposición por lotes</b>, que le permite personalizar la exposición de todos los <b>parámetros específicos</b> de un nodo
 1. Use <b>Todos</b>, <b>Ninguno</b> o casillas de verificación específicas para decidir qué parámetros exponer
-1. Haga clic en un nombre de parámetro en la columna <b>Identificador de entrada de gráfico</b> de la lista para cambiar su nombre.
+1. Haga clic en un nombre de parámetro en la columna <b>identificador de entrada de gráficos</b> de la lista para cambiar su nombre.
 1. Haga clic en un <b>nombre de grupo</b> en la columna <b>Grupo de entrada de gráficos</b> de la lista para agregar un (sub)grupo para un parámetro específico
-1. Use los cuadros de entrada de tipo <b>Graph input identifier</b> y <b>Graph input group</b> de la parte inferior para agregar prefijos, sufijos y grupos de entrada a todos los parámetros expuestos a la vez. Todos estos valores se aplican sobre la configuración por parámetro.
+1. Use los cuadros de tipo <b>identificador de entrada de gráficos</b> y <b>Grupo de entrada de gráficos</b> de la parte inferior para agregar prefijos, sufijos y grupos de entrada a todos los parámetros expuestos a la vez. Todos estos valores se aplican sobre la configuración por parámetro.
 1. Haga clic en <b>Aceptar</b> para confirmar y mostrar todos los parámetros seleccionados. Los nombres de los parámetros ahora muestran *blue* para confirmar que se exponen los parámetros, así como un botón ![](exposing-a-parameter.resources/image2020-9-17-15-35-46.png) <b>Editar función</b>.
 
 ## Limitaciones
@@ -146,7 +144,7 @@ Todos los parámetros expuestos se muestran en la ficha Parámetros de entrada. 
 1. <b>Predeterminado</b>: Valor predeterminado en el que comienza el parámetro. Este es también el valor utilizado en el gráfico al previsualizar nodos. Trate de utilizar un valor fácil y utilizable aquí, evitar casos extremos.
 1. <b>Mín.</b>: valor mínimo para la IU.
 1. <b>Máx.</b>: valor máximo para la IU.
-1. <b>Abrazadera</b>: Establezca si Mín y Máx son límites suaves o estrictos (permita al usuario superar los límites).
+1. <b>Ajustar</b>: Establezca si Mín y Máx son límites suaves o estrictos (permita al usuario superar los límites).
 1. <b>Paso</b>:Set la precisión o granularidad del valor.
 1. <b>Datos del usuario</b>: datos del usuario personalizados, disponibles para cualquier propósito.
 1. <b>Visible si</b>: sistema de expresión especial para mostrar u ocultar parámetros en función de condiciones externas. Consulte [Visible si: controlar la visibilidad de entradas, salidas y parámetros](../../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md)

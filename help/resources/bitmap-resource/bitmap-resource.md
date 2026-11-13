@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/resources/bitmap-resource.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Aprenda a importar, crear y utilizar recursos de mapa de bits en Substance 3D Designer para la creación de materiales basados en texturas.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Recurso de mapa de bits
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4f8830fa9ab6012f0a7ba5054eb171b151c44874
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '648'
 ht-degree: 2%
-
 ---
-
 
 # Recurso de mapa de bits
 
@@ -24,7 +22,7 @@ Un recurso de mapa de bits es un recurso de un paquete de Substance. Es diferent
 
 Los mapas de bits son algunos de los recursos no gráficos más comunes de Substance 3D Designer, y su uso suele clasificarse en una de las siguientes categorías:
 
-* Un mapa con bake, ya sea [interiormente por Designer](../../bakers/bakers.md) o externamente por otra aplicación.
+* Un mapa con bake, [hecho un bake internamente por Designer](../../bakers/bakers.md) o externamente por otra aplicación.
 * Una textura auxiliar, como un patrón, mapa de suciedades o pegatina.
 * Una simple máscara de escala de grises para fusionar, ya sea creada internamente usando [el nodo de mapa de bits](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) o con una aplicación externa.
 
@@ -32,11 +30,11 @@ Los mapas de bits son algunos de los recursos no gráficos más comunes de Subst
 
 Los mapas de bits suelen ser el recurso más grande con el que Designer trata. Es por eso que es bueno que entiendas cómo maneja Designer estos archivos con sus dos tipos de archivo principales.
 
-### En archivos Substance 3D (SBS)
+### En archivos de Substance 3D (SBS)
 
-La forma en que se almacenan los mapas de bits en SBS depende de si los [vincula o los importa, asegúrese de que está familiarizado con el concepto primero.](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md) Los mapas de bits importados se pueden editar con las [herramientas de pintura de mapas de bits](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md).
+El modo en que se almacenan los mapas de bits en SBS depende de si los [vincula o los importa, asegúrese de que está familiarizado con el concepto primero.](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md) Los mapas de bits importados se pueden editar con las [herramientas de pintura de mapas de bits](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md).
 
-A diferencia de los recursos de SVG (gráficos vectoriales), los mapas de bits siempre se almacenan externamente, incluso cuando se crean como un nuevo recurso o se importan. En el caso de los paquetes de Substance nuevos, se guardan en la memoria hasta que se guarda el archivo .SBS en el disco. Una vez guardados en el disco, los mapas de bits se almacenan en una carpeta */resources* junto al archivo SBS.
+A diferencia de los recursos de SVG (Gráficos vectoriales), los mapas de bits siempre se almacenan externamente, incluso cuando se crean como un nuevo recurso o se importan. En el caso de los paquetes de Substance nuevos, se guardan en la memoria hasta que se guarda el archivo .SBS en el disco. Una vez guardados en el disco, los mapas de bits se almacenan en una carpeta */resources* junto al archivo SBS.
 
 ### En Substance 3D Assets (SBSAR)
 
@@ -46,7 +44,7 @@ En [archivos SBSAR](../../compositing-graphs/publishing-asset-files/publishing-s
 
 Substance 3D Designer puede editar y reorganizar fácilmente los datos de mapas de bits, pero es mejor tener en cuenta lo siguiente:
 
-* Establece tus resoluciones para que sean compatibles con power of 2, lo que significa que debes seguir un tamaño de textura estándar en tiempo real como <b>256, 512, 1024, 2048,</b>, etc. Designer reajustará las texturas fuera de este rango para ajustarlas a la resolución que más se aproxime. Tenga en cuenta que no tienen que estar en proporciones cuadradas.
+* Define tus resoluciones para que sean compatibles con power of 2, lo que significa que debes cumplir con el tamaño de textura estándar en tiempo real, como <b>256, 512, 1024, 2048,</b>, etc. Designer reajustará las texturas fuera de este intervalo a la resolución coincidente más cercana. Tenga en cuenta que no tienen que estar en proporciones cuadradas.
 * Se admiten muchos tipos de archivo, pero elija el que mejor se adapte a su caso. Los tipos de archivo <b>sin pérdida de compresión o incluso sin comprimir</b>, como PNG o TGA, ofrecen mejor calidad que JPG DDS o el .
 * Asegúrate de <b>configurar el modo de color correctamente</b>, dependiendo de si necesitas color, escala de grises o un canal alfa.
 

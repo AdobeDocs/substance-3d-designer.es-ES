@@ -1,13 +1,11 @@
 ---
 title: Simetría
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Operador > Simetría
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '182'
 ht-degree: 2%
-
 ---
-
 
 # Simetría
 
@@ -40,8 +38,8 @@ Voltea y duplica una forma SDF en un plano simétrico y, a continuación, devuel
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Flotador* | Forma SDF de entrada. |
-| <b>Posición de plano de espejo</b> *Float3* | La posición espacial mundial del centro del plano especular.<br>Todos los planos espejo comparten esta posición si la simetría se aplica en varios ejes.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
+| <b>SDF</b> *Flotante* | Forma SDF de entrada. |
+| <b>Posición de plano de espejo</b> *Flotante3* | La posición espacial mundial del centro del plano especular.<br>Todos los planos espejo comparten esta posición si la simetría se aplica en varios ejes.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
 | <b>Eje de simetría</b> *Entero3* | Establece los ejes de simetría deseados.<br><br>Por ejemplo, (1, 0, 0) aplicará la simetría en el eje X.<br><br><i>Valor predeterminado: (1, 0, 0)</i> |
 | <b>Voltear eje</b> *Entero3* | Establece los ejes que se deben voltear.<br><br>Por ejemplo, (1, 0, 0) volteará la dirección de simetría en el eje X.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
-| <b>Desplazamiento previo</b> *Float3* | El desplazamiento en los ejes X, Y, Z se aplica a la forma antes de aplicar el operador de simetría. |
+| <b>Desplazamiento previo</b> *Flotante3* | El desplazamiento en los ejes X, Y, Z se aplica a la forma antes de aplicar el operador de simetría. |

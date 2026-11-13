@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/best-practices.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Accede a las guías de prácticas recomendadas de Substance 3D Designer para optimizar tu flujo de trabajo y crear materiales eficaces.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Prácticas recomendadas
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 6c55ac0f1f6da5bc5683a34a4eca174f978eac64
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 0%
-
 ---
-
 
 # Prácticas recomendadas
 

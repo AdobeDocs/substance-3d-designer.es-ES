@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/getting-started/overview.html"
 breadcrumb-title: ""
-description: Obtén una visión general de Substance 3D Designer y descubre sus funciones para crear texturas y materiales de procedimientos.
+description: Obtén una visión general de Substance 3D Designer y descubre sus funciones para crear materiales y texturas procedimientos.
 helpx_creative_field: ""
 helpx_description: Designer > Getting started > Overview
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Información general
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 21ee545724852c876444dcf3ed4a82af8d1e3715
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '923'
 ht-degree: 2%
@@ -34,9 +34,9 @@ Así es como se compara con otras aplicaciones:
 
 En resumen, Substance 3D Designer debe considerarse la aplicación de texturizado más técnica y avanzada disponible.
 
-Le permite crear contenido para casi cualquier caso de uso o escenario. Esto significa que no está limitado a un solo tipo de salida, como un material único/conjunto de texturas para una malla mapeada por UV, sino que puede crear contenido para un conjunto mucho más amplio de usos.
+Le permite crear contenido para casi cualquier caso de uso o escenario. Esto significa que no está limitado a un solo tipo de salida, como un material único/conjunto de texturas para una malla mapeada UV, sino que puede crear contenido para un conjunto mucho más amplio de usos.
 
-Por ejemplo, la mayor parte del contenido inteligente y de procedimiento de Painter y Sampler se creó y exportó desde Designer. Cosas como Alpha de pinceles, generadores, filtros y Materiales base se pueden crear en Designer.
+Por ejemplo, la mayor parte del contenido procedimiento e inteligente de Painter y Sampler se creó y exportó desde Designer. Cosas como Alpha de pinceles, generadores, filtros y Materiales base se pueden crear en Designer.
 
 ## Flujo de trabajo
 
@@ -93,7 +93,7 @@ Substance 3D Designer siempre admite la exportación a tipos de archivo estátic
 </tr>
 </table>
 
-Esto generalmente significa que mantendrá su trabajo en formato SBS cuando trabaje dentro de Designer, exportará a SBSAR si el destino lo admite (Painter por ejemplo) o utilizará archivos de mapa de bits estáticos si no hay necesidad o no hay soporte para SBSAR.
+Esto generalmente significa que mantendrá su trabajo en formato SBS cuando trabaje dentro de Designer, exportará a SBSAR si el destino lo admite (Painter, por ejemplo) o utilizará archivos de mapa de bits estáticos si no hay necesidad o no hay soporte para SBSAR.
 
 ## Tipos de recursos
 

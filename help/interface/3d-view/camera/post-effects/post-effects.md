@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Efectos de posprocesamiento
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 4%
@@ -252,7 +252,7 @@ Esto permite mejorar la coherencia de color entre aplicaciones. Por ejemplo, el 
 
 Simula el efecto en la cámara de halos de luz que sangran hacia fuera desde áreas muy brillantes a áreas que reciben menos luz.
 
-El efecto se ve influenciado por la iluminación de la escena, la exposición de la cámara y los materiales emisores.
+El efecto se ve influenciado por la iluminación de la escena, la exposición de la cámara y los materiales del emisivo.
 
 +++Umbral
 El valor de luminancia por encima del cual la floración debe ser visible.

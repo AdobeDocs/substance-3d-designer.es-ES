@@ -1,13 +1,11 @@
 ---
 title: Redondeo
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Operador > Redondeo
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '85'
 ht-degree: 2%
-
 ---
-
 
 # Redondeo
 
@@ -40,5 +38,5 @@ Expande una forma SDF, la infla y suaviza sus bordes duros.
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Flotador* | Forma SDF de entrada. |
-| <b>Radio</b> *Flotador* | El radio de los arcos redondeados aplicados a los bordes de la forma.<br><br><i>Nota:</i> los bordes duros pueden aparecer donde se cruzan los radios de redondeo.<br><br><i>Valor predeterminado: 0,05</i> |
+| <b>SDF</b> *Flotante* | Forma SDF de entrada. |
+| <b>Radio</b> *Flotante* | El radio de los arcos redondeados aplicados a los bordes de la forma.<br><br><i>Nota:</i> los bordes duros pueden aparecer donde se cruzan los radios de redondeo.<br><br><i>Valor predeterminado: 0,05</i> |

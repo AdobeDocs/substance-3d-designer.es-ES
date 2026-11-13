@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/best-practices/filesize-reduction-guidelines.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Obtenga información sobre las directrices para reducir el tamaño de los archivos de gráficos Substance y optimizar el rendimiento y los requisitos de almacenamiento.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices > Filesize Reduction Guidelines
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Directrices de reducción de tamaño de archivo
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4f8830fa9ab6012f0a7ba5054eb171b151c44874
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '822'
 ht-degree: 1%
-
 ---
-
 
 # Información general
 
@@ -98,7 +96,7 @@ Aunque la tabla de la derecha no es totalmente concluyente, se puede aprender lo
 >
 > **Formato De Mapa De Bits Jpeg**
 > 
-> Es importante tener en cuenta que los mapas especiales que requieren una alta precisión, como los mapas normales, los mapas vectoriales y otros, probablemente no deben establecerse en compresión JPEG, ya que esto dará lugar a artefactos mucho más visibles!
+> Es importante tener en cuenta que los mapas especiales que requieren una alta precisión, como Mapas de normales, Mapas vectoriales y otros, probablemente no deben establecerse en compresión JPEG, ya que esto dará lugar a artefactos mucho más visibles!
 
 | Imagen de origen | Color TGA | JPG de color | Escala de grises TGA |  de JPG de escala de grises |
 | --- | --- | --- | --- | --- |

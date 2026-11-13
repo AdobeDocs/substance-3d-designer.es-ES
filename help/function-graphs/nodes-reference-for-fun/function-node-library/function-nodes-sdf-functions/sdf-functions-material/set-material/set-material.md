@@ -1,13 +1,11 @@
 ---
 title: Establecer material
 description: Establezca el color base, la rugosidad y la metalidad del material de una escena de SDF.
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '111'
 ht-degree: 5%
-
 ---
-
 
 # Establecer material
 
@@ -40,7 +38,7 @@ Estos valores se pueden recuperar para todas las formas SDF salpicadas en los re
 
 |                            |                                  |
 |----------------------------|----------------------------------|
-| <b>Escena de SDF</b> *Flotador* | La escena SDF de entrada. |
-| <b>Color base</b> *Float3* | Valor de color base del RGB que se va a establecer. |
-| <b>Metalness</b> *Flotador* | Valor de metalness que se va a establecer. |
-| <b>Rugosidad</b> *Flotador* | El valor de rugosidad que se va a establecer. |
+| <b>Escena de SDF</b> *Flotante* | La escena SDF de entrada. |
+| <b>Color base</b> *Flotante3* | Valor de color base del RGB que se va a establecer. |
+| <b>Metalness</b> *Flotante* | Valor de metalness que se va a establecer. |
+| <b>Rugosidad</b> *Flotante* | El valor de rugosidad que se va a establecer. |

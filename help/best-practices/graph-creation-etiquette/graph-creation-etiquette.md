@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/best-practices/graph-creation-etiquette.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Descubre las prácticas recomendadas y la etiqueta para crear gráficos de Substance para garantizar flujos de trabajo limpios, mantenibles y eficientes.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices > Graph Creation Etiquette
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Etiqueta de creación de gráficos
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1163'
 ht-degree: 0%
-
 ---
-
 
 # Etiqueta de creación de gráficos
 
@@ -50,8 +48,8 @@ Utilice los siguientes criterios al colocar Marcos:
 
 Los comentarios y los pin solo son secundarios a los Marcos y no son imprescindibles en el caso de los gráficos bien creados. Se pueden utilizar en los siguientes casos:
 
-* Los comentarios son útiles para agregar texto adicional más allá de lo que permite la descripción de un marco. Puedes añadir pequeños fragmentos de texto por nodo, principalmente para pequeños fragmentos detallados de información. Los comentarios no se escalan bien y no se leen desde un nivel de zoom distante.
-* Los bordes de navegación le permiten desplazarse por áreas específicas del gráfico mediante el método abreviado F2. Esto puede resultar útil para gráficos muy grandes en los que a menudo es necesario saltar entre dos áreas que están muy alejadas entre sí.
+* Los comentarios son útiles para agregar texto adicional más allá de lo que permite la descripción de un Marco. Puedes añadir pequeños fragmentos de texto por nodo, principalmente para pequeños fragmentos detallados de información. Los comentarios no se escalan bien y no se leen desde un nivel de zoom distante.
+* Los Pin de navegación le permiten recorrer áreas específicas del Gráfico con el método abreviado F2. Esto puede resultar útil para gráficos muy grandes en los que a menudo es necesario saltar entre dos áreas que están muy alejadas entre sí.
 
 ### Ubicación de entrada y salida
 
@@ -59,11 +57,11 @@ Las entradas y salidas deben colocarse en los extremos extremos de los gráficos
 
 ![Colocación de entrada y salida](graph-creation-etiquette.resources/inout.gif "Colocación de entrada y salida")
 
-El ejemplo anterior es un caso extremo: Los fotogramas no siempre son necesarios o posibles, pero debe quedar claro que la alineación vertical de las entradas y salidas es mucho más clara que la colocación aleatoria y reordenada.
+El ejemplo anterior es un caso extremo: Los marcos no siempre son necesarios o posibles, pero debe quedar claro que la alineación vertical de las entradas y salidas es mucho más clara que la colocación aleatoria y aleatoria.
 
 ### Redireccionamiento de vínculos
 
-En gráficos grandes y muy largos, a veces los vínculos se crean en un intervalo muy grande. Esto lleva a confundir los cables de enlace que atraviesan el gráfico sin mucho control. El método abreviado &quot;Alt + Mayús Arrastrar&quot; le permite reorganizar estos vínculos, redireccionándolos en un trazado diferente subdividiendo un vínculo y añadiendo un control adicional en el centro. Se recomienda hacer uso de esto en escenarios donde tenga sentido.
+En gráficos grandes y muy largos, a veces los vínculos se crean en un intervalo muy grande. Esto lleva a confundir los cables de enlace que atraviesan el gráfico sin mucho control. El método abreviado &quot;Alt + Mayús Arrastrar&quot; le permite reorganizar estos enlaces, redireccionándolos en una ruta diferente mediante la subdivisión de un enlace y la adición de un control adicional en el centro. Se recomienda hacer uso de esto en escenarios donde tenga sentido.
 
 ![Redireccionamiento de vínculos](graph-creation-etiquette.resources/linkjreroute.gif "Redireccionamiento de vínculos")
 
@@ -75,13 +73,13 @@ Las etiquetas sugeridas predeterminadas nunca son suficientes; dedique tiempo y 
 
 ![Identificador y etiqueta](graph-creation-etiquette.resources/output-label.png "Identificador y etiqueta")
 
-Intente que el identificador y la etiqueta no difieran demasiado: en el caso de que el identificador se utilice en otra parte (en varias funciones), puede resultar muy difícil encontrar qué propiedad de interfaz de usuario está relacionada con qué variable.
+Intente que identificador y Label no difieran demasiado: en caso de que el Identificador se utilice en otra parte (en varias funciones), puede resultar muy difícil encontrar qué propiedad de interfaz de usuario está relacionada con qué variable.
 
-![Claridad del identificador](graph-creation-etiquette.resources/labelvsidentifier.png "Claridad del identificador")
+![Claridad del Identificador](graph-creation-etiquette.resources/labelvsidentifier.png "Claridad del Identificador")
 
-Intente hacer coincidir las etiquetas con los términos que utilice en marcos (etiquetas de marco) y comentarios. Facilita averiguar qué sección del gráfico está vinculada a qué parámetro expuesto
+Intente hacer coincidir las etiquetas con los términos que utiliza en Marcos (etiquetas de Marco) y comentarios. Facilita averiguar qué sección del gráfico está vinculada a qué parámetro expuesto
 
-![Etiquetas de fotograma y parámetro coincidentes](graph-creation-etiquette.resources/match-labels.png "Etiquetas de fotograma y parámetro coincidentes")
+![Etiquetas de marco y parámetro coincidentes](graph-creation-etiquette.resources/match-labels.png "Etiquetas de marco y parámetro coincidentes")
 
 ### Configuración de parámetros
 

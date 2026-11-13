@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Los parámetros no funcionan según lo previsto
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: cd632984ee7783acd19a9a8ea2945130a1855935
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '295'
 ht-degree: 6%
@@ -51,4 +51,4 @@ Un gráfico de funciones de Substance aplicado a un parámetro de nodo no genera
 
 ![(marca)](parameters-not-working-as-expected.resources/check.svg) <b>Pasos recomendados</b>
 
-Los enteros negativos no se admiten correctamente. Como solución alternativa, use el valor entero negativo en un valor [Integer2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) y extráigalo usando un nodo [Swizzle Integer](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/vector-and-swizzle-nodes/vector-and-swizzle-nodes.md).
+Los enteros negativos no se admiten correctamente. Como solución alternativa, use el valor entero negativo en un valor [Integer2](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) y extráigalo usando un nodo [Referenciar entero](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/vector-and-swizzle-nodes/vector-and-swizzle-nodes.md).

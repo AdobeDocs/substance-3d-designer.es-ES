@@ -1,13 +1,11 @@
 ---
 title: Pirámide cuadrada
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance de composición > Biblioteca de nodos > Función SDF > Primitiva > Cuadrado piramidal
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '138'
 ht-degree: 1%
-
 ---
-
 
 # Pirámide cuadrada
 
@@ -40,7 +38,7 @@ Una Función SDF para una pirámide con una base cuadrada, con height ajustable 
 
 |  |  |
 | :--- | :--- |
-| <b>Height</b> *Flotador* | El height Z-up del ápice de la pirámide desde su base.<br><br><i>Valor predeterminado: 1</i> |
-| <b>Tamaño base</b> *Flotador* | La longitud de los bordes base de la pirámide.<br>Todos los bordes tienen la misma longitud.<br><br><i>Valor predeterminado: 1</i> |
-| <b>Posición base</b> *Float3* | Posición del espacio mundial de la base de la pirámide.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
-| <b>P</b> *Float3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |
+| <b>Height</b> *Flotante* | El height Z-up del ápice de la pirámide desde su base.<br><br><i>Valor predeterminado: 1</i> |
+| <b>Tamaño base</b> *Flotante* | La longitud de los bordes base de la pirámide.<br>Todos los bordes tienen la misma longitud.<br><br><i>Valor predeterminado: 1</i> |
+| <b>Posición base</b> *Flotante3* | Posición del espacio mundial de la base de la pirámide.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
+| <b>P</b> *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |

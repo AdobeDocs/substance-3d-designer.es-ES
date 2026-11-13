@@ -1,13 +1,11 @@
 ---
 title: Curvar (inexacto)
 description: Designer > Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Transformar > Curvar (inexacto)
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '172'
 ht-degree: 1%
-
 ---
-
 
 # Curvar (inexacto)
 
@@ -40,8 +38,8 @@ Dobla una forma SDF alrededor de su eje Y local entre un punto inicial y final e
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Flotador* | Forma SDF de entrada. |
-| <b>Ángulo</b> *Flotador* | Ángulo, por turnos, de la rotación aplicada al final del plegado. |
-| <b>Inicio</b> *Flotador* | Posición del mundo en el eje Z donde comienza el plegado. No se dobla todo el volumen inferior. |
-| <b>Fin</b> *Flotador* | Posición del mundo en el eje Z donde termina el plegado. Todo el volumen anterior se gira uniformemente en el ángulo especificado. |
-| <b>P</b> *Float3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |
+| <b>SDF</b> *Flotante* | Forma SDF de entrada. |
+| <b>Ángulo</b> *Flotante* | Ángulo, por turnos, de la rotación aplicada al final del plegado. |
+| <b>Inicio</b> *Flotante* | Posición del mundo en el eje Z donde comienza el plegado. No se dobla todo el volumen inferior. |
+| <b>Fin</b> *Flotante* | Posición del mundo en el eje Z donde termina el plegado. Todo el volumen anterior se gira uniformemente en el ángulo especificado. |
+| <b>P</b> *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |

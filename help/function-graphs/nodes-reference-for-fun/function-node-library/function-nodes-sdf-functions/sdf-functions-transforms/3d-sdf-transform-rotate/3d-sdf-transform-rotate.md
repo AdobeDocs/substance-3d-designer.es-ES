@@ -1,13 +1,11 @@
 ---
 title: Rotar
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance de composición > Biblioteca de nodos > Función SDF > Transformar > Rotar
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '287'
 ht-degree: 1%
-
 ---
-
 
 # Rotar
 
@@ -40,8 +38,8 @@ Gire una forma SDF alrededor de uno o varios ejes desde un punto de giro ajustab
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Flotador* | Forma SDF de entrada. |
-| <b>Ángulo</b> *Flotador* | Ángulo, por turnos, en el que se gira la forma SDF.<br><br>El ángulo se visualiza mediante un círculo en el ayudante <b>Transformar giro</b> del <b>visor 3D</b>. Alinee la cámara para ver la flecha del <b>eje</b> como el centro de este círculo para ver claramente el ángulo de rotación como una fracción de un giro.<br><br><i>Valor predeterminado: 0</i> |
-| <b>Eje</b> *Float3* | El vector normalizado que define el eje alrededor del cual gira la forma SDF.<br>P.ej. (0, 1, 0) girará la forma SDF alrededor del eje Y de su punto de giro local.<br><br>El eje se visualiza mediante una flecha en el ayudante <b>Transformar tabla dinámica</b> del <b>visor 3D</b>. El color de la flecha está asignado a los componentes XYZ de este vector.<br><br><i>Valor predeterminado: (0, 1, 0)</i> |
-| <b>Posición de pivote</b> *Float3* | Posición del espacio mundial del pivote local de la forma SDF, donde (0, 0, 0) coloca el pivote en el centro de la forma SDF. Define el origen de la rotación.<br><br>El giro se visualiza al principio de la flecha en el ayudante <b>Transformar giro</b> del <b>visor 3D</b>. |
+| <b>SDF</b> *Flotante* | Forma SDF de entrada. |
+| <b>Ángulo</b> *Flotante* | Ángulo, por turnos, en el que se gira la forma SDF.<br><br>El ángulo se visualiza mediante un círculo en el ayudante <b>Transformar giro</b> del <b>visor 3D</b>. Alinee la cámara para ver la flecha del <b>eje</b> como el centro de este círculo para ver claramente el ángulo de rotación como una fracción de un giro.<br><br><i>Valor predeterminado: 0</i> |
+| <b>Eje</b> *Flotante3* | El vector normalizado que define el eje alrededor del cual gira la forma SDF.<br>P.ej. (0, 1, 0) girará la forma SDF alrededor del eje Y de su punto de giro local.<br><br>El eje se visualiza mediante una flecha en el ayudante <b>Transformar tabla dinámica</b> del <b>visor 3D</b>. El color de la flecha está asignado a los componentes XYZ de este vector.<br><br><i>Valor predeterminado: (0, 1, 0)</i> |
+| <b>Posición de pivote</b> *Flotante3* | Posición del espacio mundial del pivote local de la forma SDF, donde (0, 0, 0) coloca el pivote en el centro de la forma SDF. Define el origen de la rotación.<br><br>El giro se visualiza al principio de la flecha en el ayudante <b>Transformar giro</b> del <b>visor 3D</b>. |
 | <b>P</b> *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |

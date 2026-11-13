@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Trabajo con escenas 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 0%
@@ -27,7 +27,7 @@ Puedes empezar desde cero utilizando cualquiera de las plantillas de gráficos d
 
 Cuando hayas terminado con la escena 3D, puedes [exportarla](../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) a un nuevo archivo para que se incorpore a otra aplicación.
 
-Al exportar a formatos USD, este flujo de trabajo puede ser completamente <b>no destructivo</b>, lo que significa que solo se exportan las ediciones y adiciones.
+Al exportar a USD formatos, este flujo de trabajo puede ser <b>no destructivo</b>, lo que significa que solo se exportan las ediciones y adiciones.
 
 En primer lugar, debe cargar una escena 3D para trabajar en ella y poder conservar su estado en Designer en todas las sesiones.
 
@@ -37,24 +37,24 @@ Al cargar una escena 3D, Designer creó su propia escena para alojarla.
 
 Puede interactuar con el siguiente contenido de la escena:
 
-* <b>Materiales:</b> todos los materiales utilizados en la escena se pueden [reemplazar](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) con una copia creada por Designer. Puedes editar las [propiedades de material](../interface/3d-view/material-properties/material-properties.md) de esa copia, con valores o texturas sin procesar de un gráfico de Substance.
+* <b>Materiales:</b> todos los materiales utilizados en la escena se pueden [reemplazar](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) con una copia creada por Designer. Puedes editar las [propiedades de material](../interface/3d-view/material-properties/material-properties.md) de esa copia, con valores sin procesar o texturas de un gráfico de Substance.
 * <b>Mallas:</b> la geometría se puede seleccionar directamente en la ventana gráfica o desde el [explorador de escenas](../interface/3d-view/scene-browser/scene-browser.md), para acceder a sus acciones materiales ([override](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), [reset](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), [extract to Substance graph](../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md))
 * <b>Luces:</b> todas las luces de la escena se pueden deshabilitar en el [Explorador de escenas](../interface/3d-view/scene-browser/scene-browser.md).
 * <b>Cámaras:</b> cualquier cámara detectada en la escena se agrega como ajuste preestablecido a la cámara agregada por Designer.
 
 ![Contenido de una escena 3D](working-with-3d-scenes.resources/loaded3DScene.png "Contenido de una escena 3D"){zoomable="yes"}
 
-Designer utiliza una descripción en USD para su escena 3D. Su diseño se puede navegar en el explorador de escenas, donde cada tipo [USD prim](https://openusd.org/release/glossary.html#usdglossary-prim) tiene su propio icono (geometría, material, sombreador, cámara, transformación, etc.).
+Designer utiliza una descripción USD para su escena 3D. Su diseño se puede navegar en el explorador Scene, donde cada tipo [USD prim](https://openusd.org/release/glossary.html#usdglossary-prim) tiene su propio icono (geometría, material, sombreador, cámara, transformar, ...).
 
 El [explorador de escenas](../interface/3d-view/scene-browser/scene-browser.md) se puede usar para seleccionar, habilitar y deshabilitar el contenido de la escena. Por lo tanto, le recomendamos que la mantenga visible cuando trabaje con escenas 3D personalizadas.
 
 ## Carga de una escena
 
-Hay varias rutas para cargar una escena 3D en la vista 3D:
+Existen varias rutas para cargar una escena 3D en el Vista 3D:
 
-1. Haga doble clic o arrastre un [recurso de escena 3D](../resources/3d-scene-resource/3d-scene-resource.md) de un [paquete](../glossary/glossary.md) a la vista 3D
-1. Arrastra un elemento de escena 3D de la [biblioteca](../interface/the-library/the-library.md) a la vista 3D (siempre que hayas [agregado tu propio contenido a la biblioteca](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md))
-1. Arrastre un archivo de escena 3D desde el explorador de archivos del sistema a la vista 3D
+1. Haz doble clic o arrastra un [recurso de escena 3D](../resources/3d-scene-resource/3d-scene-resource.md) de un [paquete](../glossary/glossary.md) al Vista 3D
+1. Arrastra un elemento de escena 3D de la [biblioteca](../interface/the-library/the-library.md) al Vista 3D (siempre que hayas [agregado tu propio contenido a la biblioteca](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md))
+1. Arrastre un archivo de escena 3D desde el explorador de archivos del sistema a la Vista 3D
 1. Cargar un archivo de estado de escena 3D (SBSSCN) junto con su malla de referencia
 
 Tenga en cuenta que solo los métodos 1 y 4 le permiten volver a cargar la escena exactamente como estaba la última vez que trabajó en ella, ya que el estado de la escena se escribe en el recurso de escena 3D y en el archivo de estado de escena y se guarda en el paquete. Los métodos 2 y 3 cargan la escena como cualquier otro.
@@ -99,7 +99,7 @@ Carga de un archivo de estado de escena
 
 >[!NOTE]
 >
-> La navegación y la visualización de la escena en la vista 3D se tratan en la [documentación de la vista 3D](../interface/3d-view/3d-view.md).
+> La navegación y la visualización de la escena en el Vista 3D se tratan en la [documentación de Vista 3D](../interface/3d-view/3d-view.md).
 
 <table>
 <tr style="border: 0;">

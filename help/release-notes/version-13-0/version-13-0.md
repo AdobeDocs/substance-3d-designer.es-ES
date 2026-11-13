@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versión 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: e540abf8ed046d72f116e9e43ae0743c5ae39c24
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%

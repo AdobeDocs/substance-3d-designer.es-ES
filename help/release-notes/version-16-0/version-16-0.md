@@ -1,6 +1,6 @@
 ---
 helpx_url: ""
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Consulte las notas de la versión 16.0 de Substance 3D Designer para obtener más información sobre las nuevas funciones, mejoras y correcciones de errores.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 16.0
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Versión 16.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 824d0741467f908abf5aa8fd658cebe5b5c70b61
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '2246'
 ht-degree: 0%
-
 ---
-
 
 # Versión 16.0
 
@@ -208,14 +206,14 @@ Empieza con este estándar del sector ampliamente adoptado con nuevas plantillas
     </tr>
 </table>
 
-El sombreador de OpenPBRs ahora es el valor predeterminado para la vista 3D y admite de forma nativa gráficos de versiones anteriores al hacer coincidir los usos de la PBR heredada con los de OpenPBR.
+El sombreador de OpenPBR es ahora el predeterminado para el Vista 3D y admite de forma nativa gráficos de versiones anteriores al hacer coincidir los usos de PBR heredados con los de OpenPBR.
 
 Los sombreadores de OpenPBR admiten más efectos que los sombreados existentes, como película fina y pared fina. Todos los efectos están disponibles en la rasterización (Rasterizer, OpenGL), incluida la refracción por fin!
 
 <table style="border: none;">
     <tr style="vertical-align: top; border: 0">
         <td style="border: 0">
-            También es más fácil mantener sincronizados los flujos de trabajo que implican sombreadores específicos, con un nuevo atributo <a href="../../compositing-graphs/graph-parameters/graph-parameters.md#attributes">'Modelo de material'</a> para Substance que garantiza que los gráficos visualizados en la vista 3D utilicen el sombreado adecuado para el modelo de material del gráfico.
+            También es más fácil mantener sincronizados los flujos de trabajo que implican sombreadores específicos, con un nuevo atributo <a href="../../compositing-graphs/graph-parameters/graph-parameters.md#attributes">'Modelo de material'</a> para Substance que garantiza que los gráficos visualizados en la Vista 3D utilicen el sombreador adecuado para el modelo de material de la gráfica.
         </td>
         <td style="text-align: right; margin-left: 32px; border: 0">
             <img src="./version-16-0.resources/version-16-0-materialModel.png" alt="muestras de material de OpenPBR" />
@@ -229,15 +227,15 @@ Los sombreadores de OpenPBR admiten más efectos que los sombreados existentes, 
 
 <a name="displacement-popup"></a>
 
-## Controles de desplazamiento en la vista 3D
+## Controles de desplazamiento en la Vista 3D
 
-Ahora es más rápido y fácil ajustar el desplazamiento y la teselación en la vista 3D, con acceso directo en una [nueva ventana emergente de Desplazamiento](../../interface/3d-view/displacement/displacement.md) disponible en la barra de herramientas de la vista 3D.
+Ahora es más rápido y fácil ajustar el desplazamiento y la teselación en la Vista 3D, con acceso directo en una [nueva ventana emergente de Desplazamiento](../../interface/3d-view/displacement/displacement.md) disponible en la barra de herramientas de la Vista 3D.
 
 Ajuste los valores de **escala de Height**, **nivel de Height** y **Mosaico** sin repetir varias veces en las propiedades de materiales y la configuración del procesador.
 
 Estos controles están disponibles tanto para nuestros nuevos procesadores (Rasterizador, Trazador de ruta de GPU) como para el procesador OpenGL.
 
-<img style="display: block; margin: auto" src="../../interface/3d-view/displacement/displacement.resources/3d-view-displacement-popup-mograph.gif" alt="Ventana emergente desplazamiento en la vista 3D" />
+<img style="display: block; margin: auto" src="../../interface/3d-view/displacement/displacement.resources/3d-view-displacement-popup-mograph.gif" alt="Ventana emergente de desplazamiento en el Vista 3D" />
 
 Si la escena incluye varios materiales, selecciona el objeto de la escena que deseas ajustar de antemano manteniendo pulsada la tecla <code>Mayús</code> y hacer clic en él (solo Rasterizer y Trazador de ruta de GPU) o seleccionarlo en el explorador de escenas.
 
@@ -354,31 +352,31 @@ están sincronizados
 * [Exportación 3D] Las mallas exportadas desde Designer no se procesan igual en usdview
 * [Vista 3D] La asignación de elementos que no sean de audio al Vista 3D deja el modo de procesamiento de un solo mosaico
 * [Vista 3D] Resultado Ajustado al utilizar OCIO
-* [Vista 3D] Bloqueo al aplicar una textura de gráfico a un material no modificado para una escena específica
-* [Vista 3D] Bloqueo al crear búferes de fotogramas
+* [Vista 3D] Bloqueo al aplicar una textura gráfica a un material no modificado para una escena específica
+* [Vista 3D] Bloqueo al crear búferes de marco
 * [Vista 3D] Trazador de ruta de GPU Eclair: Geometría rota y bajo rendimiento al renderizar un modelo específico
 * [Vista 3D] Transformación de textura incorrecta para escenas específicas
 * [Vista 3D] Encuadre incoherente de la escena/selección al utilizar una resolución de procesamiento fija
 * [Vista 3D] Color difuso incorrecto al procesar un determinado archivo GLTF
 * [Vista 3D] Entorno invisible al cambiar de procesador en un caso específico
 * [Vista 3D] Los materiales no se detectan correctamente al importar algunos archivos .fbx
-* [Vista 3D] Al reemplazar materiales más de una vez, el mosaico se restablece en 1
-* [Vista 3D] Las propiedades de la categoría &#39;UV&#39; no se guardan en archivos SBSCN
-* [Vista 3D] La opción Restablecer y ver salidas en vista 3D de gráficos de una sola salida no restablece los materiales
-* [Vista 3D] &quot;Guardar procesamiento&quot;: El formato de imagen editado no se conserva
+* [Vista 3D] La modificación de materiales más de una vez restablece el mosaico en 1
+* [Vista 3D] Las propiedades de la categoría &#39;UV&#39; no se guardan en archivos SBSSCN
+* [Vista 3D] La opción Restablecer y ver salidas en vista 3D de gráficos de una sola salida no restablece los materiales.
+* [Vista 3D] &#39;Guardar procesamiento&#39;: El formato de imagen editado no se conserva
 * [Vista 3D] La selección no funciona en GPU AMD
 * [Vista 3D] La escena 3D independiente no se actualiza cuando se modifica en el disco
 * [Vista 3D] Algunas propiedades de material de color no se administran correctamente cuando se anulan
-* [Vista 3D] Las texturas UDIM no se aplican correctamente en una malla específica
-* [Vista 3D] La escena USD con material MaterialX ya no se procesa correctamente
-* [Bakers] Se bloquea con algunas mallas
-* [Panaderos] Transferencia de texturas: Bloqueo en bkBufferViewCopy
+* [Vista 3D] Las texturas de UDIM no se aplican correctamente en una malla específica
+* [Vista 3D] USD escena con material de MaterialX ya no se procesa correctamente
+* [Bakeres] Bloqueos con algunas mallas
+* [Bakeres] Transferencia de Textura: Bloqueo en bkBufferViewCopy
 * [Cooker] Bucle infinito en el nodo de Bucle &quot;While&quot; en un caso que podría evitarse
 * [Motor] Detener el motor del Substance al cerrar la aplicación
 * [General] Evite el bloqueo aleatorio al salir de la aplicación (solo Windows)
 * [Graph] Gráfico de funciones: la propagación de tipos no funciona correctamente en algunas situaciones
 * [Graph] Los vínculos de gráficos se eliminan cuando se cambia el nombre de un nodo de entrada de imagen
-* [Graph] Los vínculos y los bordes a veces muestran defectos
+* [Graph] Los vínculos y los pin a veces muestran artefactos
 * [Preferencias] Se invierte la escala de la ventana gráfica
 * [Propiedades] Bloqueo al modificar el ajuste de entrada del gráfico mientras se muestran sus parámetros de instancia
 * [Python] No se pueden importar módulos PySide6 (posible conflicto con la instalación PySide6 existente)

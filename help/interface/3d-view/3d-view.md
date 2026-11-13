@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Vista 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '3549'
 ht-degree: 1%
@@ -18,7 +18,7 @@ ht-degree: 1%
 
 # Vista 3D
 
-La vista 3D le ayuda a ver y comprender sus materiales con mallas personalizadas y materiales PBR procesados.<br>Al igual que con todas las ventanas de Substance 3D Designer, funciona junto con otras ventanas mediante opciones de menú contextual y operaciones de arrastrar y soltar.
+El Vista 3D te ayuda a ver y comprender tus materiales con mallas personalizadas y materiales PBR procesados.<br>Al igual que con todas las ventanas de Substance 3D Designer, funciona junto con otras ventanas mediante opciones de menú contextual y operaciones de arrastrar y soltar.
 
 La vista 3D también proporciona dos métodos principales para procesar materiales en escenas 3D:
 * Visualización rápida y en tiempo real con los procesadores **Rasterizer** y **OpenGL**
@@ -98,15 +98,15 @@ Puede interactuar con las mallas directamente en la ventana gráfica:
 
 Designer funciona con la iluminación basada en imágenes (IBL) de forma predeterminada. Se utiliza un mapa de bits de alto rango dinámico para representar la iluminación del entorno.
 
-Puede rotar este entorno alrededor de su objeto 3D o puede cargar entornos de luz HDR personalizados o preestablecidos. Tenga en cuenta que las imágenes HDR deben utilizar una proyección equirrectangular y tener una precisión de punto flotante de 32 bits.
+Puede rotar este entorno alrededor de su objeto 3D o puede cargar entornos de luz o HDR personalizados. Tenga en cuenta que las imágenes HDR. deben utilizar una proyección equirrectangular y tener una precisión de punto flotante de 32 bits.
 
 ⇧+RMB+Arrastrar <b>rota el entorno</b> en la vista 3D.
 
-Para establecer una rotación precisa, usa <b>Entorno > Editar</b> en la barra de herramientas superior de la vista 3D y cambia el regulador <b>Ángulo de rotación</b> en la ventana de propiedades.
+Para establecer una rotación precisa, usa <b>Entorno > Editar</b> en la barra de herramientas de la Vista 3D superior y cambia el regulador <b>Ángulo de rotación</b> en la ventana de propiedades.
 
-Para usar un entorno de luz HDR preestablecido, haz clic en la sección <b> entornos HDRI</b> de la categoría <b>Vista 3D</b> en la [biblioteca](../../interface/the-library/the-library.md) y, a continuación, arrastra y suelta cualquiera de los iconos en la vista 3D.
+Para utilizar un entorno HDR. light preestablecido, haga clic en la sección <b> entornos HDRI</b> de la <b>categoría de Vista 3D </b> en [Biblioteca](../../interface/the-library/the-library.md), y luego arrastre y suelte cualquiera de los iconos a la vista 3D.
 
-Para utilizar su propio entorno de luz HDR personalizado, importe una imagen HDR arrastrando y soltando el archivo en un paquete en la ventana del explorador (<b>Vincular</b> el archivo cuando se le solicite). A continuación, arrastre y suelte el recurso y elija <b>Panorama de latitud y longitud</b> como destino.
+Para utilizar su propio entorno HDR. light personalizado, importe una imagen HDR. arrastrando y soltando el archivo en un paquete en la ventana del explorador (<b>Vincular</b> el archivo cuando se le solicite). A continuación, arrastre y suelte el recurso y elija <b>Panorama de latitud y longitud</b> como destino.
 
 ### Luces puntuales
 
@@ -116,21 +116,21 @@ La luz puntual 1 se puede mover alrededor del origen de la escena manteniendo pu
 
 En modo de cámara <img src="3d-view.resources/image2020-9-17-10-31-32.png" width="24" /> , también puedes cambiar temporalmente al modo de iluminación manteniendo pulsadas las teclas Ctrl+ ⇧ en combinación con los botones del ratón.
 
-## Ver datos en vista 3D
+## Ver datos en Vista 3D
 
 ![Salidas de gráfica de Substance de vista](3d-view.resources/3d-material.gif "Salidas de gráfica de Substance de vista")
 
 ### Gráficos de Substance
 
-Puede ver materiales enteros como un material completo en la vista 3D. Esta es la forma más común de trabajar y hará coincidir los [atributos de uso en los nodos de salida](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) con las ranuras de textura relevantes del material de la vista 3D. Esto significa que los resultados deben configurarse correctamente (el uso de plantillas garantiza que esto sea así) y que el sombreador de material/ventana seleccionada admite
+Puede ver materiales enteros como un material completo en la Vista 3D. Esta es la forma más común de trabajar y hará coincidir los [atributos de uso en los nodos de salida](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) con las ranuras de textura relevantes del material de la vista 3D. Esto significa que las salidas deben configurarse correctamente (el uso de plantillas garantiza que esto sea así) y que el sombreador de la ventana gráfica/material seleccionado es compatible
 
-Para ver todas las salidas de un gráfico, haga clic en *RMB* en un área vacía de la [vista de gráfico](../../interface/the-graph-view/the-graph-view.md) y seleccione la opción **Ver salidas en vista 3D** en el menú contextual.
+Para ver todas las salidas de un gráfico, haga clic en *RMB* en un área vacía de la [vista de gráfico](../../interface/the-graph-view/the-graph-view.md) y seleccione la opción **Ver salidas en Vista 3D** en el menú contextual.
 
-También puedes ver los resultados de un gráfico sin tener que abrirlo, haciendo clic en RMB en un recurso de gráfico en el dock de [Explorer](../the-explorer-window/the-explorer-window.md) y eligiendo la opción **Ver resultados en vista 3D** en el menú contextual.
+También puedes ver los resultados de un gráfico sin tener que abrirlo, haciendo clic en RMB en un recurso de gráfico en el dock de [Explorer](../the-explorer-window/the-explorer-window.md) y eligiendo la opción **Ver resultados en Vista 3D** en el menú contextual.
 
-Como alternativa al menú contextual del gráfico, puede obtener el mismo resultado arrastrando el gráfico desde el conjunto acoplado de [Explorer](../the-explorer-window/the-explorer-window.md) a la vista 3D.
+Como alternativa al menú contextual del gráfico, puedes obtener el mismo resultado arrastrando el gráfico desde el muelle de [Explorer](../the-explorer-window/the-explorer-window.md) hasta el Vista 3D.
 
-Al *cargar un gráfico*, sus resultados se aplican automáticamente en la vista 3D de forma predeterminada. Puede deshabilitar este comportamiento en [Preferencias](../../interface/preferences-window/preferences-window.md). Vaya a **Editar > Preferencias > Gráfico > Común** y desmarque la opción **Ver resultados en vista 3D al abrir un gráfico**.
+Al *cargar un gráfico*, sus resultados se aplican automáticamente en la Vista 3D de forma predeterminada. Puede deshabilitar este comportamiento en [Preferencias](../../interface/preferences-window/preferences-window.md). Vaya a **Editar > Preferencias > Gráfico > Común** y desmarque la opción **Ver resultados en vista 3D al abrir un gráfico**.
 
 >[!NOTE]
 >
@@ -138,30 +138,30 @@ Al *cargar un gráfico*, sus resultados se aplican automáticamente en la vista 
 > 
 > Si utiliza mallas personalizadas con más de un material, se le pedirá que elija a qué ranura de material asignar el material. Con cualquiera de los métodos anteriores, haga clic en una ranura para confirmar su elección. Para obtener más información sobre los materiales y su asignación, lea la sección detallada a continuación.
 
-![Visualización de salidas de nodos frente a gráficos en la vista 3D](3d-view.resources/3d-channel.gif "Visualización de salidas de nodos frente a gráficos en la vista 3D")
+![Visualización de salidas de nodos frente a gráficos en el Vista 3D](3d-view.resources/3d-channel.gif "Visualización de salidas de nodos frente a gráficos en el Vista 3D")
 
 ### Salida de nodo/gráfico individual
 
-Puedes ver una sola salida en cualquier canal de material disponible en la [vista 3D](https://substance3d.adobe.com/). Esto se utiliza con menos frecuencia, pero es útil para previsualizar pruebas rápidas o nodos individuales sin salida.
+Puedes ver una sola salida en cualquier canal de material disponible en el [Vista 3D](https://substance3d.adobe.com/). Esto se utiliza con menos frecuencia, pero es útil para previsualizar pruebas rápidas o nodos individuales sin salida.
 
-Puedes ver cualquier nodo, no solo los nodos de salida, haciendo clic con el botón derecho en él en [Vista de gráfico](../../interface/the-graph-view/the-graph-view.md) y eligiendo <b>Ver en vista 3D</b>. Se le mostrará una lista con los canales disponibles para asignar el nodo. Haga clic en cualquiera para confirmar.
+Puedes ver cualquier nodo, no solo los nodos de salida, haciendo clic con el botón derecho en él en [Vista de gráfico](../../interface/the-graph-view/the-graph-view.md) y eligiendo <b>Ver en Vista 3D</b>. Se le mostrará una lista con los canales disponibles para asignar el nodo. Haga clic en cualquiera para confirmar.
 
-También puedes usar *RMB* para arrastrar y soltar cualquier nodo de la vista de gráfico a la vista 3D. Se le mostrará una lista con los canales disponibles para asignar el nodo. Haga clic en cualquiera para confirmar.
+También puedes usar *RMB* para arrastrar y soltar cualquier nodo de la vista de gráficos a la Vista 3D. Se le mostrará una lista con los canales disponibles para asignar el nodo. Haga clic en cualquiera para confirmar.
 
-Puede ver cualquier resultado de gráfico individual expandiendo el recurso de gráfico en el conjunto acoplado [Explorer](../the-explorer-window/the-explorer-window.md) y usando *LMB* para arrastrar ese resultado a la vista 3D. Se le mostrará una lista con los canales disponibles para asignar el nodo. Haga clic en cualquiera para confirmar.
+Puede ver cualquier resultado de gráfico individual expandiendo el recurso de gráfico en el conjunto acoplado [Explorer](../the-explorer-window/the-explorer-window.md) y usando *LMB* para arrastrar ese resultado a la Vista 3D. Se le mostrará una lista con los canales disponibles para asignar el nodo. Haga clic en cualquiera para confirmar.
 
 ![Visualización de mallas 3D personalizadas](3d-view.resources/3d-mesh.gif "Visualización de mallas 3D personalizadas")
 
 ## Visualización de escenas 3D (personalizadas)
 
-Designer ofrece una docena de mallas preestablecidas. Estas mallas tienen coordenadas UV uniformes y utilizables y sirven para la mayoría de los escenarios de texturas de mosaicos. También es posible importar y ver sus propias mallas 3D.\
+Designer ofrece una docena de mallas preestablecidas. Estas mallas tienen coordenadas UV uniformes y utilizables y sirven para la mayoría de los escenarios de texturas de mosaico. También es posible importar y ver sus propias mallas 3D.\
 Elija cualquiera de las mallas predeterminadas en el menú desplegable <b>Escena</b> de la barra superior.
 
 Para escenas 3D personalizadas, vaya a la sección [Trabajar con escenas 3D](../../working-with-3d-scenes/working-with-3d-scenes.md).
 
 ![Cambio de propiedades de material](3d-view.resources/3d-materials.gif "Cambio de propiedades de material")
 
-## Cambiar propiedades del sombreado
+## Cambiar las propiedades del sombreador
 
 Hay varios [sombreadores](../../glossary/glossary.md) diferentes disponibles de forma predeterminada en Designer, y cada sombreador tiene opciones que van más allá de los canales de textura. Se pueden configurar individualmente.
 
@@ -191,14 +191,14 @@ Obtenga información sobre la exportación de escenas 3D en [esta página](../..
 
 ### Exportar malla teselada (solo procesador OpenGL)
 
-Puede exportar la malla desde la <b>vista 3D</b> a un archivo con los formatos <b>OBJ</b>, <b>FBX</b> o <b>PLY</b>. Si el desplazamiento *teselación* está habilitado, la subdivisión de la geometría se copia en la malla exportada.
+Puede exportar la malla del <b>Vista 3D</b> a un archivo con los formatos <b>OBJ</b>, <b>FBX</b> o <b>PLY</b>. Si el desplazamiento *teselación* está habilitado, la subdivisión de la geometría se hace un bake en la malla exportada.
 
 Sin embargo, los vértices normales de la malla original pueden no coincidir con su nueva forma desplazada, lo que significa que la malla desplazada puede no representarse correctamente. Puede administrar esto de dos maneras:
 
-* Utilice la malla *mapa normal* que proporcionará las normales correctas
-* *Recalcute las normales de malla* al exportar utilizando el mapa normal de malla, lo que significa que estas normales se copian en la malla exportada y el mapa normal ya no es necesario
+* Utilice la malla *mapa de normales* que proporcionará las normales correctas
+* *Volver a calcular las normales de malla* al exportar mediante la asignación normal de malla, lo que significa que estas normales se hacen un bake en la malla exportada y el mapa de normales ya no es necesario
 
-Para exportar la malla Vista 3D, vaya a <b>Escena > Exportar malla teselada...</b>, establece tu elección con respecto a la recomposición de normales, luego selecciona una ubicación, nombre y formato de archivo para la malla exportada.
+Para exportar la malla de Vista 3D, vaya a <b>Escena > Exportar malla teselada...</b>, establece tu elección con respecto a la recomposición de normales, luego selecciona una ubicación, nombre y formato de archivo para la malla exportada.
 
 >[!NOTE]
 >
@@ -214,7 +214,7 @@ Para exportar la malla Vista 3D, vaya a <b>Escena > Exportar malla teselada...</
 > 
 > Dicho esto, el recuento de vértices de la malla teselada debe estar en el *mismo rango* que el recuento de píxeles del mapa *height*.
 > 
-> Tener una malla más densa que el mapa de height puede hacer que la malla sea ligeramente más suave al usar la teselación de <b>Phong</b>; sin embargo, debes intentar obtener la malla exportada de manera confiable con los detalles necesarios del mapa de height en primer lugar, y luego refinar la malla exportada en otro software si es necesario.
+> Tener una malla más densa que el mapa de altura puede hacer que la malla sea ligeramente más suave al usar la teselación de <b>Phong</b>; sin embargo, debes intentar obtener de manera fiable la malla exportada con los detalles de mapa de altura requeridos primero y, a continuación, perfeccionar la malla exportada en otro software si es necesario.
 
 >[!WARNING]
 >
@@ -224,7 +224,7 @@ Para exportar la malla Vista 3D, vaya a <b>Escena > Exportar malla teselada...</
 
 ## Barra de menús
 
-La barra de menús proporciona 7 menús con opciones relacionadas con la vista 3D. a continuación se muestra una descripción general de todas las opciones disponibles.
+La barra de menús proporciona 7 menús con opciones relacionadas con el Vista 3D. a continuación se muestra una descripción general de todas las opciones disponibles.
 
 +++Escena
 El menú <b>Escena</b> trata de la geometría (recurso 3D) mostrada y de los estados de vista 3D. Los recursos 3D solo comparten la malla, los estados de escena son luces, cámara y ajustes relacionados, y también pueden contener la malla a lo largo.
@@ -235,7 +235,7 @@ El menú <b>Escena</b> trata de la geometría (recurso 3D) mostrada y de los est
 
 <b>Editar: </b>Carga opciones de escena en el panel [Propiedades](../../interface/properties/properties.md). Permite alternar la visibilidad de la malla 3D.
 
-<b>Primitivos estándar:</b> Muestra cualquiera de las mallas 3D simples siguientes en la vista 3D.
+<b>Primitivos estándar:</b> Muestra cualquiera de las mallas 3D simples siguientes en la Vista 3D.
 
 * Cubo
 
@@ -251,7 +251,7 @@ El menú <b>Escena</b> trata de la geometría (recurso 3D) mostrada y de los est
 
 * Esfera
 
-<b>Valores simples extendidos:</b> Muestra cualquiera de las mallas 3D siguientes en la vista 3D.
+<b>Primitivos extendidos:</b> Muestra cualquiera de las mallas 3D siguientes en la Vista 3D.
 
 * Tela
 
@@ -302,7 +302,7 @@ El menú &quot;Materiales&quot; muestra una lista de todos los materiales asigna
 
 <b>Lista de sombreadores</b>: todos los [sombreadores](../../glossary/glossary.md) disponibles para el [procesador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) actual.
 
-<b>Cargar definición...: </b>(solo procesador OpenGL) Permite cargar su propio sombreador [GLSLFX personalizado.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) El sombreado se añade a la lista anterior.
+<b>Cargar definición...: </b>(solo procesador OpenGL) Permite cargar su propio sombreador [GLSLFX personalizado.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) El sombreador se añade a la lista anterior.
 
 <b>Restablecer parámetros comunes:</b> Restablece todos los parámetros comunes entre los sombreadores. Por ejemplo, al cambiar entre los procesadores Rasterizer/Trazador de ruta de GPU y OpenGL, se transfieren varios valores de parámetro del [Adobe Standard Material](https://experienceleague.adobe.com/es/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
 
@@ -363,7 +363,7 @@ El menú <b>Cámara</b> te permite cambiar la configuración de la cámara, ir a
 +++Entorno
 El menú <b>Entorno</b> te permite modificar la configuración relacionada con el entorno HDRI utilizado para iluminar materiales correctos de PBR.
 
-<b>Editar propiedades:</b> Proporciona acceso a la configuración del entorno HDR, que se utiliza para la iluminación en PBR. Específicamente, puede cambiar la visibilidad, cambiar la exposición con una previsualización y establecer la rotación con un regulador preciso.
+<b>Editar propiedades:</b> Proporciona acceso a la configuración del entorno HDR., que se utiliza para la iluminación en PBR. Específicamente, puede cambiar la visibilidad, cambiar la exposición con una previsualización y establecer la rotación con un regulador preciso.
 
 <b>Restablecer entorno:</b> Restablece todas las propiedades del entorno a sus valores predeterminados.
 
@@ -382,7 +382,7 @@ El menú de visualización permite alternar entre los modos de visualización, l
 
 <b>Tiempo de procesamiento:</b> Tiempo necesario para calcular una muestra de la imagen completa.
 
-<b>Muestras:</b> Cantidad de muestras de píxeles calculadas para la acumulación de suavizado (rasterizador) o trazado de rutas (trazador de rutas de GPU).
+<b>Muestras:</b> Cantidad de muestras de píxeles calculadas para el suavizado de acumulación (rasterizador) o el trazado de rutas (trazador de rutas de GPU).
 
 <b>Sacrificio posterior:</b> Al deshabilitar esta opción, puede ver una cara de malla de *ambos lados*. La opción funciona en combinación con la Malla metálica
 
@@ -407,13 +407,13 @@ Los procesadores disponibles y su configuración se documentan en [esta página 
 
 ## Barra de herramientas Escena
 
-La barra de herramientas **Scene**, que está ubicada en el borde izquierdo de la vista 3D de forma predeterminada, ofrece controles para ver la escena e interactuar con ella.
+La barra de herramientas **Scene**, que está ubicada en el borde izquierdo de la Vista 3D de forma predeterminada, ofrece controles para ver la escena e interactuar con ella.
 
 También te permite acceder a la ventana emergente de [Desplazamiento](displacement/displacement.md) y al dock de [Explorador de escenas](scene-browser/scene-browser.md).
 
 >[!NOTE]
 >
-> La barra de herramientas se puede *cambiar de posición* alrededor del conjunto acoplado de la **vista 3D** mediante el *controlador* situado más a la izquierda y representado por tres líneas paralelas.
+> La barra de herramientas se puede *cambiar de posición* alrededor del conjunto acoplado **Vista 3D** mediante el *identificador* situado más a la izquierda y representado por tres líneas paralelas.
 
 
 
@@ -457,7 +457,7 @@ Permite controlar directamente la cámara en la escena.
 
 <img src="3d-view.resources/3d-view-scene-toolbar-environment.png" width="24" /> <b>Mostrar entorno</b>
 
-Este botón alterna la visualización del entorno de la escena. La misma configuración se encuentra en el conjunto acoplado Propiedades después de ir a <b>Entorno > Editar</b> en la barra de menú de la vista 3D.
+Este botón alterna la visualización del entorno de la escena. La misma configuración se encuentra en el dock Propiedades después de ir a <b>Entorno > Editar</b> en la barra de menús del Vista 3D.
 
 <br>
 

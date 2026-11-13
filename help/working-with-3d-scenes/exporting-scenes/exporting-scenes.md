@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Exportar escenas
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '366'
 ht-degree: 0%
@@ -82,4 +82,4 @@ Los archivos exportados siguen esta estructura:
 
 Las texturas se exportan en un directorio junto al archivo exportado y se les asigna su nombre, con un sufijo ‘<b>\_texturas</b>’.
 
-Utilizan el formato <b>PNG</b>, excepto texturas HDR (coma flotante) que usan el formato <b>EXR</b>.
+Utilizan el formato <b>PNG</b>, excepto HDR texturas (coma flotante) que usan el formato <b>EXR</b>.

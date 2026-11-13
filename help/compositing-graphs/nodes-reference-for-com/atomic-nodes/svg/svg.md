@@ -10,7 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -50,7 +50,7 @@ Puede crear el nodo desde cero o soltar un archivo de SVG en la vista de gráfic
 
 >[!TIP]
 >
-> Las imágenes de SVG generadas o importadas se pueden editar mediante las [herramientas de edición vectorial](../../../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md) del conjunto acoplado de la [vista en 2D](../../../../interface/2d-view/2d-view.md).
+> Las imágenes de SVG generadas o importadas se pueden editar mediante las [herramientas de edición vectorial](../../../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md) del conjunto acoplado [Vista 2D](../../../../interface/2d-view/2d-view.md).
 
 >[!IMPORTANT]
 >

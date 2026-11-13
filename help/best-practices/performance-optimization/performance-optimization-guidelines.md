@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/best-practices/performance-optimization-guidelines.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Conozca las directrices de optimización del rendimiento de Substance 3D Designer para mejorar el rendimiento de los gráficos y reducir el tiempo de procesamiento.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices > Performance optimization guidelines
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Directrices de optimización del rendimiento
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1027'
 ht-degree: 0%
-
 ---
-
 
 # Directrices de optimización del rendimiento
 
@@ -70,7 +68,7 @@ La versión de CPU del Substance Engine (SSE2) *no* es compatible con color de 1
 +++
 
 +++Minimizar el tamaño de salida del nodo siempre que sea posible
-En ocasiones, reducir el tamaño de algunos nodos no afecta al resultado final, pero sí al rendimiento. Por ejemplo, el uso de un nodo Color uniforme establecido en el mismo tamaño de salida que el documento no tiene sentido: El color uniforme debe establecerse en Absoluto [16px x 16px] y el nodo siguiente en Relativo al principal. En general, este truco funciona bien con imágenes de baja frecuencia, como el ruido de Perlin.
+En ocasiones, reducir el tamaño de algunos nodos no afecta al resultado final, pero sí al rendimiento. Por ejemplo, no tiene sentido utilizar un nodo de Color uniforme con el mismo tamaño de salida que el documento: El Color uniforme debe establecerse en Absoluto [16px x 16px] y el nodo siguiente en Relativo al principal. En general, este truco funciona bien con imágenes de baja frecuencia, como el ruido de Perlin.
 
 +++
 
@@ -79,7 +77,7 @@ Esto ralentiza el rendimiento de renderizado.
 
 +++
 
-+++Cuando utilice el nodo Fusión, desactive la fusión de Alpha cuando no sea necesaria
++++Cuando utilice el nodo Fusión, desactive Fusión alfa cuando no sea necesario
 
 
 +++

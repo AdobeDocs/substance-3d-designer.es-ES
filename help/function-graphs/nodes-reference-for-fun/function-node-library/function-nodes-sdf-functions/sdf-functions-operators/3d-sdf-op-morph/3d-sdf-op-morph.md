@@ -1,13 +1,11 @@
 ---
 title: Transformar
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Operador > Transformar
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '102'
 ht-degree: 1%
-
 ---
-
 
 # Transformar
 
@@ -40,6 +38,6 @@ Devuelve la interpolación lineal entre una forma de SDF base y una forma de SDF
 
 |  |  |
 | :--- | :--- |
-| <b>SDF base</b> *Flotador* | Forma SDF base. |
-| <b>SDF de destino</b> *Flotador* | Forma de SDF de destino. |
-| <b>Factor de mezcla</b> *Flotador* | El factor de mezcla utilizado para transformar las formas de entrada, donde 0 es la forma base y 1 la forma de destino. |
+| <b>SDF base</b> *Flotante* | Forma SDF base. |
+| <b>SDF de destino</b> *Flotante* | Forma de SDF de destino. |
+| <b>Factor de mezcla</b> *Flotante* | El factor de mezcla utilizado para transformar las formas de entrada, donde 0 es la forma base y 1 la forma de destino. |

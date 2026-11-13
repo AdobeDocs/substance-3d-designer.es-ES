@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Reemplazo de materiales de escena
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 0%
@@ -37,9 +37,9 @@ La acción &quot;Anular material&quot; se puede encontrar en dos lugares:
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Omitir material: acción en la ventana gráfica de la vista 3D](overriding-scene-materials.resources/overrideMaterialActionViewport.png "Omitir material: acción en la ventana gráfica de la vista 3D"){zoomable="yes"}
+![Omitir material: acción en la ventana gráfica de &#39;Vista 3D&#39;](overriding-scene-materials.resources/overrideMaterialActionViewport.png "Omitir material: acción en la ventana gráfica de &#39;Vista 3D&#39;"){zoomable="yes"}
 
-*Acción en la ventana gráfica de la vista 3D*
+*Acción en el puerto de visualización de Vista 3D*
 
 </td>
 <td style="border: 0;" valign="top">
@@ -56,7 +56,7 @@ En el contexto de Designer, que usa USD para su descripción interna de la escen
 
 >[!NOTE]
 >
-> Las copias se crean en la escena en una carpeta ‘<b>material</b>’ (‘Ámbito’ en USD) bajo la raíz y utilizan el mismo identificador que el original más un sufijo numérico (p. ej.: ‘oxidadoMetal\_0’)
+> Las copias se crean en la escena en una carpeta ‘<b>material</b>’ (‘Scope’ en USD) bajo la raíz y utilizan el mismo identificador que el original más un sufijo numérico (p. ej.: ‘oxidadoMetal\_0’)
 
 Eso significa dos cosas importantes:
 
@@ -99,7 +99,7 @@ La acción se puede encontrar en tres lugares:
 
 ![Restablecer el material al estado de la escena: acción en la ventana gráfica de &#39;Vista 3D&#39;](overriding-scene-materials.resources/resetMaterialToSceneStateActionViewport.png "Restablecer el material al estado de la escena: acción en la ventana gráfica de &#39;Vista 3D&#39;"){zoomable="yes"}
 
-*Acción en la ventana gráfica de la vista 3D*
+*Acción en el puerto de visualización de Vista 3D*
 
 </td>
 <td style="border: 0;" valign="top">

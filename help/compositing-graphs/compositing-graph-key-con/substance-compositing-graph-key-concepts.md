@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Conceptos clave de gráficos de Substance
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '859'
 ht-degree: 1%
@@ -28,7 +28,7 @@ Las entradas, salidas y parámetros expuestos son extremadamente importantes par
 
 * Si no hay salidas, el gráfico <b> no genera nada,</b> no genera ningún dato.
 * Si no hay parámetros expuestos, el gráfico <b> no se puede personalizar </b> de ninguna manera. No se pueden definir aspectos como la intensidad de un efecto, la opacidad de una imagen que se está fusionando, el color de un área específica, etc.
-* Sin entradas significa que, en algunos casos, no podrás personalizar el resultado de un gráfico con <b> tus propios datos de imagen</b>, como mapas de malla horneados a partir de los cuales generar efectos, una imagen de entrada sobre la que realizar un desenfoque o una máscara personalizada para aislar ciertas áreas de una imagen.
+* Sin entradas significa que, en algunos casos, no podrás personalizar el resultado de un gráfico con <b> tus propios datos de imagen</b>, como mapas de malla hechos un bake a partir de los cuales generar efectos, una imagen de entrada sobre la que realizar un desenfoque o una máscara personalizada para aislar ciertas áreas de una imagen.
 
 ## Entradas y salidas
 
