@@ -1,13 +1,11 @@
 ---
 title: Color del asignador de salpicaduras de formas v2
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para gráficos de composición de Substance > Biblioteca de nodos > Generador > Patrón > Color del asignador de salpicaduras de formas v2
-source-git-commit: 824d0741467f908abf5aa8fd658cebe5b5c70b61
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '1948'
 ht-degree: 0%
-
 ---
-
 
 # Color del asignador de salpicaduras de formas v2
 
@@ -43,9 +41,9 @@ Consulte también [Escala de grises del asignador de salpicaduras de formas v2](
 
 >[!TIP]
 > 
-> La muestra de material [**&#39;Rusty bolt&#39;**](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md#material-sample) está disponible para comenzar con los nodos Shape splatter v2.
+> La muestra de material [**&#39;Rusty bolt&#39;**](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md#material-sample) está disponible para comenzar con los nodos Shape splatter v2.
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 <a name="inputs"></a>
 
@@ -97,11 +95,11 @@ Consulte también [Escala de grises del asignador de salpicaduras de formas v2](
 | <b>Número de entrada de patrón</b> *Entero* | Cantidad de imágenes de entrada <b>Pattern input #</b> que se deben asignar a las formas. |
 | <b>Índice de imagen</b> *Entero* | Índice del patrón de entrada de <b>Patrón de entrada #</b> o <b>entrada de Atlas de cuadrícula</b> que se debe asignar a las formas. |
 | <b>Intervalo aleatorio</b> *Entero2* | Intervalo de índices de <b>entrada de patrón #</b> o <b>entrada de Atlas de cuadrícula</b> en los que el patrón se debe seleccionar aleatoriamente para asignarlo a las formas. |
-| <b>Ajuste de HSL</b> *Float3* | Un desplazamiento aplicado uniformemente al tono, la saturación y la luminancia (HSL) de todas las formas. |
-| <b>HSL aleatorio</b> *Float3* | Desplazamiento aleatorio positivo o negativo aplicado al tono, la saturación y la luminancia (HSL) de las formas, hasta los valores especificados. |
-| <b>Opacidad de entrada de color</b> *Flotador* | Intensidad de la contribución de <b>Color input</b> a los colores de las formas, según el <b>modo de fusión de entrada de color</b> seleccionado. |
-| <b>Modo de fusión de entrada de color</b> *Entero* | Operación de fusión de color utilizada para combinar las imágenes de primer plano y de fondo.<br><br>Estas operaciones son idénticas a sus equivalentes en el nodo <b>Blend</b>.<br><br>Modos disponibles:<br>- <b>Copiar</b><br>- <b>Agregar (sobreexposición lineal)</b><br>- <b>Restar</b><br>- <b>Multiplicar</b><br>- <b>Superposición</b> |
-| <b>Ángulo normal aleatorio</b> *Flotador* | Un vector de dirección se genera desde el origen del vector normal hasta un punto aleatorio en la base de un cono alrededor del vector normal, a continuación, el vector normal se fusiona con ese vector de dirección aleatoria.<br><br>Este parámetro ajusta el <i>ángulo del cono</i>, donde 1 es un hemisferio y 0 significa que el vector de dirección es igual al vector normal. |
+| <b>Ajuste de HSL</b> *Flotante3* | Un desplazamiento aplicado uniformemente al tono, la saturación y la luminancia (HSL) de todas las formas. |
+| <b>HSL aleatorio</b> *Flotante3* | Desplazamiento aleatorio positivo o negativo aplicado al tono, la saturación y la luminancia (HSL) de las formas, hasta los valores especificados. |
+| <b>Opacidad de entrada de color</b> *Flotante* | Intensidad de la contribución de <b>Color input</b> a los colores de las formas, según el <b>modo de fusión de entrada de color</b> seleccionado. |
+| <b>Modo de fusión de entrada de color</b> *Entero* | Operación de fusión de color utilizada para combinar las imágenes de primer plano y de fondo.<br><br>Estas operaciones son idénticas a sus equivalentes en el nodo <b>Fusión</b>.<br><br>Modos disponibles:<br>- <b>Copiar</b><br>- <b>Agregar (sobreexposición lineal)</b><br>- <b>Restar</b><br>- <b>Multiplicar</b><br>- <b>Superposición</b> |
+| <b>Ángulo normal aleatorio</b> *Flotante* | Un vector de dirección se genera desde el origen del vector normal hasta un punto aleatorio en la base de un cono alrededor del vector normal, a continuación, el vector normal se fusiona con ese vector de dirección aleatoria.<br><br>Este parámetro ajusta el <i>ángulo del cono</i>, donde 1 es un hemisferio y 0 significa que el vector de dirección es igual al vector normal. |
 | <b>Modo de segmentación</b> *Entero* | Ejes a lo largo de los cuales se debe repetir la textura:<br> - <b>Sin mosaico</b><br> - <b>Mosaico horizontal</b><br> - <b>Mosaico vertical</b><br> - <b>Mosaico H y V</b>: Mosaico combinado horizontal y vertical. |
 | <b>Mosaico UV</b> *Flotante* | Ajusta el mosaico global de las imágenes asignadas a las formas<br><br>Los valores más altos dan como resultado más repeticiones. |
 | <b>Escala de UV</b> *Flotante2* | Ajusta el mosaico de las imágenes asignadas a las formas según el factor especificado, con controles independientes para la escala U y V. Los valores más altos producen más repeticiones. |

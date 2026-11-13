@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: Solucione problemas de Vista 3D en Substance 3D Designer, incluidos problemas de procesamiento, visualización y rendimiento.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Problemas de Vista 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1723'
 ht-degree: 0%
@@ -112,7 +112,7 @@ Puede seguir utilizando el procesador OpenGL de forma predeterminada, utilizando
 4. Establezca la opción &quot;Procesador predeterminado&quot; en &quot;OpenGL (obsoleto)&quot;.
 5. Haga clic en Aceptar para validar los cambios
 
-Ahora, toda la nueva vista 3D utilizará el procesador OpenGL de forma predeterminada, lo que le permitirá seguir trabajando como antes.
+Ahora, todas las Vista 3D nuevas utilizarán el procesador OpenGL de forma predeterminada, lo que le permitirá seguir trabajando como antes.
 
 >[!NOTE]
 >
@@ -165,7 +165,7 @@ Después de trabajar en los datos enviados al **Height** [salida](../../composit
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 
-Asegúrese de que los datos de height *se convierten en normales* que están conectados a la **salida[&#128279;](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)** Normal.
+Asegúrese de que los datos de height *se convierten en normales* que están conectados a la **salida](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)** Normal[.
 
 Al usar la técnica **Desplazamiento de teselación** (ver &quot;El objeto 3D es plano&quot; más arriba), los objetos pueden *deformarse* para seguir los datos del height, pero su superficie *no reaccionará a la luz de forma diferente* hasta que sus *normales* también se modifiquen para tener en cuenta los datos del height.
 
@@ -213,7 +213,7 @@ Después de actualizar Designer a la versión 15.0.0, no puedo encontrar el par�
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 
-Al utilizar los nuevos procesadores (rasterizador y Trazador de ruta de GPU), el &quot;factor de teselación&quot; se encuentra en las propiedades de estos procesadores. En la vista 3D, vaya a <b>Procesador > Editar configuración</b>. La propiedad se mostrará en el conjunto acoplado Propiedades.
+Al utilizar los nuevos procesadores (rasterizador y Trazador de ruta de GPU), el &quot;factor de teselación&quot; se encuentra en las propiedades de estos procesadores. En la Vista 3D, vaya a <b>Procesador > Editar configuración</b>. La propiedad se mostrará en el conjunto acoplado Propiedades.
 
 >[!NOTE]
 >
@@ -231,7 +231,7 @@ El sombreado de los objetos se basa en sus vectores normales, tangentes y binorm
 
 Por ejemplo, una escala de 2 y un sesgo de -1 adapta el valor x de `[0, 1]` a `[-1, 1]` de esta forma: `x * 2 - 1`.
 
-Designer no aplica una escala ni un sesgo normales a menos que se especifiquen mediante una malla 3D. Si falta esa información, se genera una advertencia en la consola al [reemplazar cualquiera de sus materiales](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md):
+Designer no aplica una escala ni un sesgo normales a menos que se especifiquen mediante una malla 3D. Si falta esa información, se genera una advertencia en la consola al [reemplazar cualquiera de sus materiales](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,13 +242,13 @@ Designer no aplica una escala ni un sesgo normales a menos que se especifiquen m
 
 Para escenas exportadas a formatos USD hace un tiempo: Vuelva a exportar la escena con una versión reciente de USD, que incluirá los datos necesarios. Preste atención a las propiedades relacionadas con la escala normal y el sesgo, si los hay, lo que dependerá del software utilizado para exportar la escena.
 
-Cuando [se reemplaza un material](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), Designer procesa la malla y calcula los datos que faltan en relación con sus normales, tangentes y binormales. Si la escala y el sesgo predeterminados de Designer coinciden con los requeridos para la malla, la malla se verá correcta cuando se reemplace.
+Cuando [se reemplaza un material](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), Designer procesa la malla y calcula los datos que faltan en relación con sus normales, tangentes y binormales. Si la escala y el sesgo predeterminados de Designer coinciden con los requeridos para la malla, la malla se verá correcta cuando se reemplace.
 
-## Bloqueo al iniciar la vista 3D
+## Bloqueo al iniciar la Vista 3D
 
 ![(error)](3d-view-issues.resources/error.svg) **Problema**
 
-Designer se bloquea al iniciar la vista 3D, al crear un proyecto, cargar un proyecto o iniciar manualmente una vista 3D.
+Designer crea bloqueos en el momento de iniciar el Vista 3D, al crear un proyecto, al cargar un proyecto o al iniciar manualmente un Vista 3D.
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 

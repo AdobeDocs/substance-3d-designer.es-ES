@@ -1,7 +1,7 @@
 ---
-source-git-commit: d52b7765f51d2f7702d9a6d1b590e24db76c7d9d
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
-source-wordcount: '243'
+source-wordcount: '259'
 ht-degree: 4%
 ---
 # TODO
@@ -41,6 +41,10 @@ ht-degree: 4%
 
 * [Trabajo en curso] Actualizar y completar la página &quot;Métodos abreviados de teclado&quot;
 
+## Cambios
+
+* Reestructurar [Trabajar con splines](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) para dar prioridad a las splines
+
 ## Correcciones
 
 * Solucionar el tamaño de los iconos en [overview.md](help/getting-started/overview/overview.md)
@@ -55,12 +59,18 @@ ht-degree: 4%
 
 - Entender qué bloquea la descarga SBS archivos (Preguntado [aquí](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379))
 - Entender cómo podemos probar páginas en directo sin que sean públicas o se incluyan en los índices de rendimiento
-- Opciones de filtrado del explorador para la lista de ejemplos: ¿Microsite? ([Ejemplo](https://experienceleague.adobe.com/es/tools/campaign-error-codes))
+- Opciones de filtrado del explorador para la lista de ejemplos: ¿Microsite? ([Ejemplo](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
 - Automatizar elemento de muestra de creación
   - Ingestar metadatos desde archivo (JSON, YAML, ...)
   - Miniatura en línea (haga clic para ampliar)
   - Marcador de complejidad en elementos de muestra
 - Proporcionar a los autores de ejemplos SBS herramienta de validación
 - Mencione archivos de SBS descargables desde activos 3D (con suscripción activa)
+
+### Adiciones
+
+* Página de destino
+* Sección &quot;Nuevas funciones&quot;
+* Sección &quot;Funciones&quot; (?)
 
 ¿Micrositio para glosario?

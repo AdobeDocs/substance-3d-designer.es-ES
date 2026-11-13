@@ -1,13 +1,11 @@
 ---
 title: Intersección
 description: Designer > Gráficas de composición de Substance > Referencia de nodos para Substance > Gráficas de composición de nodo > Función SDF > Operador > Intersección
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '75'
 ht-degree: 5%
-
 ---
-
 
 # Intersección
 
@@ -34,7 +32,7 @@ Devuelve el volumen común a dos formas SDF, que es el volumen creado donde se s
 
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/release-notes/version-13-0.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-13-0.html"
 breadcrumb-title: ""
 description: Consulte las notas de la versión de Substance 3D Designer 13.0 para obtener más información sobre los nuevos nodos, Substance Engine 9.0 y nodos de portal.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versión 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: e540abf8ed046d72f116e9e43ae0743c5ae39c24
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
@@ -35,7 +35,7 @@ Esta versión 13.0 trae muchos contenidos nuevos. Encontrará principalmente dos
 * [Herramientas de spline](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md) son una colección de nodos para generar y ajustar splines, así como para usarlas para asignar, dispersar o deformar imágenes.
 * [Las herramientas de trazado](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md) son otro conjunto de nodos que se extraen, en forma de lista de segmentos, de los contornos de una máscara y, a continuación, se editan y mejoran.
 
-Todos estos nodos ofrecerán muchas posibilidades y tendrán, sin duda, un montón de aplicaciones creativas. Echa un vistazo a la sección sobre [trabajar con trazados y Herramientas de spline](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) para ver los conceptos importantes que hay que comprender para familiarizarse con este conjunto de herramientas.
+Todos estos nodos ofrecerán muchas posibilidades y tendrán, sin duda, un montón de aplicaciones creativas. Echa un vistazo a la sección sobre [trabajar con trazados y Herramientas de spline](../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) para ver los conceptos importantes que hay que comprender para familiarizarse con este conjunto de herramientas.
 
 ![Material que usa splines](version-13-0.resources/Splines.png "Material que usa splines")
 

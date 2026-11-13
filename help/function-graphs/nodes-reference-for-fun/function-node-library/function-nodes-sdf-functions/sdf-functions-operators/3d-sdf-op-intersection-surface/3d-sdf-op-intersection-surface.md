@@ -1,13 +1,11 @@
 ---
 title: superficie de intersección
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Operador > Superficie de intersección
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '104'
 ht-degree: 1%
-
 ---
-
 
 # superficie de intersección
 
@@ -34,12 +32,12 @@ Devuelve la superficie de la parte de una forma SDF base que está intersecada p
 
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
 |  |  |
 | :--- | :--- |
-| <b>SDF base</b> *Flotador* | Forma SDF en la que se basa la superficie resultante. |
-| <b>SDF en intersección</b> *Flotador* | Forma SDF que intersecta con la forma SDF base. |
-| <b>Thickness</b> *Flotador* | Thickness de la superficie resultante.<br><br><i>Valor predeterminado: 0,02</i> |
+| <b>SDF base</b> *Flotante* | Forma SDF en la que se basa la superficie resultante. |
+| <b>SDF en intersección</b> *Flotante* | Forma SDF que intersecta con la forma SDF base. |
+| <b>Thickness</b> *Flotante* | Thickness de la superficie resultante.<br><br><i>Valor predeterminado: 0,02</i> |

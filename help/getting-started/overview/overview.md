@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/getting-started/overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/overview.html"
 breadcrumb-title: ""
-description: Obtén una visión general de Substance 3D Designer y descubre sus funciones para crear texturas y materiales de procedimientos.
+description: Obtén una visión general de Substance 3D Designer y descubre sus funciones para crear materiales y texturas procedimientos.
 helpx_creative_field: ""
 helpx_description: Designer > Getting started > Overview
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Información general
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 21ee545724852c876444dcf3ed4a82af8d1e3715
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
 source-wordcount: '923'
 ht-degree: 2%
@@ -34,9 +34,9 @@ Así es como se compara con otras aplicaciones:
 
 En resumen, Substance 3D Designer debe considerarse la aplicación de texturizado más técnica y avanzada disponible.
 
-Le permite crear contenido para casi cualquier caso de uso o escenario. Esto significa que no está limitado a un solo tipo de salida, como un material único/conjunto de texturas para una malla mapeada por UV, sino que puede crear contenido para un conjunto mucho más amplio de usos.
+Le permite crear contenido para casi cualquier caso de uso o escenario. Esto significa que no está limitado a un solo tipo de salida, como un material único/conjunto de texturas para una malla mapeada UV, sino que puede crear contenido para un conjunto mucho más amplio de usos.
 
-Por ejemplo, la mayor parte del contenido inteligente y de procedimiento de Painter y Sampler se creó y exportó desde Designer. Cosas como Alpha de pinceles, generadores, filtros y Materiales base se pueden crear en Designer.
+Por ejemplo, la mayor parte del contenido procedimiento e inteligente de Painter y Sampler se creó y exportó desde Designer. Cosas como Alpha de pinceles, generadores, filtros y Materiales base se pueden crear en Designer.
 
 ## Flujo de trabajo
 
@@ -44,7 +44,7 @@ Substance 3D Designer es un editor basado en nodos que le permite crear contenid
 
 **[No lineal](../../compositing-graphs/substance-compositing-graphs.md):** puede crear una multitud de salidas de textura a la vez. Edite una máscara o un regulador y se volverá a calcular automáticamente cualquier salida conectada. Ya no es necesario crear por separado mapas como color base, rugosidad, normal, etc.
 
-**[No destructivo](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md):** puedes revertir cualquier acción *sin que* pierda nada de tu trabajo. Se vuelve mucho más rápido iterar y experimentar, y encontrar flujos de trabajo aún más eficientes.
+**[No destructivo](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md):** puedes revertir cualquier acción *sin que* pierda nada de tu trabajo. Se vuelve mucho más rápido iterar y experimentar, y encontrar flujos de trabajo aún más eficientes.
 
 **[hacer un bake integrado](../../bakers/bakers.md):** accede a herramientas de hace un bake de malla avanzadas y extremadamente rápidas directamente dentro del software. Ya no es necesario hacer un bake en otro software ni realizar largos procesos de importación y exportación.
 
@@ -76,7 +76,7 @@ Los archivos de Substance son los **archivos de origen principales** para Design
 
 `\*.sbsar`
 
-Los archivos de Substance son<b> archivos de Substance compilados y optimizados</b>. Son mucho más rápidos de calcular y se pueden compartir fácilmente sin problemas de referencia. Los parámetros aún se pueden modificar, pero la edición del gráfico está <b>bloqueada</b>. Substance Archives se puede usar en todas las aplicaciones de Substance 3D y en cualquier aplicación que tenga [Substance 3D integration](https://experienceleague.adobe.com/es/docs/substance-3d/ecosystem/home) (algunas con un plugin externo) como Autodesk 3DS Max &amp; Maya, Unreal Engine o Unity Engine.
+Los archivos de Substance son<b> archivos de Substance compilados y optimizados</b>. Son mucho más rápidos de calcular y se pueden compartir fácilmente sin problemas de referencia. Los parámetros aún se pueden modificar, pero la edición del gráfico está <b>bloqueada</b>. Substance Archives se puede usar en todas las aplicaciones de Substance 3D y en cualquier aplicación que tenga [Substance 3D integration](https://experienceleague.adobe.com/en/docs/substance-3d/ecosystem/home) (algunas con un plugin externo) como Autodesk 3DS Max &amp; Maya, Unreal Engine o Unity Engine.
 
 </td>
 <td style="border: 0;">
@@ -93,7 +93,7 @@ Substance 3D Designer siempre admite la exportación a tipos de archivo estátic
 </tr>
 </table>
 
-Esto generalmente significa que mantendrá su trabajo en formato SBS cuando trabaje dentro de Designer, exportará a SBSAR si el destino lo admite (Painter por ejemplo) o utilizará archivos de mapa de bits estáticos si no hay necesidad o no hay soporte para SBSAR.
+Esto generalmente significa que mantendrá su trabajo en formato SBS cuando trabaje dentro de Designer, exportará a SBSAR si el destino lo admite (Painter, por ejemplo) o utilizará archivos de mapa de bits estáticos si no hay necesidad o no hay soporte para SBSAR.
 
 ## Tipos de recursos
 

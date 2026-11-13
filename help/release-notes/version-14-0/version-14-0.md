@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/release-notes/version-14-0.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-14-0.html"
+breadcrumb-title: ""
 description: Consulte las notas de la versión de Substance 3D Designer 14.0 para obtener más información sobre los nuevos nodos, la navegación por gráficos y las mejoras de rendimiento.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 14.0
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Versión 14.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: e540abf8ed046d72f116e9e43ae0743c5ae39c24
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
-
 ---
-
 
 # Versión 14.0
 
@@ -38,14 +36,14 @@ Esta versión 14.0 trae mucho contenido nuevo con los nuevos nodos que se enumer
 
 * <b>Filtro de Kuwahara</b>: si quieres ir más allá con la estilización, puedes generar algunos efectos pictóricos gracias a los filtros [Anisotropic Kuwahara color](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara/anisotropic-kuwahara.md) / [escala de grises](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara-gra/anisotropic-kuwahara-grayscale.md). En los detalles, aplica un desenfoque direccional anisotrópico que se ajusta a los detalles de la imagen. El resultado es una imagen que parece fluir en la dirección de las formas que contiene.
 
-Estos nodos (Cuantificar color y Kuwahara anisotrópico) se explican en [este tutorial](https://www.adobe.com/go/designer-tutorial-quantize_es). Se muestra cómo utilizarlos para estilizar los materiales, así como para manejar los colores de manera más eficiente e intuitiva.
+Estos nodos (Cuantificar color y Kuwahara anisotrópico) se explican en [este tutorial](https://www.adobe.com/go/designer-tutorial-quantize). Se muestra cómo utilizarlos para estilizar los materiales, así como para manejar los colores de manera más eficiente e intuitiva.
 
 Otros nodos poderosos se unen al partido:
 
 * [<b>Curvatura suave</b>](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-smooth/curvature-smooth.md): esta nueva versión ahora es compatible correctamente con todos los modos de mosaico, añade dos nuevas salidas (convexidad y concavidad) y mejora tanto la precisión como el rendimiento.
-* <b>[Histograma ecualizado](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-equalize/histogram-equalize.md):</b> este nodo ecualiza el histograma de una imagen de escala de grises ajustando los valores para obtener una distribución igual. Estos nodos vienen con dos nodos complementarios: [El histograma se procesa](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-render/histogram-render.md) para mostrar el histograma de la imagen y el [Histograma &#x200B;](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-compute/histogram-compute.md)<b> </b> para codificar un histograma como una fila de píxeles.
+* <b>[Histograma ecualizado](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-equalize/histogram-equalize.md):</b> este nodo ecualiza el histograma de una imagen de escala de grises ajustando los valores para obtener una distribución igual. Estos nodos vienen con dos nodos complementarios: [El histograma se procesa](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-render/histogram-render.md) para mostrar el histograma de la imagen y el [Histograma ](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-compute/histogram-compute.md)<b> </b> para codificar un histograma como una fila de píxeles.
 * <b>[Suavizado de bisel](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/bevel-smooth/bevel-smooth.md):</b> gracias a este, puedes dibujar un degradado o un color plano desde los bordes de una máscara (hacia fuera, hacia dentro o ambos). El nodo [Distancia direccional](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/directional-distance/directional-distance.md)<b> </b>también dibuja degradados pero en una dirección específica.
-* <b>[Normal uncombine](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-uncombine/normal-uncombine.md):</b> Este nodo es el opuesto al nodo [Normal combine](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-combine/normal-combine.md), quita de un mapa normal los detalles de superficie descritos por un mapa de height.
+* <b>[Normal uncombine](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-uncombine/normal-uncombine.md):</b> Este nodo es el opuesto al nodo [Normal combine](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-combine/normal-combine.md), quita de un mapa de normales los detalles de superficie descritos por un mapa de altura.
 
 <table>
 <tr style="border: 0;">
@@ -131,11 +129,11 @@ Normal descombinar
 
 ## Mejoras en la calidad de vida
 
-* Se han mejorado el <b>rendimiento </b> y la <b>capacidad de respuesta</b> al trabajar en grandes proyectos. Por ejemplo, la eliminación de nodos puede ser hasta 75 veces más rápida. El tiempo de [cocción](../../glossary/glossary.md) también se ha reducido para los gráficos que hacen referencia varias veces al mismo mapa de bits.
-* <b>Parámetros heredados</b>: cuando un parámetro es [heredado](../../glossary/glossary.md), en lugar de mostrar el valor predeterminado, ahora mostramos el heredado para que sepa el valor utilizado actualmente. Obtenga más información sobre la herencia en [esta página dedicada de nuestra documentación](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
+* Se han mejorado el <b>rendimiento </b> y la <b>capacidad de respuesta</b> al trabajar en grandes proyectos. Por ejemplo, la eliminación de nodos puede ser hasta 75 veces más rápida. El tiempo de [cocción](../../learning-tutorials/essentials/glossary/glossary.md#cooking) también se ha reducido para los gráficos que hacen referencia varias veces al mismo mapa de bits.
+* <b>Parámetros heredados</b>: cuando un parámetro es [heredado](../../learning-tutorials/essentials/glossary/glossary.md#inheritance), en lugar de mostrar el valor predeterminado, ahora mostramos el heredado para que sepa el valor utilizado actualmente. Obtenga más información sobre la herencia en [esta página dedicada de nuestra documentación](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
 * <b>La compatibilidad con Trackpad</b> en MacOS se ha rediseñado por completo para que sea más natural y esté en línea con otro software. También se ha rediseñado el desplazamiento de nodos más allá de los bordes de [Graph View](../../interface/the-graph-view/the-graph-view.md) para que sea más fluido y coherente en todos los sistemas operativos.
 
-* <b>Vista 2D: </b>si la visualización en mosaico está habilitada en la [vista 2D](../../interface/2d-view/2d-view.md), ahora puedes obtener valores incluso para los píxeles que no están en el mosaico original: ayuda mucho comprobar [muestreo](../../glossary/glossary.md) y las transiciones de valores entre los mosaicos.
+* <b>vista 2D: </b>cuando la visualización en mosaico está habilitada en el [vista 2D](../../interface/2d-view/2d-view.md), ahora puedes obtener valores incluso para los píxeles que no están en el mosaico original: ayuda mucho comprobar [muestreo](../../learning-tutorials/essentials/glossary/glossary.md#texture-sampling) y las transiciones de valores entre los mosaicos.
 
 ![vista 2d](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -164,7 +162,7 @@ La API de scripts incluye cuatro nuevos métodos:
 * Métodos para obtener y establecer el tipo de gráfica de una gráfica de composición de Substance: myGraph.setGraphType(&quot;newType&quot;) ; myGraph.getGraphType()
 * Método para abrir un recurso de paquete en su editor (p. ej., un gráfico de Substance en la vista de gráficos): myUIManager.openResourceInEditor(myResource)
 * Método para seleccionar un recurso de paquete en el Explorador (p. ej., un gráfico de Substance): myUIManager.setExplorerSelection(myResource)
-* Método para enmarcar un nodo específico en la vista de gráfico: myUIManager.focusGraphNode(myGraphViewID, myNode)
+* Método para marco de un nodo específico en la vista gráfica: myUIManager.focusGraphNode(myGraphViewID, myNode)
 
 ## Requisitos de la plataforma VFX
 
@@ -195,10 +193,10 @@ Tenga en cuenta que estas actualizaciones tienen dos consecuencias principales:
 * [Contenido] Deformación direccional no uniforme: Defina el valor predeterminado de Asignación de intensidad en 1
 * [Contenido] Añada el sufijo &quot;Color&quot; o &quot;Escala de grises&quot; a todas las etiquetas de nodo que tengan estas versiones
 * [Contenido] Si se anula el &quot;ruido blanco&quot;, solo se mantiene &quot;ruido blanco rápido&quot;
-* [Content] Pase al nodo &#39;Negate Float1&#39; en el gráfico de funciones del Substance
+* [Content] Desierta el nodo &quot;Negate Flotante1&quot; en el gráfico de funciones del Substance
 * [Contenido] Cambie el nombre &quot;Cuantizar color&quot; por &quot;Cuantificar color (simple)&quot;
-* [Vista 2D] Visualización de valores en el panel de información para píxeles fuera del rango 0-1
-* [Motor]&#x200B;[Texto] Nuevo kerning para algunas fuentes
+* [vista 2D] Visualización de valores en el panel de información para píxeles fuera del rango 0-1
+* [Motor][Texto] Nuevo kerning para algunas fuentes
 * [Graph] Mejora el tiempo de invalidación al editar subgráficos profundos mientras usas la edición en contexto
 * [Vinculador] No duplicar mapas de bits en SBSASM
 * [Parámetros] Añada un nuevo widget de &quot;función&quot; para todos los tipos de parámetros de entrada
@@ -209,7 +207,7 @@ Tenga en cuenta que estas actualizaciones tienen dos consecuencias principales:
 * [Branding] Nueva marca para la pantalla de bienvenida y la ventana Acerca de
 * [Mapa de degradado] Añade una forma de desplazar todas las teclas y el bucle
 * [Biblioteca] Cambiar todos los filtros predeterminados a mayúsculas y minúsculas de oración
-* [API] Método Add para encuadrar un nodo específico en la ventana gráfica de la vista de gráficos
+* [API] Método Add para marco de un nodo específico en la ventana gráfica de la vista de gráficos
 * [API] Añadir método para abrir un recurso de paquete en su editor (p. ej., un gráfico de Substance en la vista de gráficos)
 * [API] Añadir método para seleccionar un recurso de paquete en el Explorador (p. ej., un gráfico de Substance)
 * [API] Agregue métodos para obtener y establecer el tipo de gráfico de un gráfico de composición de Substance
@@ -229,17 +227,17 @@ Tenga en cuenta que estas actualizaciones tienen dos consecuencias principales:
 
 ### Correcciones
 
-* [Bakers] Bloqueo al retocar una escena cuyo nombre de archivo se ha cambiado
-* [Bakers] Bloqueo al guardar el ajuste preestablecido de bakers en un archivo JSON
+* [Baker] Bloqueo al retocar una escena en el que se ha cambiado el nombre de archivo
+* [Bakeres] Bloqueo al guardar bakeres preestablecidos en Archivo JSON
 * [Content] &#39;Dispersión en spline&#39;: Exponer parámetro alfa de imagen de entrada
 * [Contenido] &#39;Color del Sampler de mosaico&#39;: falta la expresión visibleif
 * [Contenido] Ruido anisotrópico: valor negativo para la cantidad X/Y produce un resultado incorrecto
 * [Contenido] Ruido anisotrópico: Problema de segmentación al utilizar un valor impar como cantidad X y sin smoothness
 * [Content] Función de distribución normal: una posición incorrecta de max() puede provocar NaN
 * [Contenido] Las sombras TRAO, Bent Normal y RT no funcionan correctamente en algunas plataformas
-* [Contenido] Color de fusión de salpicaduras de formas: Los mapas normales de OpenGL no se mezclan correctamente
+* [Contenido] Color de Fusión de salpicaduras de formas: Los mapas de normales de OpenGL no se fusionan correctamente
 * [Contenido] Espacio injustificado después del prefijo &quot;Multi&quot; en las etiquetas de nodo
-* [Dependencies] Bloqueo al mover un gráfico dentro de un paquete o entre paquetes
+* [Dependencias] Bloqueo al mover el gráfico dentro de los paquetes o entre ellos
 * [Motor] Error de precisión en nodos de deformación que afectan a los nodos de desenfoque de Pendiente
 * [Motor] La capa SBSAR en SD no puede leer SBSAR con contenido SBSASM > 2 GB
 * [Gráfico de funciones] Resultado incorrecto para 0^n
@@ -252,7 +250,7 @@ Tenga en cuenta que estas actualizaciones tienen dos consecuencias principales:
 * [Seguridad] Vulnerabilidad de escritura fuera de límites del análisis ICO
 * [Security] Anular el uso de algún formato de imagen
 * [Parámetros] La ruta del recurso PKG de mapa de bits no debe poder editarse
-* [Parámetros] Se han solucionado problemas relacionados con la exposición por lotes del parámetro de un procesador de valores
+* [Parámetros] Se han solucionado los problemas relacionados con la exposición/exposición por lotes del parámetro de un procesador de valor.
 * [Parámetros] Los parámetros de cadena se omiten al exponer lotes
 * [Propiedades] Problema de rendimiento al editar un gráfico de funciones con instancias múltiples con propiedades abiertas
 * [SVG] Las ediciones de formas no se aplican en imágenes rasterizadas

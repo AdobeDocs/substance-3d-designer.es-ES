@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
+breadcrumb-title: ""
 description: Aprenda a exponer parámetros en gráficos de composición de Substance 3D Designer para hacer que los materiales sean personalizables y reutilizables.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exposing a parameter
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Exposición de un parámetro
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 69056338cc47db71e0754c72495d33a2a3c36dea
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 4%
-
 ---
-
 
 # Exposición de un parámetro
 
 La exposición de parámetros es una de las herramientas más potentes y es clave para abrir los gráficos a otras aplicaciones como Substance 3D Painter, Substance 3D Sampler e integraciones de Substance para Maya y 3DS Max.
 
-Esta página explica todos los conceptos necesarios para comenzar a exponer. Se recomienda [que primero conozca lo que es una instancia de gráfico](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) antes de continuar en esta página. También es bueno tener una idea de[&#x200B; la diferencia entre Publish y exportar, así como los tipos de archivo involucrados.](../../../getting-started/overview/overview.md)
+Esta página explica todos los conceptos necesarios para comenzar a exponer. Se recomienda [que primero conozca lo que es una instancia de gráfico](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) antes de continuar en esta página. También es bueno tener una idea de[ la diferencia entre Publish y exportar, así como los tipos de archivo involucrados.](../../../getting-started/overview/overview.md)
 
 ![Visualización simplificada de parámetros](exposing-a-parameter.resources/parameters-5.png "Visualización simplificada de parámetros")
 
@@ -91,9 +89,9 @@ Al exponer un parámetro, este método será un poco más lento que el anterior.
 1. Elija <b>Parámetros de exposición por lotes...</b> en el menú desplegable
 1. Aparece el cuadro de diálogo <b>Exposición por lotes</b>, que le permite personalizar la exposición de todos los <b>parámetros específicos</b> de un nodo
 1. Use <b>Todos</b>, <b>Ninguno</b> o casillas de verificación específicas para decidir qué parámetros exponer
-1. Haga clic en un nombre de parámetro en la columna <b>Identificador de entrada de gráfico</b> de la lista para cambiar su nombre.
+1. Haga clic en un nombre de parámetro en la columna <b>identificador de entrada de gráficos</b> de la lista para cambiar su nombre.
 1. Haga clic en un <b>nombre de grupo</b> en la columna <b>Grupo de entrada de gráficos</b> de la lista para agregar un (sub)grupo para un parámetro específico
-1. Use los cuadros de entrada de tipo <b>Graph input identifier</b> y <b>Graph input group</b> de la parte inferior para agregar prefijos, sufijos y grupos de entrada a todos los parámetros expuestos a la vez. Todos estos valores se aplican sobre la configuración por parámetro.
+1. Use los cuadros de tipo <b>identificador de entrada de gráficos</b> y <b>Grupo de entrada de gráficos</b> de la parte inferior para agregar prefijos, sufijos y grupos de entrada a todos los parámetros expuestos a la vez. Todos estos valores se aplican sobre la configuración por parámetro.
 1. Haga clic en <b>Aceptar</b> para confirmar y mostrar todos los parámetros seleccionados. Los nombres de los parámetros ahora muestran *blue* para confirmar que se exponen los parámetros, así como un botón ![](exposing-a-parameter.resources/image2020-9-17-15-35-46.png) <b>Editar función</b>.
 
 ## Limitaciones
@@ -104,7 +102,7 @@ Hay algunas limitaciones relacionadas con la exposición de parámetros, como se
 | --- | --- |
 | [Gradación De Degradado](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md), [Editor De Curvas](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md), [Fuente](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md), [Histograma De Niveles](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | Requerir widgets que no estén disponibles para los parámetros creados por el usuario. |
 
-Otra limitación importante está relacionada con [parámetros estáticos](../../../glossary/glossary.md). No se pueden cambiar en un [recurso de Substance 3D publicado (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
+Otra limitación importante está relacionada con [parámetros estáticos](../../../learning-tutorials/essentials/glossary/glossary.md#static-parameter). No se pueden cambiar en un [recurso de Substance 3D publicado (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
 
 Los parámetros estáticos, a diferencia de los parámetros dinámicos, *no se pueden editar sobre la marcha* después de que el gráfico se haya *preparado*, es decir, procesado para ejecutar su algoritmo de forma rápida y eficaz. La cocción se produce en Designer cada vez que el gráfico se *edita* o *publica*.
 
@@ -146,7 +144,7 @@ Todos los parámetros expuestos se muestran en la ficha Parámetros de entrada. 
 1. <b>Predeterminado</b>: Valor predeterminado en el que comienza el parámetro. Este es también el valor utilizado en el gráfico al previsualizar nodos. Trate de utilizar un valor fácil y utilizable aquí, evitar casos extremos.
 1. <b>Mín.</b>: valor mínimo para la IU.
 1. <b>Máx.</b>: valor máximo para la IU.
-1. <b>Abrazadera</b>: Establezca si Mín y Máx son límites suaves o estrictos (permita al usuario superar los límites).
+1. <b>Ajustar</b>: Establezca si Mín y Máx son límites suaves o estrictos (permita al usuario superar los límites).
 1. <b>Paso</b>:Set la precisión o granularidad del valor.
 1. <b>Datos del usuario</b>: datos del usuario personalizados, disponibles para cualquier propósito.
 1. <b>Visible si</b>: sistema de expresión especial para mostrar u ocultar parámetros en función de condiciones externas. Consulte [Visible si: controlar la visibilidad de entradas, salidas y parámetros](../../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md)

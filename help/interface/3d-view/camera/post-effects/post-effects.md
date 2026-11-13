@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/3d-view/camera/post-effects.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/camera/post-effects.html"
 breadcrumb-title: ""
 description: Aplique efectos de posprocesamiento a la cámara de vista 3D para mejorar la previsualización y visualización de materiales.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Efectos de posprocesamiento
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 4%
@@ -24,7 +24,7 @@ En las propiedades de la cámara, puede activar efectos de posprocesamiento para
 
 Estos efectos se desarrollan internamente y solo están disponibles para los procesadores Rasterizer y de Trazador de ruta de GPU [renderers](../../../../interface/3d-view/3d-renderers/3d-renderers.md).
 
-Cualquier efecto de publicación habilitado al guardar [recursos de escena 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) o [archivos de estado de escena](../../../../working-with-3d-scenes/working-with-3d-scenes.md) se guardará como parte del estado de escena.
+Cualquier efecto de publicación habilitado al guardar [recursos de escena 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) o [archivos de estado de escena](../../../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) se guardará como parte del estado de escena.
 
 ## Asignación de tonos
 
@@ -252,7 +252,7 @@ Esto permite mejorar la coherencia de color entre aplicaciones. Por ejemplo, el 
 
 Simula el efecto en la cámara de halos de luz que sangran hacia fuera desde áreas muy brillantes a áreas que reciben menos luz.
 
-El efecto se ve influenciado por la iluminación de la escena, la exposición de la cámara y los materiales emisores.
+El efecto se ve influenciado por la iluminación de la escena, la exposición de la cámara y los materiales del emisivo.
 
 +++Umbral
 El valor de luminancia por encima del cual la floración debe ser visible.

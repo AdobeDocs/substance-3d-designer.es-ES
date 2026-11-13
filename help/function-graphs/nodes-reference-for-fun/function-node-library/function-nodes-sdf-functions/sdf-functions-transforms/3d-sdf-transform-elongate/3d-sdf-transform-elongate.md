@@ -1,13 +1,11 @@
 ---
 title: Alargar
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance de composición > Biblioteca de nodos > Función SDF > Transformar > Alargar
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '132'
 ht-degree: 1%
-
 ---
-
 
 # Alargar
 
@@ -34,13 +32,13 @@ Alargar una forma SDF desde una posición ajustable.<br>Extiende linealmente de 
 
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Flotador* | Forma SDF de entrada. |
-| <b>Alargamiento</b> *Float3* | Longitud de alargamiento en los ejes X, Y, Z. |
-| <b>Posición central</b> *Float3* | Posición del espacio mundial desde la que se alargará la forma.<br>Es decir, la posición del sector que se alarga. |
-| <b>P</b> *Float3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |
+| <b>SDF</b> *Flotante* | Forma SDF de entrada. |
+| <b>Alargamiento</b> *Flotante3* | Longitud de alargamiento en los ejes X, Y, Z. |
+| <b>Posición central</b> *Flotante3* | Posición del espacio mundial desde la que se alargará la forma.<br>Es decir, la posición del sector que se alarga. |
+| <b>P</b> *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |

@@ -1,22 +1,20 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/output-size.html"
-breadcrumb-title: ''
-description: Configure los ajustes de tamaño de salida para que los Substance que componen gráficos controlen la resolución y la calidad de la textura.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/output-size.html"
+breadcrumb-title: ""
+description: Configure los ajustes de tamaño de salida para Substance que componen gráficos para controlar la resolución y la calidad de la textura.
 helpx_creative_field: ""
 helpx_description: Designer > Substance graphs > Output size
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Tamaño de salida
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 46563ec789547cc1add76655dbad02f5099927a6
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
-
 ---
-
 
 # Tamaño de salida
 
@@ -36,9 +34,9 @@ Es el primero de los <b>parámetros base</b> de un gráfico y, junto con el <b>f
 
 ## Potencia de 2 valores
 
-El parámetro Tamaño de salida determina la resolución de la salida *texture* por un gráfico o nodo.
+El parámetro Tamaño de salida determina la resolución del resultado *textura* por un gráfico o nodo.
 
-Textura que es un objeto en el cálculo gráfico sujeto a algunas restricciones impuestas por la forma en que el hardware de procesamiento gráfico realiza sus cálculos. Una de estas restricciones es que la textura debe representar una imagen cuyo número de píxeles en X e Y es una *potencia de dos*.
+Una textura que es un objeto en el cálculo gráfico sujeto a algunas restricciones impuestas por la forma en que el hardware de procesamiento gráfico realiza sus cálculos. Una de estas restricciones es que la textura debe representar una imagen cuyo número de píxeles en X e Y es una *potencia de dos*.
 
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
@@ -64,11 +62,11 @@ Esto también se aplica cuando el valor Tamaño de salida está controlado por u
 >[!IMPORTANT]
 >
 > Aumentar o reducir la resolución tanto en X como en Y multiplica o divide el recuento de píxeles por *4*, lo que tiene un impacto significativo en el *rendimiento* y el *espacio de memoria* de un gráfico.\
-> Por lo tanto, recomendamos encarecidamente usar la *resolución más baja* que realmente se necesita para obtener el resultado deseado. Mantener las resoluciones bajo control es una de nuestras [directrices de optimización del rendimiento](../../best-practices/performance-optimization/performance-optimization-guidelines.md).
+> Por lo tanto, recomendamos encarecidamente usar la *resolución más baja* que realmente se necesita para obtener el resultado deseado. Mantener las resoluciones bajo control es una de nuestras [directrices de optimización del rendimiento](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md).
 
 >[!NOTE]
 >
-> En [Gráficos de funciones](../../function-graphs/function-graphs.md), las `$size` y `$sizelog2` [variables del sistema](../../function-graphs/variables/system-variables/system-variables.md) devuelven un valor Float2 que coincide con la resolución actual del nodo o gráfico como un número de píxeles sin formato o potencia de dos respectivamente.\
+> En [Gráficos de funciones](../../function-graphs/function-graphs.md), las `$size` y `$sizelog2` [variables del sistema](../../function-graphs/variables/system-variables/system-variables.md) devuelven un valor de Flotante2 que coincide con la resolución actual del nodo o gráfico como un número de píxeles sin formato o potencia de dos respectivamente.\
 > Por ejemplo, para una imagen 1024\*512, `$size` devuelve `(1024,512)` mientras que `$sizelog2` devuelve `(10,9)`.
 
 ## Tamaño relativo
@@ -77,7 +75,7 @@ Cuando la propiedad Tamaño de salida usa un valor *Relativo a...* [método de h
 
 Los modificadores relativos al intervalo de resolución heredado van de -12 a +12 en una escala logarítmica, siendo el valor predeterminado 0. Esto significa que cada paso por encima o por debajo da como resultado la duplicación o reducción a la mitad de la resolución. La tabla de la derecha proporciona un ejemplo de cómo cambia la resolución relativa en una dimensión para un valor heredado de 9 (es decir, 512 = 2^9) y 11 (es decir, 2048 = 2^11):
 
-Observe que por encima de 8196, el tamaño es *limitado*. Este límite se controla mediante la configuración <b>Límite de tamaño de cocción</b> en la sección <b>General</b> de [Preferencias](../../interface/preferences-window/preferences-window.md). Tenga en cuenta que trabajar con resoluciones muy grandes conlleva un coste de rendimiento proporcional y un espacio de memoria exponencial. Además, los límites en el procesamiento de gráficos establecen un límite máximo del tamaño máximo de una textura.
+Observe que por encima de 8196, el tamaño es *limitado*. Este límite se controla mediante la configuración <b>Límite de tamaño de cocción</b> en la sección <b>General</b> de [Preferencias](../../interface/preferences-window/preferences-window.md). Tenga en cuenta que trabajar con resoluciones muy grandes conlleva un coste de rendimiento proporcional y un espacio de memoria exponencial. Además, los límites en el procesamiento de gráficos establecen un límite máximo para el tamaño máximo de una textura.
 
 | -5 | -4 | -3 | -2 | -1 | 0 | +1 | +2 | +3 | +4 | +5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -94,7 +92,7 @@ En la mayoría de los casos, el [método de herencia](../../compositing-graphs/i
 
 * Gráfico: *Relativo al primario*
 * Nodo: *Relativo a la entrada*: en este caso se utilizan los valores heredados por la [entrada principal](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) del nodo
-* Nodo [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absolute*: consulta la página [Recurso de mapa de bits](../../resources/bitmap-resource/bitmap-resource.md) y las [directrices de optimización del rendimiento](../../best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por qué
+* Nodo [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absolute*: consulta la página [Recurso de mapa de bits](../../resources/bitmap-resource/bitmap-resource.md) y las [directrices de optimización del rendimiento](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por qué
 
 Para mostrar las propiedades de un nodo o gráfico, haga clic en ese elemento y, a continuación, en el panel [Propiedades](../../interface/properties/properties.md), busque la propiedad <b>Tamaño de salida</b> en la sección <b>Parámetros base</b>. Haga clic en el menú desplegable del método de herencia y seleccione el método de herencia deseado.
 

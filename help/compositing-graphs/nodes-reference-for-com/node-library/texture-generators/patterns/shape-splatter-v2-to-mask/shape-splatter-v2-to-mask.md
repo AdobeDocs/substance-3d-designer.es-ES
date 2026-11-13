@@ -1,13 +1,11 @@
 ---
 title: Dispersión de forma v2 en máscara
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para gráficos de composición de Substance > Biblioteca de nodos > Generador > Patrón > Forma de salpicaduras v2 para enmascarar
-source-git-commit: f688c618b01d3ca8059e67cf0797268e44e94b17
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '621'
 ht-degree: 0%
-
 ---
-
 
 # Dispersión de forma v2 en máscara
 
@@ -40,9 +38,9 @@ Calcula una máscara a partir de una selección de formas generadas por el nodo 
 
 >[!TIP]
 > 
-> La muestra de material [**&#39;Rusty bolt&#39;**](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md#material-sample) está disponible para comenzar con los nodos Shape splatter v2.
+> La muestra de material [**&#39;Rusty bolt&#39;**](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md#material-sample) está disponible para comenzar con los nodos Shape splatter v2.
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 <a name="inputs"></a>
 
@@ -68,7 +66,7 @@ Calcula una máscara a partir de una selección de formas generadas por el nodo 
 |:--------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <b>Salida</b> *Entero* | Los valores utilizados para las formas seleccionadas en la máscara de salida.<br><br>- <b>Máscara binaria:</b> Todas las formas seleccionadas usan un valor de 1.<br>- <b>Id. de forma (entero):</b> Las formas seleccionadas usan su identificador único. (Id.)<br>- <b>Id. de material (entero):</b> Las formas seleccionadas usan su Id. de material.<br>- <b>Id. de forma (normalizado):</b> Las formas seleccionadas usan su identificador (Id.) único asignado al intervalo [0, 1] desde el Id. seleccionado más bajo hasta el más alto.<br>- <b>Id. de material (normalizado):</b> Las formas seleccionadas usan su Id. de material asignado al intervalo [0, 1] desde el Id. de material seleccionado más bajo hasta el más alto. |
 | <b>Intervalo de inicio del identificador de forma</b> *Entero* | El identificador exclusivo de forma (ID) utilizado como inicio del intervalo de selección. (Incluido) |
-| <b>Intervalo final de Id. de forma</b> *Entero* | Identificador único de forma (ID) utilizado como final del intervalo de selección. (Incluido) |
+| <b>Intervalo final de Id. de forma</b> *Entero* | El identificador exclusivo de forma (ID) utilizado como final del intervalo de selección. (Incluido) |
 | <b>Desplazamiento de Id. de forma</b> *Entero* | Desplaza los identificadores únicos de las formas según el valor especificado, en el contexto del intervalo de selección.<br><br>Esto facilita el desplazamiento de la selección actual por el valor especificado sin tener que ajustar manualmente los límites inicial y final. |
 | <b>Combinación de máscara de id. de material/patrón</b> *Entero* | Se especificó el operador lógico utilizado para combinar la selección por identificador único (ID) con la selección por ID de material/ID de patrón.<br><br>- <b>Ninguno:</b> Omitir el ID de material/ID de patrón completamente para la selección.<br>- <b>Y:</b> Las formas seleccionadas deben incluirse en los intervalos ID de material e ID de material/ID de patrón. (Incluye menos formas)<br>- <b>O:</b> Las formas seleccionadas deben incluirse en los intervalos ID. o ID. de material/ID. de patrón. (Incluye más formas) |
 | <b>Intervalo de inicio de material/ID de patrón</b> *Entero* | El ID de material o el ID de patrón* utilizado como inicio del intervalo de selección. (Incluido)<br><br><b>*:</b> Consulte la descripción del nodo para obtener más información. |
