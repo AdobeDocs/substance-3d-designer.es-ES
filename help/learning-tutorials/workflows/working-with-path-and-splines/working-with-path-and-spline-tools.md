@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Aprenda a trabajar con trazados y herramientas de spline para crear patrones procedimientos y formas orgánicas en los gráficos.
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: Uso de Herramientas de spline de trazado
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ Las rutas y las herramientas de spline requieren cálculos intensivos, por lo qu
 
 Observará una mejora significativa del rendimiento al cambiar cualquiera de estas dos configuraciones al estado recomendado.
 
-![Herramientas de ruta en la biblioteca](working-with-path-and-spline-tools.resources/PathsTools.jpg "Herramientas de ruta en la biblioteca")
+![Herramientas de ruta en la biblioteca](working-with-path-and-spline-tools.resources/PathsTools.jpg "Herramientas de ruta en la biblioteca"){align="center" width="80%" zoomable="yes"}
 
 ## Herramientas de Ruta
 
@@ -96,7 +96,7 @@ El [Polígono de trazados](../../../compositing-graphs/nodes-reference-for-com/n
 También se pueden extraer rutas de una imagen en escala de grises mediante el nodo [Mask to Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md).\
 Esta es actualmente la única forma de producir formas complejas, y te permite aprovechar toda la biblioteca de [nodos de gráficos Substance](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md) para producir las formas que eventualmente se convertirán en trazados.
 
-![Nodos de generación de rutas](working-with-path-and-spline-tools.resources/paths_generation.png "Nodos de generación de rutas"){width="600px"}
+![Nodos de generación de rutas](working-with-path-and-spline-tools.resources/paths_generation.png "Nodos de generación de rutas"){align="center" width="80%" zoomable="yes"}
 
 ### Edición de trazados
 
@@ -136,7 +136,7 @@ Una combinación muy útil para aprovechar el conjunto de herramientas de spline
 
 <b>Máscara > Máscara a trazados > Trazados a spline</b>
 
-![Rutas a spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Rutas a spline")
+![Rutas a spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Rutas a spline"){align="center" width="80%" zoomable="yes"}
 
 ### Especificaciones de formato de trazado
 
@@ -145,7 +145,7 @@ Esta codificación sigue una especificación descrita en la página [Especificac
 
 Puede usar esta especificación para producir sus propios nodos con este formato y aprovechar al máximo los nodos [Paths Vertex Processor](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md).
 
-![Herramientas de spline en la biblioteca](working-with-path-and-spline-tools.resources/SplineTools.jpg "Herramientas de spline en la biblioteca")
+![Herramientas de spline en la biblioteca](working-with-path-and-spline-tools.resources/SplineTools.jpg "Herramientas de spline en la biblioteca"){align="center" width="80%" zoomable="yes"}
 
 ## Herramientas de Spline
 
@@ -184,7 +184,7 @@ Por lo tanto, es muy importante tener en cuenta el orden en el que se añaden la
 
 Esto afecta a los nodos que necesitan combinar splines, como [Puente spline (lista)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [Asignador de puente spline](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) y [Lista de combinación spline](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md).
 
-![Anexar splines con modos de creación de vínculos](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Anexar splines con modos de creación de vínculos")
+![Anexar splines con modos de creación de vínculos](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Anexar splines con modos de creación de vínculos"){align="center" width="80%" zoomable="yes"}
 
 ### Entradas y salidas polinomiales
 
@@ -211,7 +211,7 @@ Esta vista previa se puede ajustar en los parámetros del nodo, mediante los par
 </td>
 <td style="border: 0;" valign="top">
 
-![Salida de vista previa en nodo de spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Salida de vista previa en nodo de spline")
+![Salida de vista previa en nodo de spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Salida de vista previa en nodo de spline"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ Esta vista previa se puede ajustar en los parámetros del nodo, mediante los par
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### Procesar como segmentos
 
@@ -228,7 +228,7 @@ Las splines son curvas sin resolución inherente, lo que significa que se pueden
 Para dibujar una spline como píxeles, el conjunto de herramientas las simplifica en líneas o segmentos dibujados a lo largo de la trayectoria de las splines.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Spline procesado como segmentos](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "Spline procesado como segmentos")
 
