@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/output.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/output.html"
 breadcrumb-title: ""
 description: ""
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Salida
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '793'
 ht-degree: 0%
@@ -22,7 +23,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Salida](output.resources/comp_output_1.png "Nodo atómico: Salida"){width="100%"}
+![Nodo atómico: Salida](../atomic-nodes.resources/comp_output.png "Nodo atómico: Salida"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -57,10 +58,10 @@ Cada gráfico de Substance debe tener *al menos un nodo de salida*. Si no existe
 
 |                             |                                                                                                                                                                                                                                                                                                                                      |
 |-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <b>Identificador</b> *Cadena* | Identificador único de la salida. Esta propiedad no se puede dejar en blanco y no puede contener caracteres especiales ni espacios.   El identificador se utiliza porque la etiqueta del nodo es la propiedad &#39;Label&#39; que se deja en blanco. También se puede usar para nombrar [texturas exportadas](../../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md). |
+| <b>Identificador</b> *Cadena* | El identificador único de la salida. Esta propiedad no se puede dejar en blanco y no puede contener caracteres especiales ni espacios.   El identificador se utiliza porque la etiqueta del nodo es la propiedad &#39;Label&#39; que se deja en blanco. También se puede usar para nombrar [texturas exportadas](../../../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md). |
 | <b>Descripción</b> *Cadena* | La descripción opcional que se utiliza como información sobre herramientas de la salida son los gráficos de Substance. |
 | <b>Etiqueta</b> *Cadena* | Se utiliza como etiqueta para el nodo de salida y su conector correspondiente en [nodos de instancia](../../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) que representan este gráfico. La etiqueta puede contener espacios y caracteres especiales. |
-| <b>Datos de usuario</b> *Cadena* | Metadatos opcionales que pueden utilizarse para operaciones de filtrado específicas. [Substance 3D Painter](https://www.adobe.com/es/products/substance3d/apps/painter.html) usa estos datos para [controlar algunas características](https://experienceleague.adobe.com/es/docs/substance-3d-painter/using/content/creating-custom-effects/user-data). |
+| <b>Datos de usuario</b> *Cadena* | Metadatos opcionales que pueden utilizarse para operaciones de filtrado específicas. [Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) usa estos datos para [controlar algunas características](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/user-data). |
 | <b>Grupo</b> *Cadena* | Atributo utilizado para agrupar resultados para los [modos de creación de vínculos](../../../../interface/the-graph-view/link-creation-modes/link-creation-modes.md) de Designer.   Las salidas con un atributo &#39;Group&#39; idéntico se presentan como una única conexión en el modo de creación de vínculos &#39;Compact Material&#39;. |
 
 ## Atributos de integración
@@ -79,17 +80,17 @@ Por lo tanto, no afectan al formato de [exportaciones de mapas de bits](../../..
 
 +++
 
-### Función de los usos en la vista 3D
+### Acerca del papel de los usos en la Vista 3D
 
-Dado que las salidas de gráficos a menudo están pensadas para ser el resultado final de un canal de textura específico, las salidas se pueden enviar automáticamente al muestreador adecuado del sombreado utilizado en la vista 3D.
+Dado que las salidas de gráficos a menudo están pensadas para ser el resultado final de un canal de textura específico, las salidas se pueden enviar automáticamente al muestreador adecuado del sombreador utilizado en la Vista 3D.
 
-De hecho, una salida cuya propiedad <b>Usage</b> *coincida con un uso de muestra* en la vista 3D se conectará a ese muestreador. Por ejemplo, una salida con un uso de `basecolor` se conectará al muestreador `basecolor` del sombreador de vista 3D. (Más información: [Ver datos en vista 3D](../../../../interface/3d-view/3d-view.md#view-data-in-3d-view))
+De hecho, una salida cuya propiedad <b>Usage</b> *coincida con un uso de muestra* en la Vista 3D se conectará a ese muestreador. Por ejemplo, una salida con un uso de `basecolor` se conectará al muestreador `basecolor` del sombreador. (Más información: [Ver datos en vista 3D](../../../../interface/3d-view/3d-view.md#view-data-in-3d-view))
 
-Haga clic en RMB en un área vacía en la [vista de gráfico](../../../../interface/the-graph-view/the-graph-view.md) y seleccione la opción <b>Ver resultados en vista 3D</b> en el menú contextual para conectar todas las salidas a las muestras de vista 3D con *usos coincidentes*.
+Haga clic en RMB en un área vacía en la [vista de gráfico](../../../../interface/the-graph-view/the-graph-view.md) y seleccione la opción <b>Ver salidas en vista 3D</b> en el menú contextual para conectar todas las salidas a los muestreadores de Vista 3D con *usos coincidentes*.
 
 >[!IMPORTANT]
 >
-> Si se configuran varios usos para, por ejemplo, asignar usos a canales en una textura empaquetada, solo el *primer uso* de la lista se conectará a la vista 3D. Esta es una limitación conocida.
+> Si se configuran varios usos para, por ejemplo, asignar usos a canales en una textura empaquetada, solo el *primer uso* de la lista se conectará a la Vista 3D. Esta es una limitación conocida.
 
 ## Salida predeterminada
 

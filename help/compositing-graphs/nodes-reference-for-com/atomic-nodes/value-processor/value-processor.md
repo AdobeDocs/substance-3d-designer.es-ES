@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/value-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/value-processor.html"
 breadcrumb-title: ""
 description: Utilice el nodo Procesador de valor para procesar y manipular valores de textura mediante operaciones matemáticas para ajustes personalizados.
 helpx_creative_field: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Procesador de valor
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '156'
+source-wordcount: '170'
 ht-degree: 3%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Procesador de valores](value-processor.resources/comp_valueprocessor_1.png "Nodo atómico: Procesador de valores"){width="100%"}
+![Nodo atómico: Procesador de valor](../atomic-nodes.resources/comp_valueprocessor.png "Nodo atómico: Procesador de valor"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -31,7 +32,7 @@ ht-degree: 3%
 
 Calcula un [gráfico de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) y genera su resultado.
 
-Es comparable a un [procesador de píxeles](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md), con la diferencia de que no calcula una función para cada píxel, sino un solo valor y lo hace [disponible en un gráfico de Substance](../../../../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md).
+Es comparable a un [Procesador de píxeles](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md), con la diferencia de que no calcula una función para cada píxel, sino un solo valor y lo hace [disponible en un gráfico de Substance](../../../../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md).
 
 </td>
 </tr>
@@ -49,15 +50,16 @@ Es comparable a un [procesador de píxeles](../../../../compositing-graphs/nodes
 >[!TIP]
 >
 > Este nodo es un buen punto de partida para obtener información acerca de [gráficos de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
 > Asimismo, tenga en cuenta que trabajar con este tipo de gráfico y realizar operaciones matemáticas es obligatorio para obtener cualquier elemento de este nodo.
+> 
+> La página del nodo [Procesador de píxeles](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) proporciona proyectos de ejemplo útiles para trabajar con gráficos de funciones.
 
 
 ## Parámetros
 
 |  |  |
 | --- | --- |
-| <b>Función de procesador de valores</b> *Cualquier tipo de valor disponible* | [Gráfico de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) evaluado para calcular el valor de salida. |
+| <b>Función de Procesador de valor</b> *Cualquier tipo de valor disponible* | [Gráfico de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) evaluado para calcular el valor de salida. |
 
 ## Conectores de entrada
 

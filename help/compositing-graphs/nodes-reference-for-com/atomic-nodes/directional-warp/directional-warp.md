@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-warp.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-warp.html"
 breadcrumb-title: ""
-description: Utilice el nodo Deformación direccional para aplicar distorsión direccional a las texturas para crear efectos de flujo y movimiento.
+description: Utilice el nodo Deformación direccional para aplicar una distorsión direccional a las texturas para crear efectos de flujo y movimiento.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Directional warp
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Deformación direccional
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '231'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Deformación direccional](directional-warp.resources/comp_directionalwarp_1.png "Nodo atómico: Deformación direccional"){width="100%"}
+![Nodo atómico: Deformación direccional](../atomic-nodes.resources/comp_directionalwarp.png "Nodo atómico: Deformación direccional"){width="200px"}
 
 **<b>En:</b> nodos atómicos**
 
@@ -53,10 +54,10 @@ El nodo Deformar es un nodo bastante sencillo pero útil que sirve como base par
 
 |  |  |
 | --- | --- |
-| <b>Intensidad</b> *Flotador* | Define la intensidad de la deformación. |
-| <b>Ángulo de deformación</b> *Flotador* | Define el ángulo del efecto de deformación, en número de vueltas. |
-| <b>Modo de filtrado de entrada</b> *Booleano* | Controla si se usa el filtrado más cercano o bilineal para muestrear <b>Input</b>. |
-| <b>Desplazamiento del mapa de intensidad</b> *Flotador* | Este valor se resta de los valores de imagen <b>Intensity input</b>. |
+| <b>Intensidad</b> *Flotante* | Define la intensidad de la deformación. |
+| <b>Ángulo de deformación</b> *Flotante* | Define el ángulo del efecto de deformación, en número de vueltas. |
+| <b>modo de filtro de entrada</b> *Booleano* | Controla si se usa el filtrado más cercano o bilineal para muestrear <b>Input</b>. |
+| <b>Desplazamiento del mapa de intensidad</b> *Flotante* | Este valor se resta de los valores de imagen <b>Intensity input</b>. |
 
 ## Conectores de entrada
 

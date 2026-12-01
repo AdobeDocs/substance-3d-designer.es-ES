@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/grayscale-conversion.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/grayscale-conversion.html"
 breadcrumb-title: ""
 description: Utilice el nodo Conversión de escala de grises para convertir texturas de color a escala de grises mediante distintos métodos de conversión.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Conversión de escala de grises
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '278'
 ht-degree: 7%
@@ -22,7 +23,7 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Conversión de escala de grises](grayscale-conversion.resources/comp_grayscaleconversion_1.png "Nodo atómico: Conversión en escala de grises"){width="100%"}
+![Nodo atómico: Conversión de escala de grises](../atomic-nodes.resources/comp_grayscaleconversion.png "Nodo atómico: Conversión en escala de grises"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -57,9 +58,9 @@ Esto significa que, por lo general, un nodo de conversión de escala de grises s
 
 |  |  |
 | --- | --- |
-| <b>Grosores de canal</b> *Float4* | Define el grosor de cada uno de los canales RGBA en la conversión de escala de grises.   De forma predeterminada, se realiza una división uniforme entre los canales del RGB. |
-| <b>Acoplar alfa</b> *Booleano* | Establece el comportamiento del Alpha en el resultado final de la escala de grises, ya que los valores de escala de grises no pueden contener información del Alpha.   Cuando es *True*, la conversión de escala de grises se multiplica por el canal Alpha de la imagen de entrada |
-| <b>Valor de fondo</b> *Flotador* | Establece el valor de fondo base cuando la entrada tiene una máscara alfa. Es decir, determina qué píxeles deben tratarse como transparentes.   *Disponible cuando &#39;Acoplar alfa&#39; está establecido en &#39;Verdadero&#39;.* |
+| <b>Grosores de canal</b> *Flotante4* | Define el grosor de cada uno de los canales RGBA en la conversión de escala de grises.   De forma predeterminada, se realiza una división uniforme entre los canales del RGB. |
+| <b>Acoplar alfa</b> *Booleano* | Establece el comportamiento del Alpha en el resultado final de la escala de grises, ya que los valores de escala de grises no pueden contener información del Alpha.   Cuando *True*, la conversión de escala de grises se multiplica por el canal alfa de la imagen de entrada |
+| <b>Valor de fondo</b> *Flotante* | Establece el valor de fondo base cuando la entrada tiene una máscara alfa. Es decir, determina qué píxeles deben tratarse como transparentes.   *Disponible cuando &#39;Acoplar alfa&#39; está establecido en &#39;Verdadero&#39;.* |
 
 ## Conectores de entrada
 

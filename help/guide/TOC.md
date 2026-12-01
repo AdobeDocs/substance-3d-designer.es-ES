@@ -3,16 +3,46 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 4790fe9a3e4ad3a136dd903aac71df90bc792ef2
 workflow-type: tm+mt
-source-wordcount: '1905'
+source-wordcount: '1992'
 ht-degree: 21%
 ---
 
 # Substance 3D Designer {#using}
 
 + [Guía del usuario](/help/home/home.md)
++ {hide-from-toc}Tutoriales y aprendizaje{#learning-tutorials}
+  + [Centro de aprendizaje](/help/learning-tutorials/learning-hub.md)
+  + [Introducción](/help/learning-tutorials/getting-started/getting-started.md)
+  + Aspectos básicos{#essentials}
+    + Conceptos clave{#key-concepts}
+      + [Conceptos clave de gráficos de Substance](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+    + Prácticas recomendadas{#best-practices}
+      + [Prácticas recomendadas](/help/learning-tutorials/essentials/best-practices/best-practices.md)
+      + [Directrices de reducción de tamaño de archivo](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
+      + [Etiqueta de creación de gráficos](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+      + [Directrices de optimización del rendimiento](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
+    + [Glosario](/help/learning-tutorials/essentials/glossary/glossary.md)
+    + [Muestras](/help/learning-tutorials/all-samples/all-samples.md)
+  + Flujos de trabajo{#workflows}
+    + [Guías de flujo de trabajo](/help/learning-tutorials/workflows/workflows.md)
+    + Trabajo con escenas 3D{#working-with-3d-scenes}
+      + [Trabajo con escenas 3D](/help/learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)
+      + [Reemplazo de materiales de escena](/help/learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
+      + [Extracción de valores y texturas de materiales](/help/learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md)
+      + [Exportar escenas](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
+    + [Uso de splines](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
+    + [Trabajar con Funciones SDF](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 + [Glosario](/help/glossary/glossary.md)
++ {hide-from-toc} Antes de comenzar{#before-you-start}
+  + [Antes de empezar](/help/before-you-start/before-you-start.md)
+  + [Activación y licencias](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
+  + [Requisitos del sistema](/help/before-you-start/system-requirements/system-requirements.md)
+  + Información general{#overview}
+    + [Información general](/help/before-you-start/overview/overview.md)
+    + [¿Qué es un paquete? (archivo .sbs)](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
+  + [Descripción general del flujo de trabajo](/help/before-you-start/workflow-overview/workflow-overview.md)
 + Introducción{#getting-started}
   + [Introducción](/help/getting-started/getting-started.md)
   + [Activación y licencias](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
@@ -46,6 +76,7 @@ ht-degree: 21%
       + [Marco](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [Comentario](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [Pin](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
+  + {hide-from-toc}[Métodos abreviados de teclado](/help/interface/shortcuts/shortcuts.md)
   + Biblioteca{#library}
     + [Biblioteca](/help/interface/the-library/the-library.md)
     + [Administración de contenido y filtros personalizados](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -75,6 +106,8 @@ ht-degree: 21%
     + [Gráficos vectoriales - recurso de SVG](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [Herramientas de edición de vectores](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [Recurso de escena 3D](/help/resources/3d-scene-resource/3d-scene-resource.md)
+  + {hide-from-toc}[Importando archivos de Photoshop](/help/resources/psd-resource/psd-resource.md)
+  + {hide-from-toc}[Importando archivos de Illustrator](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF - Formato de Intercambio de Aspecto](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [Recurso de fuente](/help/resources/font-resource/font-resource.md)
   + [Advertencias de dependencias](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -764,6 +797,7 @@ ht-degree: 21%
 + Notas de la versión{#release-notes}
   + [Notas de la versión](/help/release-notes/release-notes.md)
   + [Todos los cambios](/help/release-notes/all-changes/all-changes.md)
+  + {hide-from-toc}[Versión 16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [Versión 16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [Versión 15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [Versión 15.0](/help/release-notes/version-15-0/version-15-0.md)

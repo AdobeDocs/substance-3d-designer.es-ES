@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
+breadcrumb-title: ""
 description: Obtenga más información sobre los modos de fusión disponibles en Substance 3D Designer para combinar texturas con diferentes efectos de composición.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Blend > Blending modes
@@ -8,19 +8,18 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Modos de fusión
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 989234054615406114d2f7664ebee6f8c86f4bf2
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '555'
 ht-degree: 2%
-
 ---
-
 
 # Modos de fusión
 
-El nodo [Blend](../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) ofrece los siguientes modos de fusión:
+El nodo [Fusión](../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) ofrece los siguientes modos de fusión:
 
 ## Copiar
 
@@ -30,11 +29,11 @@ El modo de fusión *Copiar* solo colocará el primer plano sobre el fondo.
 
 Para las imágenes en color, el canal alfa se tiene en cuenta de forma predeterminada en la opacidad.
 
-Esto se puede cambiar mediante el parámetro &quot;Fusión de Alpha&quot;.
+Esto se puede cambiar mediante el parámetro &quot;Mezcla alfa&quot;.
 
 ![Modo de fusión: Copiar (2)](blending-modes-description.resources/image2015-8-20-14-15-29.png "Modo de fusión: Copiar (2)"){zoomable="yes"}
 
-## Añadir (Sobreexposición lineal)
+## Agregar (Sobreexposición lineal)
 
 El modo de fusión *Agregar* agregará el valor de entrada de primer plano a cada píxel correspondiente del fondo.
 
@@ -69,7 +68,7 @@ El modo de fusión *Agregar Sub* funciona de la siguiente manera:
 
 El modo de fusión *Max* elegirá el valor más alto entre el fondo y el primer plano.
 
-![Modo de fusión: Máx. (aclarar)](blending-modes-description.resources/image2015-8-20-9-40-12.png "Modo de fusión: Máx. (aclarar)"){zoomable="yes"}
+![Modo de fusión: Máx. (Aclarar)](blending-modes-description.resources/image2015-8-20-9-40-12.png "Modo de fusión: Máx. (Aclarar)"){zoomable="yes"}
 
 ## Mín. (Oscurecer)
 
@@ -100,7 +99,7 @@ El modo de fusión *Dividir* dividirá el valor de los píxeles de entrada de fo
 
 El modo de fusión *Superposición* combina los modos de fusión Multiplicar y Trama:
 
-* &#x200B;
+* 
   * Si el valor del píxel de la capa inferior es inferior a 0,5, se aplica una fusión de tipo *Multiply*
   * Si el valor del píxel de la capa inferior es superior a 0,5, se aplica una fusión de tipo *Screen*
 
@@ -116,8 +115,8 @@ El resultado es el efecto contrario al multiplicar y siempre es igual o superior
 
 ## Luz suave
 
-El modo de fusión Luz suave crea un resultado sutil más claro u oscuro en función del brillo del color frontal.
+El modo de fusión de Luz suave crea un resultado sutil más claro u oscuro en función del brillo del color frontal.
 
-Los colores de fusión con un brillo superior al 50 % aclararán los píxeles de fondo y los colores con un brillo inferior al 50 % oscurecerán los píxeles de fondo.
+Los colores de Fusión con un brillo superior al 50 % aclararán los píxeles de fondo y los colores con un brillo inferior al 50 % oscurecerán los píxeles de fondo.
 
 ![Modo de fusión: Luz suave](blending-modes-description.resources/image2015-8-20-9-42-32.png "Modo de fusión: Luz suave"){zoomable="yes"}

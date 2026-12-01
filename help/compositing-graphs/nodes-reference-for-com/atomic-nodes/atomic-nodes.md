@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes.html"
 breadcrumb-title: ""
 description: Accede a los nodos atómicos en Substance 3D Designer para realizar operaciones básicas, como entradas, salidas, fusión y ajustes de color.
 helpx_creative_field: ""
@@ -10,10 +10,11 @@ helpx_tags: ""
 title: Nodos atómicos
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '353'
-ht-degree: 12%
+ht-degree: 13%
 ---
 
 # Nodos atómicos
@@ -22,18 +23,18 @@ Los nodos atómicos son los componentes básicos de los gráficos de Substance.
 
 Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../interface/the-library/the-library.md) están construidos a partir de nodos atómicos, en caso de que los descompongas en su nivel más bajo.
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Nodo atómico: Bitmap](atomic-nodes.resources/comp_bitmap_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
+[![Nodo atómico: Bitmap](atomic-nodes.resources/comp_bitmap.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 [Mapa de bits](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atómico: Fusionar](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
+[![Nodo atómico: Fusión](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
 [Fusión](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
@@ -56,13 +57,13 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 
 [![Nodo atómico: Desenfoque direccional](atomic-nodes.resources/comp_dirmotionblur.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
-[Desenfoque direccional](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md) [&#128279;](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
+[Desenfoque direccional](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)[](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -102,7 +103,7 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -142,7 +143,7 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -182,7 +183,7 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -193,7 +194,7 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atómico: Mezcla de canales](atomic-nodes.resources/comp_shuffle_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
+[![Nodo atómico: Mezcla de canales](atomic-nodes.resources/comp_shuffle.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
 [Orden aleatorio de canales](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
@@ -222,7 +223,7 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -247,12 +248,8 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 </td>
 <td style="border: 0;" valign="top">
 
-
-
 </td>
 <td style="border: 0;" valign="top">
-
-
 
 </td>
 </tr>
@@ -262,28 +259,28 @@ Todos los demás nodos de gráfica de Substance de la [Biblioteca](../../../inte
 
 Hay varias formas de crear nodos atómicos en los gráficos de Substance:
 
-### <b>La paleta de nodos</b>
+### La paleta de nodos
 
-![](atomic-nodes.resources/atomic-bar.png)
+![](atomic-nodes.resources/node-palette.png)
 
 La paleta de nodos se encuentra en la [barra de herramientas de la Vista de gráficos](../../../interface/the-graph-view/the-graph-view.md) y proporciona acceso fácil a los nodos atómicos: simplemente haga clic en un nodo o arrástrelo al gráfico.
 
-La paleta se activa mediante este botón: ![](atomic-nodes.resources/node-palette-toggle.png)
+La paleta se activa mediante este botón:  ![](atomic-nodes.resources/node-palette-toggle.png)
 
-### <b>El menú de nodos</b>
+### El menú de nodos
 
 Pulse *Barra espaciadora* o *Tabulador* en la Vista de gráficos y se mostrará una lista de nodos en la que se pueden realizar búsquedas y se mostrarán todos los nodos atómicos de forma predeterminada.
 
 El campo de búsqueda te permite examinar [todos los demás nodos de la biblioteca](../../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md), incluido [tu propio contenido](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) (si se agrega).
 
-### <b>Menú contextual del gráfico</b>
+### El menú contextual del gráfico
 
 Haga clic con el botón derecho en el gráfico y vaya al submenú &quot;Añadir nodo&quot; para acceder a una lista de nodos atómicos.
 
-### <b>La biblioteca</b>
+### La biblioteca
 
 La categoría &#39;Nodos atómicos&#39; de [Biblioteca](../../../interface/the-library/the-library.md) aloja todos los nodos atómicos. Se pueden arrastrar y soltar en una gráfica de Substance.
 
-### <b>Métodos abreviados de teclado</b>
+### Mét. abreviados de teclado
 
 Puedes definir [tus propios métodos abreviados de teclado](../../../interface/preferences-window/preferences-window.md) para crear instantáneamente cualquier nodo de un gráfico, incluidos los nodos atómicos.

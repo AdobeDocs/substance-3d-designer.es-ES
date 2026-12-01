@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
 description: Utilice el nodo Desenfoque direccional para aplicar efectos de desenfoque en una dirección específica para crear efectos de desenfoque de movimiento y de rayas.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Desenfoque direccional
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Desenfoque direccional](directional-blur.resources/comp_dirmotionblur_1.png "Nodo atómico: Desenfoque direccional"){width="100%"}
+![Nodo atómico: Desenfoque direccional](../atomic-nodes.resources/comp_dirmotionblur.png "Nodo atómico: Desenfoque direccional"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -83,7 +84,7 @@ Las siguientes imágenes muestran el desenfoque direccional y el [desenfoque ani
 
 |  |  |
 | --- | --- |
-| <b>Entrada</b> *Escala de grises/Color* [PRINCIPAL](../../../../glossary/glossary.md) | Imagen que se va a procesar. |
+| <b>Entrada</b> *Escala de grises/Color* [PRINCIPAL](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | Imagen que se va a procesar. |
 
 
 ## Ejemplos
