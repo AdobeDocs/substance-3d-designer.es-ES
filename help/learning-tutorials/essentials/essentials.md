@@ -42,7 +42,7 @@ Conjunto de términos y definiciones relevantes para trabajar en Designer.
 </td>
 <td style="border: 0;" valign="top">
 
-[![Guía de PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![Guía de PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/es/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Entiende en profundidad la representación basada en la física (PBR por sus siglas en inglés) y cómo aplicar sus principios al crear materiales.
 
