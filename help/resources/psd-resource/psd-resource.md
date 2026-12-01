@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer admite la extracción del lienzo y las capas de archivos de Adobe Photoshop (`.psd`) en [recursos de mapa de bits](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Las capas](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) son el componente individual de una ilustración en un archivo de Photoshop. Cada capa se extrae en un recurso de mapa de bits independiente.
+[Las capas](https://helpx.adobe.com/es/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) son el componente individual de una ilustración en un archivo de Photoshop. Cada capa se extrae en un recurso de mapa de bits independiente.
 
 </td>
 </tr>
