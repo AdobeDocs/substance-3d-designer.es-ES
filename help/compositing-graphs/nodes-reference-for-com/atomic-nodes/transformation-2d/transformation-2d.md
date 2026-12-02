@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Transformación 2D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 5%
@@ -22,7 +23,7 @@ ht-degree: 5%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Transformación 2D](transformation-2d.resources/comp_transformation_1.png "Nodo atómico: Transformación 2D"){width="100%"}
+![Nodo atómico: Transformación 2D](../atomic-nodes.resources/comp_transformation.png "Nodo atómico: Transformación 2D"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -54,7 +55,7 @@ Sin embargo, no puede ser una coincidencia perfecta para ciertas aplicaciones, p
 >
 > Desactivación del mosaico
 > 
-> Establezca el [método de herencia](../../../../glossary/glossary.md) del &#39;Modo de segmentación&#39; [parámetro base](../../../../glossary/glossary.md) en &#39;Absoluto&#39;, que luego le permite establecer el valor del parámetro en &#39;Sin segmentación&#39;:
+> Establezca el [método de herencia](../../../../learning-tutorials/essentials/glossary/glossary.md#i) del &#39;Modo de segmentación&#39; [parámetro base](../../../../learning-tutorials/essentials/glossary/glossary.md#b) en &#39;Absoluto&#39;, que luego le permite establecer el valor del parámetro en &#39;Sin segmentación&#39;:
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 
@@ -69,8 +70,8 @@ Sin embargo, no puede ser una coincidencia perfecta para ciertas aplicaciones, p
 | --- | --- |
 | <b>Matriz de transformación</b> *Flotante4* | Abra el transformar matriz subyacente para la edición directa. Permite cambiar la rotación y la escala. También se puede ajustar a través del gizmo de la Vista 2D.   Advertencia: no se correlacionan directamente con la vista y son ajustes relativos que se pueden aplicar por pasos. |
 | <b>Desplazamiento</b> *Flotante2* | Define el desplazamiento 2D de la imagen. Permite cambiar la posición o el desplazamiento También se puede ajustar mediante el gizmo en el Vista 2D.   Se relaciona directamente con la salida de Vista 2D. |
-| <b>Modo Mipmap</b> *Entero* | Permite cambiar a un nivel manual [mipmap](../../../../glossary/glossary.md), que reduce los artefactos de una imagen mediante el filtrado de texturas. |
-| <b>Nivel de mapa MIP</b> *Entero* | Establece el nivel [mipmap](../../../../glossary/glossary.md) que se va a usar.     *Disponible cuando &#39;Mipmap mode&#39; está establecido en &#39;Manual&#39;* |
+| <b>Modo Mipmap</b> *Entero* | Permite cambiar a un nivel manual [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m), que reduce los artefactos de una imagen mediante el filtrado de texturas. |
+| <b>Nivel de mapa MIP</b> *Entero* | Establece el nivel [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m) que se va a usar.     *Disponible cuando &#39;Mipmap mode&#39; está establecido en &#39;Manual&#39;* |
 | <b>Color mate</b> *Flotante4* | El color utilizado como fondo cuando el mosaico de la transformación está desactivado. Es decir, establece el color utilizado cuando la entrada transformada no cubre un área de la salida.   Se puede hacer transparente si se trabaja en color RGBA. |
 | <b>Filtrado</b> *Entero* | Define el método de disminución de resolución utilizado. No funciona particularmente bien con la reducción del Nivel de mapa MIP. |
 

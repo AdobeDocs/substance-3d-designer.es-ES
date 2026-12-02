@@ -10,9 +10,10 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '321'
+source-wordcount: '331'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: FX-Map](fx-map.resources/fxmap.png "Nodo atómico: FX-Map"){width="100%"}
+![Nodo atómico: FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Nodo atómico: FX-Map"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -65,7 +66,7 @@ Tenga en cuenta que, a diferencia de otros nodos, la mayoría del comportamiento
 | <b>Fondo</b> *Flotante/Flotante4* | Define el color inicial del fondo en el que se deben componer los resultados. |
 | <b>Área de procesamiento</b> *Flotante4* | Permite definir el rango de píxeles inicial para cada lado del mapa de efectos, lo que produce un efecto estirado. |
 | <b>Región de mosaico</b> *Flotante4* | Permite desplazar la distancia de mosaico del FX-Map. |
-| <b>Sacar fuera</b> *Booleano* | Realiza una optimización mediante [selección](../../../../glossary/glossary.md) de patrones que se encuentran fuera del intervalo normal. |
+| <b>Sacar fuera</b> *Booleano* | Realiza una optimización mediante [selección](../../../../learning-tutorials/essentials/glossary/glossary.md#c) de patrones que se encuentran fuera del intervalo normal. |
 | <b>Rugosidad</b> *Flotante* | Funciona como un multiplicador de profundidad y opacidad. Aplica un sesgo al proceso de fusión de mapa de divisas. |
 | <b>Opacidad global</b> *Flotante* | Define la opacidad global de la salida del mapa de efectos. |
 
@@ -84,3 +85,10 @@ Tenga en cuenta que, a diferencia de otros nodos, la mayoría del comportamiento
 ## Ejemplos
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## Proyectos de muestra
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>

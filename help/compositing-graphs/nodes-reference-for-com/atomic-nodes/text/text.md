@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Texto
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 1%
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Text](text.resources/comp_text_1.png "Atomic node: Texto"){width="100%"}
+![Nodo atómico: Text](../atomic-nodes.resources/comp_text.png "Atomic node: Texto"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -58,12 +59,12 @@ Cuando se publica en sbsar un gráfico que utiliza texto, la fuente se incrusta 
 | <b>Modo de color</b> *Booleano* | Alterna entre una imagen de salida en escala de grises y en color. |
 | <b>Texto</b> *Cadena* | Determina la descripción del texto. |
 | <b>Fuente</b> *Cadena* | El recurso de fuente utilizado para representar el texto. |
-| <b>Tamaño de fuente</b> *Flotador* | Tamaño de fuente del texto en puntos. |
+| <b>Tamaño de fuente</b> *Flotante* | Tamaño de fuente del texto en puntos. |
 | <b>Alineación</b> *Entero* | Establece la alineación del texto como izquierda, centro (predeterminado) o derecha. |
-| <b>Transformación</b> *Float4* | Matriz de transformación 2x2 aplicada al texto procesado. |
-| <b>Posición</b> *Float2* | Posición del texto en la imagen de salida. |
-| <b>Fondo</b> *Float/Float4* | Color de fondo de la imagen de salida. |
-| <b>Color de fuente</b> *Float/Float4* | El color del texto. |
+| <b>Transformación</b> *Flotante4* | Matriz de transformación 2x2 aplicada al texto procesado. |
+| <b>Posición</b> *Flotante2* | Posición del texto en la imagen de salida. |
+| <b>Fondo</b> *Flotante/Flotante4* | Color de fondo de la imagen de salida. |
+| <b>Color de fuente</b> *Flotante/Flotante4* | El color del texto. |
 
 ## Conectores de entrada
 

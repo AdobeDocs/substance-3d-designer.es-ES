@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Orden aleatorio de canales
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '267'
 ht-degree: 7%
@@ -22,7 +23,7 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Reorganización de canales](channel-shuffle.resources/comp_shuffle.png "Nodo atómico: Mezcla de canales"){width="100%"}
+![Nodo atómico: Reorganización de canales](../atomic-nodes.resources/comp_shuffle.png "Nodo atómico: Mezcla de canales"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -58,7 +59,7 @@ El Mezcla de canales tiene opciones básicas, pero en la mayoría de los casos d
 | <b>Canal rojo</b> *Entero* | Elija el canal de origen que se insertará en el canal rojo de la imagen de salida. |
 | <b>Canal verde</b> *Entero* | Elija el canal de origen que se insertará en el canal verde de la imagen de salida. |
 | <b>Canal azul</b> *Entero* | Elija el canal de origen que se insertará en el canal azul de la imagen de salida. |
-| <b>canal de Alpha</b> *Entero* | Elija el canal de origen que se insertará en el canal alfa de la imagen de salida. |
+| <b>Canal alfa</b> *Entero* | Elija el canal de origen que se insertará en el canal alfa de la imagen de salida. |
 
 ## Conectores de entrada
 

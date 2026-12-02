@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Procesador de píxeles
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '359'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Procesador de píxeles](pixel-processor.resources/comp_pixelprocessor_1.png "Nodo atómico: Procesador de píxeles"){width="100%"}
+![Nodo atómico: Procesador de píxeles](../atomic-nodes.resources/comp_pixelprocessor.png "Nodo atómico: Procesador de píxeles"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -51,18 +52,16 @@ De forma similar a [FX-Map](../../../../function-graphs/fxmaps/fxmaps.md), es ne
 
 El Procesador de píxeles es similar al [Procesador de valor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md), que se ejecuta en valores únicos y puede proporcionar una optimización agradable en comparación con el Procesador de píxeles.
 
-Para cualquiera que esté acostumbrado a crear funciones de [sombreador](../../../../glossary/glossary.md) en editores basados en nodos, el Procesador de píxeles debe ofrecer un entorno familiar.
-
+Para cualquiera que esté acostumbrado a crear funciones de [sombreador](../../../../learning-tutorials/essentials/glossary/glossary.md#s) en editores basados en nodos, el Procesador de píxeles debe ofrecer un entorno familiar.
 
 >[!TIP]
 >
-> Hay disponible un archivo de proyecto anotado que muestra los usos simples del nodo de Procesador de píxeles en la sección [Gráficos de Substance de muestra](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) de esta documentación.
+> Consulte la sección [Proyectos de muestra](#sample-projects) que aparece a continuación para empezar a usar Procesadores de píxeles y [gráficos de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> Trabajar con este tipo de gráfica y realizar operaciones matemáticas es obligatorio para obtener cualquier cosa de este nodo.
+>
+> El nodo [Procesador de valor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) también es un buen punto de partida para obtener información sobre .
 > 
-> El nodo [Procesador de valor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) es un buen punto de partida para obtener información acerca de [Substance function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
-> Asimismo, tenga en cuenta que trabajar con este tipo de gráfico y realizar operaciones matemáticas es obligatorio para obtener cualquier elemento de este nodo.
-> 
-> También recomendamos estar familiarizados con el concepto de [UV](../../../../glossary/glossary.md), [muestreo de textura](../../../../glossary/glossary.md) y vectores.
+> También recomendamos estar familiarizados con el concepto de [UV](../../../../learning-tutorials/essentials/glossary/glossary.md#u), [muestreo de textura](../../../../learning-tutorials/essentials/glossary/glossary.md#t) y vectores.
 
 
 ## Parámetros
@@ -70,7 +69,7 @@ Para cualquiera que esté acostumbrado a crear funciones de [sombreador](../../.
 |  |  |
 | --- | --- |
 | <b>Modo de color</b> *Booleano* | Alterna entre una imagen de salida en escala de grises y en color. |
-| <b>Función por píxel</b> *Flotante/Flotante4* | [Gráfico de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) por píxel en la imagen de salida.   Use el nodo [Get Flotante2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) establecido en la variable <b>$pos</b> para tener acceso a la posición [normalizada](../../../../glossary/glossary.md) del píxel actual. |
+| <b>Función por píxel</b> *Flotante/Flotante4* | [Gráfico de funciones de Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) por píxel en la imagen de salida.   Use el nodo [Get Flotante2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) establecido en la variable <b>$pos</b> para tener acceso a la posición [normalizada](../../../../learning-tutorials/essentials/glossary/glossary.md#n) del píxel actual. |
 
 ## Conectores de entrada
 
@@ -82,3 +81,13 @@ Para cualquiera que esté acostumbrado a crear funciones de [sombreador](../../.
 ## Ejemplos
 
 *Próximamente.*
+
+
+## Proyectos de muestra
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
+{{sample-functions-in-sbs-graphs}}
+</table>

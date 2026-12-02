@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Mapa de degradado
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -22,7 +23,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Mapa de degradado](gradient-map.resources/comp_gradient_1.png "Nodo atómico: Mapa de degradado"){width="100%"}
+![Nodo atómico: Mapa de degradado](../atomic-nodes.resources/comp_gradient.png "Nodo atómico: Mapa de degradado"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -57,26 +58,26 @@ El nodo ofrece un editor de degradados avanzado y con muchas funciones para asig
 
 ## Editor de degradado
 
-Esta ventana ofrece controles para editar el degradado de referencia utilizado por el nodo Mapa de degradado para asignar valores de escala de grises a colores.
+Esta ventana ofrece controles para editar el degradado de referencia utilizado por el nodo de Mapa de degradado para asignar valores de escala de grises a los colores.
 
-Se puede abrir desde las <b>propiedades</b> del nodo Mapa de degradado de las siguientes maneras:
+Se puede abrir desde las <b>propiedades</b> del nodo de Mapa de degradado de las siguientes maneras:
 
 * Haga clic en LMB en el botón <b>Editor de degradado</b>;
-* Haga doble clic en LMB en un pin de la barra de degradado. La chincheta seleccionada se seleccionará automáticamente en el Editor de degradado para que pueda editar directamente sus valores.
+* Haga doble clic en LMB en un pin de la barra de degradado. El pin en el que haga clic se seleccionará automáticamente en el Editor de degradado para que pueda editar directamente sus valores.
 
 ![Editor de degradado](gradient-map.resources/image2017-2-17-16-13-5.png "Editor de degradado")
 
-### Edición de los bordes de degradado
+### Edición de los pin de degradado
 
-Los colores y sus posiciones a lo largo del degradado se controlan mediante chinchetas situadas a lo largo de la barra de degradado.
+Los colores y sus posiciones a lo largo del degradado se controlan mediante pin situados a lo largo de la barra de degradado.
 
-Cada borde establece un color en su posición a lo largo del degradado.
+Cada pin establece un color en su posición a lo largo del degradado.
 
-Las partes del degradado antes y después de los bordes primero y último se establecen en los colores de esos bordes respectivamente.
+Las partes del degradado anteriores y posteriores al primer y último pin se establecen en los colores de esos pin respectivamente.
 
 ![Editor de degradado - Vista de degradado](gradient-map.resources/image2017-2-17-17-27-46.png "Editor de degradado - Vista de degradado")
 
-Los siguientes controles están disponibles para editar ubicaciones:
+Los siguientes controles están disponibles para editar pin:
 
 <table>
 <tr style="border: 0;">
@@ -84,14 +85,14 @@ Los siguientes controles están disponibles para editar ubicaciones:
 
 <b>Agregar pin</b>
 
-Haga clic en LMB en el degradado o justo debajo para agregar una marca en la posición en la que hizo clic en la barra de degradado.
+Haga clic en LMB en el degradado o justo debajo para agregar un pin en la posición en la que hizo clic en la barra de degradado.
 
-El nuevo punto se establecerá en el color del degradado en esa posición.
+El nuevo pin se establecerá en el color del degradado en esa posición.
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de degradado - Agregar borde](gradient-map.resources/move-pin.gif "Editor de degradado - Agregar borde")
+![Editor de degradado - Agregar pin](gradient-map.resources/move-pin.gif "Editor de degradado - Agregar pin")
 
 </td>
 </tr>
@@ -103,25 +104,25 @@ El nuevo punto se establecerá en el color del degradado en esa posición.
 
 <b>Mover pin</b>
 
-Mantenga presionada la tecla LMB y arrastre los bordes seleccionados a lo largo de la barra de degradado para moverlos.
+Mantenga presionada la tecla LMB y arrastre los pin seleccionados a lo largo de la barra de degradado para moverlos.
 
-También puede establecer la posición de una chincheta con un valor numérico seleccionándola y usando el parámetro <b>Position</b>. La posición es un valor en el rango [0;1] donde 0 es el inicio del degradado y 1 es su final.
+También puede establecer la posición de un pin con un valor numérico seleccionándolo y utilizando el parámetro <b>Position</b>. La posición es un valor en el rango [0;1] donde 0 es el inicio del degradado y 1 es su final.
 
-![Editor de degradado: parámetro de posición de borde](gradient-map.resources/image2015-8-27-13-56-2.png "Editor de degradado: parámetro de posición de borde")
+![Editor de degradado: parámetro de posición del Pin](gradient-map.resources/image2015-8-27-13-56-2.png "Editor de degradado: parámetro de posición del Pin")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de degradado - Mover borde](gradient-map.resources/movepin2.gif "Editor de degradado - Mover borde")
+![Editor de degradado - Mover pin](gradient-map.resources/movepin2.gif "Editor de degradado - Mover pin")
 
 </td>
 </tr>
 </table>
 
-Cuando se seleccionan varias ubicaciones, todas se pueden mover *simultáneamente*. Cuando uno o más bordes alcanzan y terminan el degradado a medida que se mueven, hay dos comportamientos disponibles en función del botón del ratón utilizado para mover:
+Cuando se seleccionan varios pin, se pueden mover *simultáneamente*. Cuando uno o más pin alcanzan y terminan el degradado a medida que se mueven, hay dos comportamientos disponibles en función del botón del ratón utilizado para mover:
 
-* <b>LMB:</b> Los bordes permanecen al final, lo que significa que se apilarán en esa ubicación a medida que lleguen a ella y sus posiciones relativas cambian;
-* <b>MMB:</b> Los bordes vuelven al otro extremo del degradado, lo que significa que sus posiciones relativas no cambian.
+* <b>LMB:</b> Pin permanecen al final, lo que significa que se apilarán en esa ubicación a medida que lleguen a ella y sus posiciones relativas cambian;
+* Los Pin <b>MMB:</b> vuelven al otro extremo del degradado, lo que significa que sus posiciones relativas no cambian.
 
 <table>
 <tr style="border: 0;">
@@ -129,7 +130,7 @@ Cuando se seleccionan varias ubicaciones, todas se pueden mover *simultáneament
 
 <b>Eliminar pin</b>
 
-Seleccione los bordes y pulse Supr, o bien arrástrelos fuera de la barra de degradado para eliminarlos.
+Seleccione los pin y presione Supr, o arrastre los pin fuera de la barra de degradado para eliminarlos.
 
 </td>
 <td style="border: 0;" valign="top">
@@ -146,7 +147,7 @@ Seleccione los bordes y pulse Supr, o bien arrástrelos fuera de la barra de deg
 
 <b>Invertir posiciones</b>
 
-Refleja las posiciones de los bordes seleccionados en el degradado.
+Refleja las posiciones de los pin seleccionados en el degradado.
 
 </td>
 <td style="border: 0;" valign="top">
@@ -163,7 +164,7 @@ Refleja las posiciones de los bordes seleccionados en el degradado.
 
 <b>Borrar todo</b>
 
-Quita todos los bordes de la barra de degradado.
+Quita todos los pin de la barra de degradado.
 
 </td>
 <td style="border: 0;" valign="top">
@@ -176,23 +177,23 @@ Quita todos los bordes de la barra de degradado.
 
 <b>Invertir colores</b>
 
-Este botón cambia los colores de los bordes seleccionados a su negativo.
+Este botón cambia los colores de los pin seleccionados a sus negativos.
 
 <b>Desaturar</b>
 
-Este botón desaturará los colores establecidos en los bordes seleccionados.
+Este botón desaturará los colores establecidos en los pin seleccionados.
 
 ### Modos de interpolación
 
-Una vez configurados los bordes, puede controlar la transición de los colores de un borde al siguiente mediante los modos de interpolación disponibles:
+Una vez configurados los pin, puede controlar cómo se transfieren los colores de un pin al siguiente mediante los modos de interpolación disponibles:
 
 +++Lineal
-Modo de interpolación predeterminado: aplica una interpolación lineal simple entre cada punto, de modo que el degradado progresa uniformemente.
+Modo de interpolación predeterminado: aplica una interpolación lineal simple entre cada pin, de modo que el degradado progresa uniformemente.
 
 +++
 
 +++Tangentes planos
-Cuando se piensa en la transición entre degradados como curvas Bézier donde los bordes son puntos de la curva, este modo establece que estos puntos tengan tangentes horizontales.
+Cuando se piensa en la transición entre degradados como curvas Bézier donde los pin son puntos de la curva, este modo establece que estos puntos tengan tangentes horizontales.
 
 Esto da como resultado una transición que evoca una interpolación de paso suave.
 
@@ -208,9 +209,9 @@ Cuando se selecciona este modo, el parámetro <b>Smoothness</b> está habilitado
 +++
 
 +++Sin interpolación
-El color solo cambia en la ubicación de los bordes y permanece constante hasta el siguiente borde de la barra de degradado.
+El color solo cambia en la ubicación de un pin y permanece constante hasta el siguiente pin a lo largo de la barra de degradado.
 
-Esto da como resultado pasos duros entre colores y solo los colores establecidos por los bordes están presentes en el degradado.
+Esto da como resultado pasos duros entre colores y solo los colores establecidos por los pin están presentes en el degradado.
 
 +++
 
@@ -289,7 +290,7 @@ La mitad inferior muestra el color utilizado anteriormente. Haga doble clic en L
 </tr>
 </table>
 
-Cuando se seleccionan varias chinchetas, los reguladores RGB, HSV y Alpha se convierten en reguladores delta (?), lo que significa que se utilizan para desplazar el valor de cada chincheta la misma cantidad.
+Cuando se seleccionan varios pin, los reguladores RGB, HSV y Alpha se convierten en reguladores delta (?), lo que significa que se utilizan para desplazar el valor de cada pin en la misma cantidad.
 
 <table>
 <tr style="border: 0;">
@@ -307,7 +308,7 @@ Además, las siguientes funciones están disponibles debajo de la miniatura de c
 
 <b>sRGB</b>: Utilice el espacio de color sRGB para mostrar colores. Cuando está desactivado, se utiliza el espacio de color Lineal;
 
-<b>Flotante:</b> Muestra los valores del RGB, HSV y regulador del Alpha en punto flotante.
+<b>Flotante:</b> Muestra los valores de RGB, HSV y regulador de Alpha en coma flotante.
 
 </td>
 <td width="25.00%" style="border: 0;" valign="top">

@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Desenfocar
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: a22681c0410386966a80a0170c62fae57da6ef74
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '170'
+source-wordcount: '172'
 ht-degree: 6%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 6%
 <tr style="border: 0;">
 <td width="41.60%" style="border: 0;" valign="top">
 
-![Icono de nodo de desenfoque](blur.resources/blur-9.png)
+![Nodo atómico: Desenfocar &#x200B;](../atomic-nodes.resources/comp_blur.png "nodo atómico: Desenfocar"){width="200px"}
 
 **En:** nodos atómicos
 

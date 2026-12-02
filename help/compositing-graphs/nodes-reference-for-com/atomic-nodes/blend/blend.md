@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Fusión
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atómico: Fusión](blend.resources/comp_blend_1.png "Nodo atómico: Fusión"){width="100%"}
+![Nodo atómico: Fusión](../atomic-nodes.resources/comp_blend.png "Nodo atómico: Fusión"){width="200px"}
 
 <b>En:</b> nodos atómicos
 
@@ -58,9 +59,9 @@ Su funcionalidad es similar a tener dos capas una encima de la otra en [Substanc
 |  |  |
 | --- | --- |
 | <b>Opacidad</b> *Flotante* | Opacidad de la capa frontal que se fusiona con el fondo. Funciona independientemente de la entrada Opacidad y actúa como un multiplicador adicional a la misma. |
-| <b>Modo de fusión</b> *Entero* [Estático](../../../../glossary/glossary.md) | Define la operación de fusión que se va a utilizar.   Consulte la [página dedicada sobre los modos de fusión](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
-| <b>Mezcla alfa</b> *Entero* [Estático](../../../../glossary/glossary.md) | Determina el comportamiento de fusión cuando las entradas de color tienen canales alfa:<ul data-preserve-html="true"> <li data-preserve-html="true">Utilizar alfa de origen</li> <li data-preserve-html="true">Ignorar alfa</li> <li data-preserve-html="true">Fusión de alfa recto</li> <li data-preserve-html="true">Mezcla alfa premultiplicada</li> </ul> |
-| <b>Área de recorte</b> *Flotante4* [Estático](../../../../glossary/glossary.md) | Permite definir una región de recorte personalizada que se comporte como una máscara de opacidad adicional. Cualquier área recortada muestra solo el fondo. |
+| <b>Modo de fusión</b> *Entero* [Estático](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Define la operación de fusión que se va a utilizar.   Consulte la [página dedicada sobre los modos de fusión](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
+| <b>Mezcla alfa</b> *Entero* [Estático](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Determina el comportamiento de fusión cuando las entradas de color tienen canales alfa:<ul data-preserve-html="true"> <li data-preserve-html="true">Utilizar alfa de origen</li> <li data-preserve-html="true">Ignorar alfa</li> <li data-preserve-html="true">Fusión de alfa recto</li> <li data-preserve-html="true">Mezcla alfa premultiplicada</li> </ul> |
+| <b>Área de recorte</b> *Flotante4* [Estático](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Permite definir una región de recorte personalizada que se comporte como una máscara de opacidad adicional. Cualquier área recortada muestra solo el fondo. |
 
 ## Conectores de entrada
 
