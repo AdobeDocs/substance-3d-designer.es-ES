@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Aprende a usar Substance 3D Designer para crear materiales, texturas y recursos 3D procedimientos con flujos de trabajo basados en nodos.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Guía del usuario de Substance 3D Designer
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 88a2bf21e97b81476a7a241c085cce21d88bd33d
 workflow-type: tm+mt
 source-wordcount: '267'
 ht-degree: 36%
@@ -25,7 +24,7 @@ ht-degree: 36%
 <tr style="border: 0;">
 <td width="10%" style="border: 0;" valign="top">
 
-![Icono de Substance 3D Designer](../assets/icons/ds-icon.png)
+![Icono de Substance 3D Designer](../assets/icons/ds-icon.png){width="64"}
 
 </td>
 <td width="90%" style="border: 0;" valign="top">

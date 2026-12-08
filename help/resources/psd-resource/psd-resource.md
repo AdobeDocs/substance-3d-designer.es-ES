@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Importación de archivos de Photoshop
 description: Designer > Recursos > Importación de archivos de Photoshop
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Icono de archivo de Adobe Illustrator">
+![Icono de archivo de Photoshop](psd-resource.resources/psd-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer admite la extracción del lienzo y las capas de archivos de Adobe Photoshop (`.psd`) en [recursos de mapa de bits](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Las capas](https://helpx.adobe.com/es/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) son el componente individual de una ilustración en un archivo de Photoshop. Cada capa se extrae en un recurso de mapa de bits independiente.
+[Las capas](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) son el componente individual de una ilustración en un archivo de Photoshop. Cada capa se extrae en un recurso de mapa de bits independiente.
 
 </td>
 </tr>
