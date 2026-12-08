@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ![Trabajo con escenas 3D](working-with-3d-scenes.resources/workingWith3DScenes.png "Trabajo con escenas 3D"){zoomable="yes"}
 
-Designer te permite cargar [escenas 3D](../../essentials/glossary/glossary.md#0-9) para trabajar con materiales en contexto. Puede encontrar una lista de formatos de archivo compatibles para escenas 3D [aquí](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
+Designer te permite cargar [escenas 3D](../../essentials/glossary/glossary.md#0-9) para trabajar con materiales en contexto. Puede encontrar una lista de formatos de archivo compatibles para escenas 3D [aquí](https://experienceleague.adobe.com/es/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
 
 Trabajar en contexto implica [reemplazar](overriding-scene-materials/overriding-scene-materials.md) uno de los [materiales](../../essentials/glossary/glossary.md#m) de la escena para reemplazarlo por un material creado en Designer.\
 Puedes empezar desde cero utilizando cualquiera de las plantillas de gráficos de Substance disponibles en Designer o [extraer valores y texturas](extracting-materials/extracting-materials.md) del material de la escena 3D como punto de partida.

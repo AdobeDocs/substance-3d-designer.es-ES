@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X] Entiende cómo podemos probar páginas en vivo sin que sean públicas o se incluyan en las Condiciones de uso:
   - Página: Agregar `hold: true` a la materia principal
   - Ac: Agregar etiqueta `{hide-from-toc}` en elementos de índice
-- [X] Explore las opciones de filtrado para la lista de ejemplos: ¿Microsite? ([Ejemplo](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
+- [X] Explore las opciones de filtrado para la lista de ejemplos: ¿Microsite? ([Ejemplo](https://experienceleague.adobe.com/es/tools/campaign-error-codes))
   - Evaluar la existencia de una biblioteca en la aplicación
 - [ ] Automatizar elemento de muestra de creación
   - [ ] Ingestar metadatos desde archivo (JSON, YAML, ...) —> Usar información de SBS (usar atributos de gráfico + metadatos si están presentes)

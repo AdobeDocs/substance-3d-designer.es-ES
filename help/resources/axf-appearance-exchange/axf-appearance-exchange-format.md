@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/axf-appearance-exchange-format.html"
+helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/resources/axf-appearance-exchange-format.html"
 breadcrumb-title: ""
 description: Aprenda a importar y utilizar recursos de formato de intercambio de apariencia AxF en Substance 3D Designer para la importación de materiales.
 helpx_creative_field: ""
@@ -142,7 +142,7 @@ Haga clic en el botón <b>Agregar plantilla</b> y seleccione el tipo de gráfico
 Hay dos tipos de plantillas de gráficos de Substance disponibles:
 
 Las plantillas <b>AxF a Rugosidad metálica</b> y <b>AxF a Brillo de Specular</b> son plantillas de *conversión* que te permiten asignar materiales AxF a modelos PBR estándar.\
-Estos pueden usarse con los sombreadores de Vista 3D predeterminados y combinarse con otros materiales PBR producidos en Designer, [Sampler](https://www.adobe.com/products/substance3d-sampler.html) o adquiridos en nuestra biblioteca [3D Assets](https://substance3d.adobe.com/assets/).
+Estos pueden usarse con los sombreadores de Vista 3D predeterminados y combinarse con otros materiales PBR producidos en Designer, [Sampler](https://www.adobe.com/es/products/substance3d-sampler.html) o adquiridos en nuestra biblioteca [3D Assets](https://substance3d.adobe.com/assets/).
 
 <b>AxF a AxF</b> es una plantilla *passthrough* que te permite editar materiales AxF in situ y exportar estos cambios como nuevas capas en archivos AxF existentes. Consulte Exportar archivos AxF a continuación para obtener más información.
 
