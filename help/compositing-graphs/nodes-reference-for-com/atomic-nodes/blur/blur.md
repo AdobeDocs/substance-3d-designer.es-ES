@@ -22,7 +22,7 @@ ht-degree: 6%
 <tr style="border: 0;">
 <td width="41.60%" style="border: 0;" valign="top">
 
-![Nodo atómico: Desenfocar ](../atomic-nodes.resources/comp_blur.png "nodo atómico: Desenfocar"){width="200px"}
+![Nodo atómico: Desenfocar &#x200B;](../atomic-nodes.resources/comp_blur.png "nodo atómico: Desenfocar"){width="200px"}
 
 **En:** nodos atómicos
 

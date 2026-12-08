@@ -180,7 +180,7 @@ Descripción aún no disponible.
 <tr style="border: 0;">
 <td width="25%" style="border: 0;" valign="top">
 
-![ está definido: El icono de nodo](get-nodes.resources/fn_variables_isdefined.png " está definido: Icono de nodo"){width="200px"}
+![&#x200B; está definido: El icono de nodo](get-nodes.resources/fn_variables_isdefined.png " está definido: Icono de nodo"){width="200px"}
 
 </td>
 <td width="75%" style="border: 0;" valign="top">
