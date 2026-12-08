@@ -20,7 +20,7 @@ ht-degree: 0%
 
 Designer permite extraer las mesas de trabajo de los archivos de Adobe Illustrator (`.ai`) en [recursos de mapa de bits](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Las mesas de trabajo](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) son los lienzos individuales de un archivo de Illustrator. Cada mesa de trabajo se extrae en un recurso de mapa de bits independiente.
+[Las mesas de trabajo](https://helpx.adobe.com/es/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) son los lienzos individuales de un archivo de Illustrator. Cada mesa de trabajo se extrae en un recurso de mapa de bits independiente.
 
 </td>
 </tr>
