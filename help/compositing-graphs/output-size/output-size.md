@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/output-size.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/output-size.html"
 breadcrumb-title: ""
 description: Configure los ajustes de tamaño de salida para Substance que componen gráficos para controlar la resolución y la calidad de la textura.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Tamaño de salida
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
@@ -62,7 +62,7 @@ Esto también se aplica cuando el valor Tamaño de salida está controlado por u
 >[!IMPORTANT]
 >
 > Aumentar o reducir la resolución tanto en X como en Y multiplica o divide el recuento de píxeles por *4*, lo que tiene un impacto significativo en el *rendimiento* y el *espacio de memoria* de un gráfico.\
-> Por lo tanto, recomendamos encarecidamente usar la *resolución más baja* que realmente se necesita para obtener el resultado deseado. Mantener las resoluciones bajo control es una de nuestras [directrices de optimización del rendimiento](../../best-practices/performance-optimization/performance-optimization-guidelines.md).
+> Por lo tanto, recomendamos encarecidamente usar la *resolución más baja* que realmente se necesita para obtener el resultado deseado. Mantener las resoluciones bajo control es una de nuestras [directrices de optimización del rendimiento](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md).
 
 >[!NOTE]
 >
@@ -92,7 +92,7 @@ En la mayoría de los casos, el [método de herencia](../../compositing-graphs/i
 
 * Gráfico: *Relativo al primario*
 * Nodo: *Relativo a la entrada*: en este caso se utilizan los valores heredados por la [entrada principal](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) del nodo
-* Nodo [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absolute*: consulta la página [Recurso de mapa de bits](../../resources/bitmap-resource/bitmap-resource.md) y las [directrices de optimización del rendimiento](../../best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por qué
+* Nodo [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md): *Absolute*: consulta la página [Recurso de mapa de bits](../../resources/bitmap-resource/bitmap-resource.md) y las [directrices de optimización del rendimiento](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) para saber por qué
 
 Para mostrar las propiedades de un nodo o gráfico, haga clic en ese elemento y, a continuación, en el panel [Propiedades](../../interface/properties/properties.md), busque la propiedad <b>Tamaño de salida</b> en la sección <b>Parámetros base</b>. Haga clic en el menú desplegable del método de herencia y seleccione el método de herencia deseado.
 

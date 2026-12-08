@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: Acceda a la ventana Preferencias de Substance 3D Designer para personalizar la configuración y el comportamiento de la aplicación.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Preferencias
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '1987'
 ht-degree: 1%
 ---
 
@@ -47,19 +47,19 @@ Se recomienda revisar todas estas opciones de configuración para obtener una me
 
 |  |  |
 | --- | --- |
-| **Elegir el idioma de la aplicación** *Valor predeterminado: Sistema* | Esta configuración define el idioma utilizado en la interfaz de la aplicación. La opción &#39;*System*&#39; detecta automáticamente el idioma a partir de la configuración de idioma del sistema. Los idiomas disponibles se enumeran en [Requisitos del sistema](../../getting-started/system-requirements/system-requirements.md).  **Nota:** El cambio de esta configuración solo surtirá efecto después de reiniciar la aplicación. |
+| **Elegir el idioma de la aplicación** *Valor predeterminado: Sistema* | Esta configuración define el idioma utilizado en la interfaz de la aplicación. La opción &#39;*System*&#39; detecta automáticamente el idioma a partir de la configuración de idioma del sistema. Los idiomas disponibles se enumeran en [Requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md).  **Nota:** El cambio de esta configuración solo surtirá efecto después de reiniciar la aplicación. |
 
 ### Vistas
 
 |  |  |
 | --- | --- |
-| <b>Invertir zoom en vistas</b>  *Valor predeterminado: Desmarcado* | Si se selecciona, los controles de zoom se invertirán en [vista 2D](../../interface/2d-view/2d-view.md), [Vista 3D](../../interface/3d-view/3d-view.md) y [gráfica](../../interface/the-graph-view/the-graph-view.md). |
+| <b>Invertir zoom en vistas</b><br>Valor predeterminado: Desmarcado | Si se selecciona, los controles de zoom se invertirán en [vista 2D](../../interface/2d-view/2d-view.md), [Vista 3D](../../interface/3d-view/3d-view.md) y [gráfica](../../interface/the-graph-view/the-graph-view.md). |
 
 ### Rutas
 
 |  |  |
 | --- | --- |
-| <b>Ruta para guardar/exportar</b>  *Valor predeterminado: Última ruta* | Determina si la ruta de acceso sugerida para guardar o exportar es la última ruta seleccionada o la ruta del [paquete SBS](../../getting-started/overview/overview.md). La última ruta seleccionada se guarda entre sesiones. |
+| <b>Ruta para guardar/exportar</b>  *Valor predeterminado: Última ruta* | Determina si la ruta de acceso sugerida para guardar o exportar es la última ruta seleccionada o la ruta del [paquete SBS](../../before-you-start/overview/overview.md). La última ruta seleccionada se guarda entre sesiones. |
 | <b>Carpeta temporal</b>  *Valor predeterminado: Ruta de acceso según el sistema operativo* | Cuando los datos de imagen de un gráfico exceden el grupo de memoria asignado (vea a continuación <b>Memoria > Caché de imagen</b>), los datos desbordados se escriben en el disco. Esta configuración le permite definir la ubicación en la que se escriben los datos de caché de imágenes desbordantes.   Esta ubicación también se utiliza para almacenar una copia del paquete de SBS abierto actualmente con las modificaciones más recientes desde el último guardado manual. |
 
 ### Memoria
@@ -73,10 +73,10 @@ Puede establecer el tamaño máximo de caché asignado a las miniaturas y las im
 
 |  |  |
 | --- | --- |
-| <b>Presupuesto de memoria</b>  *Valor predeterminado: Automático* | Esta asignación se calcula automáticamente a aproximadamente el 75% del total del grupo de memoria del sistema. Para establecer este valor manualmente, seleccione la opción &#39;*Custom*&#39; y establezca un valor en el campo de entrada adyacente. |
+| <b>Presupuesto de memoria</b><br>Predeterminado: Automático | Esta asignación se calcula automáticamente a aproximadamente el 75% del total del grupo de memoria del sistema. Para establecer este valor manualmente, seleccione la opción &#39;*Custom*&#39; y establezca un valor en el campo de entrada adyacente. |
 
 Tenga en cuenta que escribir en el disco es *órdenes de magnitud más lento* que escribir en la memoria del sistema. Por lo tanto, el tiempo de procesamiento del gráfico *aumentará exponencialmente*, ya que los datos desbordados deben escribirse en la carpeta temporal.\
-Para evitar que esto suceda, recomendamos consultar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Directrices de optimización del rendimiento](../../best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
+Para evitar que esto suceda, recomendamos consultar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Directrices de optimización del rendimiento](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
 
 #### Programador de trabajos
 
@@ -85,7 +85,7 @@ Esta configuración le permite definir el grupo de memoria asignado para *todos 
 
 |  |  |
 | --- | --- |
-| <b>Presupuesto de memoria</b>  *Valor predeterminado: Automático* | Esta asignación se calcula automáticamente a aproximadamente el 10% del total del grupo de memoria del sistema. Para establecer este valor manualmente, seleccione la opción &#39;*Custom*&#39; y establezca un valor en el campo de entrada adyacente. |
+| <b>Presupuesto de memoria</b><br>Predeterminado: Automático | Esta asignación se calcula automáticamente a aproximadamente el 10% del total del grupo de memoria del sistema. Para establecer este valor manualmente, seleccione la opción &#39;*Custom*&#39; y establezca un valor en el campo de entrada adyacente. |
 
 ### Interfaz de usuario
 
@@ -109,7 +109,7 @@ Tenga en cuenta que los guardados automáticos deben abrirse *después de moverl
 
 |  |  |
 | --- | --- |
-| <b>Guardar siempre el archivo .sbs al publicar en .sbsar o enviar a otra aplicación</b>  *Valor predeterminado: True* | Controla el guardado automático del paquete de SBS al [publicarlo](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) o enviarlo a otra aplicación. |
+| <b>Guardar siempre el archivo .sbs al publicarlo en .sbsar o enviarlo a otra aplicación</b><br>Valor predeterminado: Verdadero | Controla el guardado automático del paquete de SBS al [publicarlo](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) o enviarlo a otra aplicación. |
 
 ### Cocina
 
@@ -125,7 +125,7 @@ Tenga en cuenta que los guardados automáticos deben abrirse *después de moverl
 
 >[!NOTE]
 >
-> Recomendamos examinar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Performance Optimization Guidelines](../../best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
+> Recomendamos examinar las sugerencias para reducir el espacio de memoria de un gráfico en la sección [Performance Optimization Guidelines](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) de la documentación.
 
 ## Proyectos
 
@@ -137,32 +137,33 @@ Consulte la página [Configuración de proyectos](../../interface/preferences-wi
 
 |  |  |
 | --- | --- |
-| <b>La tecla de tabulación muestra el menú de nodos</b>  *Valor predeterminado: Comprobado* | Si se marca, la tecla &quot;Tab&quot; abrirá el menú <b>Nodo</b>, replicando la funcionalidad de la clave &quot;Space&quot;. |
-| <b>Habilitar la creación de nodos haciendo clic y arrastrando conectores</b>  *Valor predeterminado: Comprobado* | Si está marcado, al hacer clic en cualquier conector, arrastre el cursor y suelte el vínculo creado en el espacio vacío del gráfico para mostrar el <b>menú Nodo</b>.   El menú también se *filtrará* según el tipo de conector en el que se haya hecho clic. Esto significa que sólo se mostrarán los nodos compatibles con el conector en el que se ha hecho clic. |
-| <b>Ver resultados en vista 3D al abrir un gráfico</b>  *Valor predeterminado: Comprobado* | Si se marca, todas las salidas de gráficos se aplican automáticamente en el [Vista 3D](../../interface/3d-view/3d-view.md) cuando se abre ese gráfico.   Esto también tiene el efecto de representar todos los nodos que forman parte de una secuencia que conduce a un nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| La tecla de tabulación <b>muestra el menú de nodos</b><br>Predeterminado: Comprobado | Si se marca, la tecla &quot;Tab&quot; abrirá el menú <b>Nodo</b>, replicando la funcionalidad de la clave &quot;Space&quot;. |
+| <b>Habilitar la creación de nodos haciendo clic y arrastrando conectores</b><br>Valor predeterminado: Comprobado | Si está marcado, al hacer clic en cualquier conector, arrastre el cursor y suelte el vínculo creado en el espacio vacío del gráfico para mostrar el <b>menú Nodo</b>.   El menú también se *filtrará* según el tipo de conector en el que se haya hecho clic. Esto significa que sólo se mostrarán los nodos compatibles con el conector en el que se ha hecho clic. |
+| <b>Ver resultados en vista 3D al abrir un gráfico</b><br>Valor predeterminado: Comprobado | Si se marca, todas las salidas de gráficos se aplican automáticamente en el [Vista 3D](../../interface/3d-view/3d-view.md) cuando se abre ese gráfico.   Esto también tiene el efecto de representar todos los nodos que forman parte de una secuencia que conduce a un nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Usar colores aleatorios al crear nuevos marcos</b><br>Valor predeterminado: Comprobado | Si se marca, cada nuevo marco de cualquier gráfico utilizará un tono aleatorio. Si está desactivada, se utiliza un tono azul predeterminado. |
 
 ### Gráfico de composición de Substance
 
 |  |  |
 | --- | --- |
-| <b>Calcular automáticamente todas las miniaturas de nodos al abrir un gráfico</b>  *Valor predeterminado: Comprobado* | Si se selecciona, se procesan automáticamente todas las miniaturas de nodo al cargar el gráfico. |
-| <b>Ver salida en Vista 2D al abrir un gráfico</b>  *Valor predeterminado: Comprobado* | Si se marca, la primera salida del gráfico se muestra automáticamente en [vista 2D](../../interface/2d-view/2d-view.md) cuando se abre ese gráfico. Esto también tiene el efecto de representar todos los nodos que forman parte de una secuencia que conduce a ese nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
-| <b>Mostrar automáticamente el nodo de composición recién creado</b>  *Valor predeterminado: Comprobado* | Si se marca, [vista 2D](../../interface/2d-view/2d-view.md) se actualizará automáticamente para mostrar el resultado de un nodo recién creado. |
-| <b>Insertar automáticamente nodo de conversión de color/escala de grises</b>  *Valor predeterminado: Desmarcado* | Si está marcado, resuelve automáticamente los desajustes de los tipos de conexión de color/escala de grises, *colocando nodos específicos* para realizar la conversión adecuada.   Cuando una salida *Grayscale* (conector gris) está conectada a una entrada *Color* (conector amarillo), se coloca automáticamente un nodo [Mapa de degradado](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) entre los dos conectores.   Cuando una salida *Color* (conector amarillo) está conectada a una entrada *Grayscale* (conector gris), se coloca automáticamente un nodo [Conversión de escala de grises](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) entre los dos conectores. |
-| <b>Habilitar la edición de gráficos en contexto</b>  *Valor predeterminado: Desmarcado* | De forma predeterminada, al abrir un gráfico al que hace referencia un [nodo de instancia](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) haciendo clic con el botón derecho en el nodo y seleccionando <b>Abrir referencia</b>, ese gráfico se carga y se edita *de forma aislada*.   Si está marcado, puede editar gráficos a los que hacen referencia las instancias *utilizando la información pasada en la instancia* por el gráfico actual. Para ello, haga clic con el botón derecho en un nodo de instancia y seleccione <b>Abrir referencia en contexto</b>, o utilice la tecla Ctrl+E.   Esto significa que un gráfico instanciado se puede editar en el contexto del gráfico en el que se crea una instancia. Esto resulta muy útil para ver los efectos de las ediciones en el gráfico en el que estaba trabajando. Consulte el ejemplo siguiente.  **Nota:** Las pestañas <b>Vista previa</b> y <b>Ajustes preestablecidos</b> están *deshabilitadas* en las [propiedades del gráfico](../../compositing-graphs/graph-parameters/graph-parameters.md) al utilizar la edición en contexto. |
+| <b>Calcular automáticamente todas las miniaturas de nodos al abrir un gráfico</b><br>Valor predeterminado: Comprobado | Si se selecciona, se procesan automáticamente todas las miniaturas de nodo al cargar el gráfico. |
+| <b>Ver salida en Vista 2D al abrir un gráfico</b><br>Valor predeterminado: Comprobado | Si se marca, la primera salida del gráfico se muestra automáticamente en [vista 2D](../../interface/2d-view/2d-view.md) cuando se abre ese gráfico. Esto también tiene el efecto de representar todos los nodos que forman parte de una secuencia que conduce a ese nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Mostrar automáticamente el nodo de composición recién creado</b><br>Valor predeterminado: Comprobado | Si se marca, [vista 2D](../../interface/2d-view/2d-view.md) se actualizará automáticamente para mostrar el resultado de un nodo recién creado. |
+| <b>Insertar automáticamente nodo de conversión de color/escala de grises</b><br>Valor predeterminado: Desmarcado | Si está marcado, resuelve automáticamente los desajustes de los tipos de conexión de color/escala de grises, *colocando nodos específicos* para realizar la conversión adecuada.   Cuando una salida *Grayscale* (conector gris) está conectada a una entrada *Color* (conector amarillo), se coloca automáticamente un nodo [Mapa de degradado](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) entre los dos conectores.   Cuando una salida *Color* (conector amarillo) está conectada a una entrada *Grayscale* (conector gris), se coloca automáticamente un nodo [Conversión de escala de grises](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) entre los dos conectores. |
+| <b>Habilitar la edición de gráficos en contexto</b><br>Valor predeterminado: Desmarcado | De forma predeterminada, al abrir un gráfico al que hace referencia un [nodo de instancia](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) haciendo clic con el botón derecho en el nodo y seleccionando <b>Abrir referencia</b>, ese gráfico se carga y se edita *de forma aislada*.   Si está marcado, puede editar gráficos a los que hacen referencia las instancias *utilizando la información pasada en la instancia* por el gráfico actual. Para ello, haga clic con el botón derecho en un nodo de instancia y seleccione <b>Abrir referencia en contexto</b>, o utilice la tecla Ctrl+E.   Esto significa que un gráfico instanciado se puede editar en el contexto del gráfico en el que se crea una instancia. Esto resulta muy útil para ver los efectos de las ediciones en el gráfico en el que estaba trabajando. Consulte el ejemplo siguiente.  **Nota:** Las pestañas <b>Vista previa</b> y <b>Ajustes preestablecidos</b> están *deshabilitadas* en las [propiedades del gráfico](../../compositing-graphs/graph-parameters/graph-parameters.md) al utilizar la edición en contexto. |
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Edición en contexto deshabilitada](preferences-window.resources/substance3ddesigner_incontext_no.gif "Edición en contexto deshabilitada")
+![Edición en contexto deshabilitada](preferences-window.resources/in-context-editing-disabled.gif "Edición en contexto deshabilitada")
 
 *Abrir referencia*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Edición en contexto habilitada](preferences-window.resources/substance3ddesigner_incontext_yes.gif "Edición en contexto habilitada")
+![Edición en contexto habilitada](preferences-window.resources/in-context-editing-enabled.gif "Edición en contexto habilitada")
 
 *Abrir Referencia En Contexto*
 
@@ -176,8 +177,8 @@ Consulte la página [Configuración de proyectos](../../interface/preferences-wi
 
 |  |  |
 | --- | --- |
-| <b>Entorno oculto de forma predeterminada</b>  *Valor predeterminado: Comprobado* | Determina la configuración de visibilidad predeterminada de [Entorno](../../interface/3d-view/3d-view.md). Cuando está oculto, el fondo del Vista 3D se reemplaza por un *color sólido*. |
-| <b>Escala de ventana</b>  *Valor predeterminado: Automático* | Controla la escala de la resolución de procesamiento del Vista 3D cuando el sistema utiliza la escala de visualización.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automático</i>: la resolución de representación se basa en la resolución de visualización <i>escalada</i></li> <li data-preserve-html="true"><i>Ninguno</i>: la resolución de representación se basa en la resolución de visualización <i>nativa</i></li> </ul> |
+| <b>Entorno oculto de forma predeterminada</b><br>Predeterminado: Comprobado | Determina la configuración de visibilidad predeterminada de [Entorno](../../interface/3d-view/3d-view.md). Cuando está oculto, el fondo del Vista 3D se reemplaza por un *color sólido*. |
+| <b>Escala de ventana</b><br>Predeterminada: Automático | Controla la escala de la resolución de procesamiento del Vista 3D cuando el sistema utiliza la escala de visualización.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automático</i>: la resolución de representación se basa en la resolución de visualización <i>escalada</i></li> <li data-preserve-html="true"><i>Ninguno</i>: la resolución de representación se basa en la resolución de visualización <i>nativa</i></li> </ul> |
 
 ### OpenGL
 
@@ -189,7 +190,7 @@ Consulte la página [Configuración de proyectos](../../interface/preferences-wi
 
 |  |  |
 | --- | --- |
-| <b>Trazado de rayos de GPU</b>  *Valor predeterminado: Comprobado* | Si se marca, el trazado de rayos se realizará en la GPU para [bakeres compatibles](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/features/gpu-raytracing).   Los siguientes backends de Trazado de rayos de GPU serán los predeterminados según la arquitectura de GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing y más reciente</li> <li data-preserve-html="true"><i>Optix</i>: Pascal y Maxwell</li> </ul>  **Nota:** Encontrarás más información sobre bakeres impulsados por GPU en la sección [Trazado de rayos de GPU](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/features/gpu-raytracing) de la documentación de [Substance Bakers](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/home).  **Sugerencia:** Puede usar los siguientes *argumentos de línea de comandos* al iniciar la aplicación para *forzar* el uso de un motor de Trazado de rayos de GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>: force-optix</code> : forzar el uso de Optix en Nvidia Turing o en GPU más nuevas</li> <li data-preserve-html="true"><code>: force-dxr</code> : forzar el uso de DXR en las GPU Nvidia Pascal</li> </ul> |
+| <b>Trazado de rayos de GPU</b><br>Predeterminado: Comprobado | Si se marca, el trazado de rayos se realizará en la GPU para [bakeres compatibles](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing).   Los siguientes backends de Trazado de rayos de GPU serán los predeterminados según la arquitectura de GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing y más reciente</li> <li data-preserve-html="true"><i>Optix</i>: Pascal y Maxwell</li> </ul>  **Nota:** Encontrarás más información sobre bakeres impulsados por GPU en la sección [Trazado de rayos de GPU](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) de la documentación de [Substance Bakers](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home).  **Sugerencia:** Puede usar los siguientes *argumentos de línea de comandos* al iniciar la aplicación para *forzar* el uso de un motor de Trazado de rayos de GPU diferente: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>: force-optix</code> : forzar el uso de Optix en Nvidia Turing o en GPU más nuevas</li> <li data-preserve-html="true"><code>: force-dxr</code> : forzar el uso de DXR en las GPU Nvidia Pascal</li> </ul> |
 
 ## Biblioteca
 
