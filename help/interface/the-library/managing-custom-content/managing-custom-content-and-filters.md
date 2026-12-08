@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html"
+breadcrumb-title: ""
 description: Aprenda a administrar el contenido y los filtros personalizados en la biblioteca de Substance 3D Designer para el acceso organizado a los recursos.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The Library > Managing custom content and filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Administración de contenido y filtros personalizados
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 0%
-
 ---
-
 
 # Administración de contenido y filtros personalizados
 
@@ -42,7 +40,7 @@ Esto significa que con uno o más archivos de Project, puedes establecer las car
 
 ## Atributos de gráfico
 
-Los gráficos contenidos en los archivos [SBS](../../../getting-started/overview/overview.md) y [SBSAR](../../../getting-started/overview/overview.md) se pueden *filtrar y buscar* en la biblioteca mediante el conjunto de datos de la sección [Atributos](../../../compositing-graphs/graph-parameters/graph-parameters.md) de las propiedades del gráfico. Algunos de estos atributos también se pueden establecer en otros [tipos de recurso](../../../resources/resources.md).
+Los gráficos contenidos en los archivos [SBS](../../../before-you-start/overview/overview.md) y [SBSAR](../../../before-you-start/overview/overview.md) se pueden *filtrar y buscar* en la biblioteca mediante el conjunto de datos de la sección [Atributos](../../../compositing-graphs/graph-parameters/graph-parameters.md) de las propiedades del gráfico. Algunos de estos atributos también se pueden establecer en otros [tipos de recurso](../../../resources/resources.md).
 
 ## Filtros y carpetas personalizados
 
@@ -89,7 +87,7 @@ Puede *agregar o quitar* condiciones mediante los botones &#39;**+**&#39; y &#39
 
 >[!NOTE]
 >
-> Un filtro sin ninguna condición configurada hará que se muestre *todo el contenido de **Biblioteca**&#x200B;de*.
+> Un filtro sin ninguna condición configurada hará que se muestre *todo el contenido de **Biblioteca**de*.
 
 ## Prácticas recomendadas
 
@@ -97,13 +95,13 @@ Puede *agregar o quitar* condiciones mediante los botones &#39;**+**&#39; y &#39
 
 * La regla general para la biblioteca predeterminada es que <b>Folder</b> aparece en el atributo <b>Category</b>, mientras que el nombre <b>Filter</b> está determinado por el atributo <b>Tag</b>
 * No crees nodos personalizados que se mezclen con la biblioteca predeterminada a menos que *explícitamente* lo desees. Tus nodos *aparecerán* en Filtros predeterminados si coinciden, así que tendrás que asegurarte de usar un *sistema de etiquetado/nomenclatura diferente* para evitar eso
-* Usar identificadores *únicos* y *por proyecto*. Estos se pueden colocar donde quieras (como <b>Descripción</b>, <b>Categoría</b> o <b>Datos de usuario</b>), siempre y cuando seas *consistente* entre todos los proyectos. Esto facilita mucho la búsqueda y el filtrado del contenido *por proyecto*
+* Usa identificadores *únicos* y *por proyecto*. Estos se pueden colocar donde quieras (como <b>Descripción</b>, <b>Categoría</b> o <b>Datos de usuario</b>), siempre y cuando seas *consistente* entre todos los proyectos. Esto facilita mucho la búsqueda y el filtrado del contenido *por proyecto*
 * Utilice el atributo <b>Author</b> para realizar un seguimiento de la persona responsable inicialmente del contenido, sin tener que examinar los registros de Control de versiones
 * Una forma eficaz de crear <b>iconos</b> es usar la opción <b>Generate</b> del atributo de gráfico [Icon](../../../compositing-graphs/graph-parameters/graph-parameters.md) o crear un gráfico [template](../../../interface/preferences-window/project-settings/project-settings.md) para generarlos. De esta manera, puede garantizar la coherencia y ahorrar trabajo al crearlas. Todos los iconos de biblioteca predeterminados se crearon en Designer de esta manera.
 
 ### Administración de contenido de ámbito variable
 
 * Puede agregar recursos a *categorías existentes* si esto tiene más sentido. No será tan fácil administrar y mantener los filtros, y puedes usar un estilo de icono especial para *diferenciarlos*.
-* Puedes definir tus carpetas y filtros en un *archivo global* (de nivel de estudio) de [configuración del proyecto](../../../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md) y, a continuación, agregarles contenido simplemente añadiendo rutas controladas de *archivos de proyecto*[&#128279;](../../../interface/preferences-window/project-settings/project-settings.md) consecutivos
+* Puedes definir tus carpetas y filtros en un *archivo global* (de nivel de estudio) de [configuración del proyecto](../../../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md) y, a continuación, agregarles contenido simplemente añadiendo rutas controladas de *archivos de proyecto*](../../../interface/preferences-window/project-settings/project-settings.md) [consecutivos
 * Puede definir carpetas y filtros específicos para *cada proyecto* para mantenerlos separados
 * Puede mezclar, hacer coincidir y utilizar métodos de los tres anteriores: utilizar filtros existentes, definir nuevos filtros globales y crear filtros únicos por proyecto

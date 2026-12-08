@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
+breadcrumb-title: ""
 description: Utilice las herramientas de alineación de nodos para organizar y alinear los nodos en la vista de gráficos para obtener gráficos más limpios y legibles.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The graph view > Node alignment tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Herramientas de alineación de nodos
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: a43ec663c271976e3f472d62026083a04333a401
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '519'
 ht-degree: 1%
-
 ---
-
 
 # Herramientas de alineación de nodos
 
@@ -32,7 +30,7 @@ Actúan en los <b>nodos seleccionados actualmente solo</b>.
 > 
 > Algunas acciones tienen métodos abreviados de teclado para un acceso rápido: H, V y S. Se muestran entre paréntesis en la siguiente lista de acciones.
 > 
-> Tenga en cuenta que esto anulará cualquier método abreviado de teclado [asignado a los nodos](../../../interface/preferences-window/preferences-window.md).
+> Tenga en cuenta que esto anulará cualquier [método abreviado de teclado asignado a los nodos](../../../interface/preferences-window/preferences-window.md).
 
 ## Alineaciones
 
@@ -46,26 +44,23 @@ Los nodos podrán alinearse horizontal y verticalmente, con tres modos para cada
 
 <b>![](node-alignment-tools.resources/node-alignment-h-right.png) Derecha:</b> Alinea el lado derecho de los nodos seleccionados con el lado derecho del nodo más a la derecha.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: left](node-alignment-tools.resources/node-alignment-left.gif "Herramientas de alineación de nodos: left"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: left](node-alignment-tools.resources/node-alignment-left.gif "Herramientas de alineación de nodos: left"){zoomable="yes"}\
 *Izquierda*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: center](node-alignment-tools.resources/node-alignment-center.gif "Herramientas de alineación de nodos: centro"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: center](node-alignment-tools.resources/node-alignment-center.gif "Herramientas de alineación de nodos: centro"){zoomable="yes"}\
 *Centro*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: right](node-alignment-tools.resources/node-alignment-right.gif "Herramientas de alineación de nodos: derecho"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: right](node-alignment-tools.resources/node-alignment-right.gif "Herramientas de alineación de nodos: derecho"){zoomable="yes"}\
 *Derecha*
 
 </td>
@@ -80,26 +75,23 @@ Los nodos podrán alinearse horizontal y verticalmente, con tres modos para cada
 
 <b>![](node-alignment-tools.resources/node-alignment-v-bottom.png) Inferior:</b> Alinea el lado inferior de los nodos seleccionados con el lado inferior del nodo inferior.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: top](node-alignment-tools.resources/node-alignment-top.gif "Herramientas de alineación de nodos: superior"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: top](node-alignment-tools.resources/node-alignment-top.gif "Herramientas de alineación de nodos: superior"){zoomable="yes"}\
 *Superior*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: middle](node-alignment-tools.resources/node-alignment-middle.gif "Herramientas de alineación de nodos: central"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: middle](node-alignment-tools.resources/node-alignment-middle.gif "Herramientas de alineación de nodos: central"){zoomable="yes"}\
 *Medio*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: bottom](node-alignment-tools.resources/node-alignment-bottom.gif "Herramientas de alineación de nodos: inferior"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: bottom](node-alignment-tools.resources/node-alignment-bottom.gif "Herramientas de alineación de nodos: inferior"){zoomable="yes"}\
 *Inferior*
 
 </td>
@@ -112,7 +104,7 @@ La opción <b>Apilar </b>opción ![](node-alignment-tools.resources/node-alignme
 
 Cuando se activa, los nodos se moverán lo más lejos posible a la posición de referencia hasta que colisionen con otro nodo de la selección. Esto los apila de manera efectiva en el eje seleccionado con un margen de una celda de cuadrícula media entre cada nodo.
 
-![Herramientas de alineación de nodos: apilamiento](node-alignment-tools.resources/node-alignment-stacking.gif "Herramientas de alineación de nodos: apilamiento"){zoomable="yes"}
+![Herramientas de alineación de nodos: apilamiento](node-alignment-tools.resources/node-alignment-stacking.gif "Herramientas de alineación de nodos: apilamiento"){width="80%" zoomable="yes"}
 
 ## Distribuciones
 
@@ -128,35 +120,33 @@ Cuando varios nodos tienen sus centros perfectamente alineados en el eje selecci
 
 Tenga en cuenta que cuando el tamaño total de los nodos seleccionados es mayor que el espacio disponible en el eje seleccionado, puede producirse una superposición.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: distribución horizontal](node-alignment-tools.resources/node-alignment-distribute-h.gif "Herramientas de alineación de nodos: distribución horizontal"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: distribución horizontal](node-alignment-tools.resources/node-distribution-h.gif "Herramientas de alineación de nodos: distribución horizontal"){zoomable="yes"}\
 *Horizontalmente*
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Herramientas de alineación de nodos: distribución vertical](node-alignment-tools.resources/node-alignment-distribute-v.gif "Herramientas de alineación de nodos: distribución vertical"){zoomable="yes"}
-
+![Herramientas de alineación de nodos: distribución vertical](node-alignment-tools.resources/node-distribution-v.gif "Herramientas de alineación de nodos: distribución vertical"){zoomable="yes"}\
 *Verticalmente*
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ## Ajuste de cuadrícula
 
 La acción <b>Ajustar (S) ![](node-alignment-tools.resources/node-alignment-snap.png)</b> mueve cada nodo seleccionado de forma que su esquina superior izquierda se sitúe en el punto más cercano de la cuadrícula media.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Herramientas de alineación de nodos: ajuste de cuadrícula](node-alignment-tools.resources/node-alignment-snapping.gif "Herramientas de alineación de nodos: ajuste de cuadrícula"){zoomable="yes"}
 

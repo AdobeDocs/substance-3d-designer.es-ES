@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
 breadcrumb-title: ""
 description: Utilice el nodo Niveles para ajustar el brillo, el contraste y la gama tonal de las texturas para la corrección y mejora del color.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Niveles
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 3%
 ---
 
@@ -58,14 +57,14 @@ El nodo ofrece dos interfaces para ajustar sus valores: histograma y reguladores
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-El botón amarillo resaltado alterna la interfaz entre los reguladores de valor del histograma (superior) (inferior)
+El botón de marco alterna la interfaz entre los reguladores de valor del histograma (superior) (inferior).
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ Echa un vistazo a esta descripción general en vídeo del nodo Niveles y su edit
 
 En la barra de encabezado &quot;Parámetros específicos&quot;, encontrará botones para acceder a las prácticas funciones del histograma:
 
-![Acciones rápidas de nodos de niveles](levels.resources/levels-2.png "Acciones rápidas de nodos de niveles")
+![Acciones rápidas de nodos de niveles](levels.resources/specific_params.png "Acciones rápidas de nodos de niveles")
 
 <b>1 - Invertir:</b> Intercambia los valores de los parámetros &#39;Nivel de salida bajo&#39; y &#39;Nivel de iluminación de salida&#39;.
 
@@ -100,7 +99,7 @@ En la barra de encabezado &quot;Parámetros específicos&quot;, encontrará boto
 
 El editor del histograma está diseñado para ajustes visuales rápidos donde realmente no se necesitan valores precisos y exponer parámetros no es importante. En general, es la forma más rápida y sencilla de trabajar con Niveles.
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 En función del tipo de entrada (color o escala de grises), puede utilizar el menú desplegable situado sobre el histograma para elegir el canal que desea modificar.
 

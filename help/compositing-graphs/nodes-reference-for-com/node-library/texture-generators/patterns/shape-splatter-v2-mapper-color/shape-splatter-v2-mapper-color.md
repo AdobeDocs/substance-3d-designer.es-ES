@@ -1,7 +1,7 @@
 ---
 title: Color del asignador de salpicaduras de formas v2
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para gráficos de composición de Substance > Biblioteca de nodos > Generador > Patrón > Color del asignador de salpicaduras de formas v2
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1948'
 ht-degree: 0%
@@ -41,9 +41,9 @@ Consulte también [Escala de grises del asignador de salpicaduras de formas v2](
 
 >[!TIP]
 > 
-> La muestra de material [**&#39;Rusty bolt&#39;**](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md#material-sample) está disponible para comenzar con los nodos Shape splatter v2.
+> La muestra de material [**&#39;Rusty bolt&#39;**](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md#material-sample) está disponible para comenzar con los nodos Shape splatter v2.
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 <a name="inputs"></a>
 

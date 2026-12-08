@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/manage-parameters.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/manage-parameters.html"
 breadcrumb-title: ""
 description: Aprenda a administrar y organizar parámetros en Substance que componen gráficas para una mejor organización del flujo de trabajo.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Gestionar parámetros
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
 source-wordcount: '709'
 ht-degree: 3%
@@ -20,7 +20,7 @@ ht-degree: 3%
 
 Cuando necesita controlar los parámetros de cualquier forma que no sea ajustándolos directamente, Designer ofrece varias acciones útiles para:
 
-* [Copiar y pegar](#copy-paste-parameters) los valores de todos los parámetros de un nodo
+* [Copiar y pegar](#copy-and-paste-parameters) los valores de todos los parámetros de un nodo
 * Guarde los valores de todos los parámetros de un nodo en un [archivo de ajuste preestablecido](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md), que se reutilizará más adelante
 * [Exponga los parámetros](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) de los nodos para que sean accesibles y los vincule entre sí
 * [Ocultar o mostrar parámetros](../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md) según los valores de otros parámetros
@@ -53,7 +53,7 @@ Cuando las propiedades de un nodo se muestran en el conjunto acoplado de propied
 Las acciones de este menú afectarán a *todos* los parámetros enumerados en esa sección:
 
 * <b>Exponer parámetros:</b> Abre el cuadro de diálogo &#39;Parámetros de exposición por lotes&#39;. Para cada parámetro expuesto, la acción crea una nueva entrada de gráfico y define automáticamente una función utilizando dicha entrada de gráfico. Obtenga más información sobre la exposición de parámetros en [esta página dedicada](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
-* <b>Copiar parámetros:</b> Consulte la sección [Copiar y pegar parámetros](#copy-paste-parameters) a continuación.
+* <b>Copiar parámetros:</b> Consulte la sección [Copiar y pegar parámetros](#copy-and-paste-parameters) a continuación.
 * <b>Pegar parámetros:</b> Consulte la sección [Copiar y pegar parámetros](../../compositing-graphs/manage-parameters/manage-parameters.md) a continuación.
 * <b>Guardar parámetros como un archivo de ajuste preestablecido:</b> Más información sobre los ajustes preestablecidos de parámetros en [esta página dedicada](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
 * <b>Aplicar parámetros de un archivo de ajustes preestablecidos:</b> Obtenga más información sobre los ajustes preestablecidos de parámetros en [esta página dedicada](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
@@ -139,7 +139,7 @@ Algunas características no están disponibles para algunos [nodos atómicos](..
 
 Estas acciones...
 
-* [Copiar/Pegar parámetros](#copy-paste-parameters)
+* [Copiar/Pegar parámetros](#copy-and-paste-parameters)
 * [Guardar/Aplicar archivo de ajustes preestablecidos](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)
 
 ...no están disponibles para estos nodos atómicos:

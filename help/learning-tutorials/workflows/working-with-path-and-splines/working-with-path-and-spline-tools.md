@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Aprenda a trabajar con trazados y herramientas de spline para crear patrones procedimientos y formas orgánicas en los gráficos.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Uso de Herramientas de spline de trazado
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ Cada uno puede crear formas cerradas o abiertas.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Salida de nodo
 
@@ -43,7 +42,7 @@ Los nodos generan imágenes que contienen <b>datos codificados</b> que represent
 Por ejemplo, la imagen de la derecha representa la salida de imagen de un nodo [Paths Polygon](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Trazados Salida de polígono](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "Trazados Salida de polígono")
 
@@ -57,7 +56,7 @@ Mientras trabaja con trazados y splines, puede obtener una vista previa de estos
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### interacción de vista 2D
 
@@ -66,7 +65,7 @@ Un número significativo de nodos en el conjunto de herramientas ofrecen la capa
 Por ejemplo, los nodos de generación de splines como [Spline (Cubic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) o [Spline (Poly Quadratic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) le permiten mover los puntos de control de las splines. En el caso de las rutas, [Quad Transforme en Path](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) tiene controles similares cuando se selecciona.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Cúbica spline en vista 2D](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "Cúbica spline en vista 2D")
 
@@ -108,7 +107,7 @@ Se puede realizar un procesamiento más complejo en cada punto de una ruta con l
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Nodo de vista previa de rutas
 
@@ -118,7 +117,7 @@ Este nodo no tiene resultados. Haga doble clic en LMB en el nodo para mostrar la
 Los trazados independientes tienen un color único en la previsualización para diferenciarlos fácilmente.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Nodo de vista previa de rutas](working-with-path-and-spline-tools.resources/paths_preview_node.png "Nodo de vista previa de rutas")
 

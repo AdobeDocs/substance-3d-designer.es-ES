@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/application-does-not-start.html"
+breadcrumb-title: ""
 description: Solucione los problemas que impiden que Substance 3D Designer se inicie y busque soluciones para iniciar la aplicación.
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: La aplicación no se inicia
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # La aplicación no se inicia
 
 En esta página se enumeran las causas comunes por las que Substance 3D Designer no se inicia correctamente y se ofrecen pasos de solución de problemas para cada una de ellas, agrupadas por sistema operativo:
 
-[Designer 15.0 y superior](#version-15-0)
+[Designer 15.0 y superior](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 
@@ -61,7 +59,7 @@ Puedes intentar reemplazar la biblioteca por una *versión actualizada*, como la
 >
 > Configuraciones no compatibles
 > 
-> Windows 10 no es compatible. Puede obtener más información en la página [Requisitos del sistema](../../getting-started/system-requirements/system-requirements.md).
+> Windows 10 no es compatible. Puede obtener más información en la página [Requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md).
 > 
 > Las versiones de Designer que no estén dentro de su período de mantenimiento no son compatibles. Es posible que estas versiones ya no se ejecuten de forma fiable si se realizan cambios importantes en el sistema, como actualizaciones del sistema operativo.
 
@@ -82,7 +80,7 @@ Si no es posible actualizar a Windows 10, *no actualice* su instalación de Desi
 >
 > Configuraciones no compatibles
 > 
-> Tenga en cuenta que Windows 7, Windows 8 y Windows 8.1 *no son compatibles oficialmente*. Puede obtener más información en la página [Requisitos del sistema](../../getting-started/system-requirements/system-requirements.md).
+> Tenga en cuenta que Windows 7, Windows 8 y Windows 8.1 *no son compatibles oficialmente*. Puede obtener más información en la página [Requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Linux
 
@@ -210,4 +208,4 @@ Ten en cuenta que `progl` puede ser inestable. Por lo tanto, se debe intentar *c
 
 >[!WARNING]
 >
-> Tenga en cuenta que las distribuciones basadas en Arch de Linux *no son compatibles*. Puede obtener más información en la página [Requisitos del sistema](../../getting-started/system-requirements/system-requirements.md).
+> Tenga en cuenta que las distribuciones basadas en Arch de Linux *no son compatibles*. Puede obtener más información en la página [Requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md).

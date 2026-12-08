@@ -1,6 +1,5 @@
 ---
-hold: true
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/getting-started/shortcuts.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/shortcuts.html"
 breadcrumb-title: ""
 description: Aprenda los métodos abreviados de teclado en Substance 3D Designer para acelerar el flujo de trabajo y mejorar la productividad.
 helpx_creative_field: ""
@@ -11,7 +10,7 @@ helpx_tags: ""
 title: Mét. abrev.
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 9969efb60b59d6816f3bb0f9e614d99cfda8a057
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '607'
 ht-degree: 14%

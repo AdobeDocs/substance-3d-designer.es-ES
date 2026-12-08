@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/release-notes/version-12-3.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-12-3.html"
+breadcrumb-title: ""
 description: Consulte las notas de la versión 12.3 de Substance 3D Designer para obtener más información sobre las nuevas funciones, mejoras y correcciones de errores.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 12.3
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Versión 12.3
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: ba25885fb45039d7cbdc79af4792a1fa0f83564a
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1098'
 ht-degree: 0%
-
 ---
-
 
 # Versión 12.3
 
@@ -57,13 +55,13 @@ Gracias a los subgráficos y parámetros expuestos, puede crear recursos complej
 
   ![](version-12-3.resources/visibleif.gif){width="600px"}
 
-* <b>Nuevos nodos dedicados a la edición curva\
-  </b>Esta versión incluye algunos nodos nuevos dedicados a la edición curva: <b>Curva inversa</b> intercambia las dos extremidades de una curva, <b>Curva subdividida</b> agrega más vértices en los segmentos de acuerdo con dos métodos, <b>Curva de suavizado </b>suaviza todos los ángulos de una curva 2D y, por último, <b>Curva de desplazamiento</b> infla o desinfla una curva 2D, como se muestra a continuación.<b>
+* <b>Nuevos nodos dedicados a la edición curva</b>
+Esta versión trae algunos nodos nuevos dedicados a la edición de curvas: <b>Curva inversa</b> intercambia las dos extremidades de una curva, <b>Curva subdividida</b> agrega más vértices en los segmentos de acuerdo con dos métodos, <b>Curva de suavizado </b>suaviza todos los ángulos de una curva 2D y, por último, <b>Curva de desplazamiento</b> infla o desinfla una curva 2D, como se muestra a continuación.<b>
 
-  </b>
+
 
   ![](version-12-3.resources/curve-offset-4.gif){width="600px"}
-* <b>Nueva ventana de gráfico </b>\
+* <b>Nueva ventana de gráfico</b>\
   La ventana <b>Nuevo gráfico de modelo de Substance</b> ahora también está disponible para los gráficos de modelo de Substance. Puede añadir sus propias plantillas o seleccionar una predeterminada, a continuación, introduzca directamente el nombre del gráfico y seleccione el paquete al que se añadirá el gráfico.
 
   ![](version-12-3.resources/image2022-10-5-15-25-42.png){width="600px"}
@@ -136,11 +134,11 @@ También se puede acceder a estos dos paneles desde el menú Ayuda .
 * [UI] El botón de extensión del menú de la vista 3D no está visible
 * [UI] El menú de extensión de la barra de herramientas Gráfico está incompleto
 * [UI] Valor incorrecto del widget de parámetro después de deshacer la activación del rango duro
-* [Vista 3D] La configuración de sombreado no predeterminada se pierde en Iray de una sesión a otra
-* [Bakers] Bloqueo al cargar la ventana de horno con una escena sin mallas
-* [Función] Bloqueo al copiar una instancia en su gráfico de referencia
-* [Función] Solucionar un posible bloqueo al manipular nodos
+* [Vista 3D] La configuración de sombreador no predeterminada se pierde en Irak de una sesión a otra
+* [Bakeres] Bloqueo al cargar la ventana de haga un bake con una escena sin mallas
+* bloqueo [Function] al copiar una instancia en su gráfico de referencia
+* [Función] Corregir posible bloqueo al manipular nodos
 * [Globalización] La cursiva no siempre se desactiva correctamente en japonés/coreano/chino
-* [Graph] Identificador de reserva incorrecto para los nuevos gráficos de modelos MDL y de Substance
+* [Graph] identificador de reserva incorrecto para los nuevos gráficos de modelos de MDL y Substance
 * [Graph] Los parámetros heredados gobernados por valores a veces se calculan incorrectamente
 * [GraphRender] Bloqueo al cambiar de motor al calcular gráficos de alta resolución (solo macOS)

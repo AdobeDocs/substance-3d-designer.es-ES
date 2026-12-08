@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/creating-a-substance-compositing-graph/graph-instances-sub-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/creating-a-substance-compositing-graph/graph-instances-sub-graphs.html"
 breadcrumb-title: ""
 description: Usa instancias y subgráficos de gráficos para crear componentes de gráficos reutilizables y flujos de trabajo de materiales modulares.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Instancias y subgráficos de gráficos
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '579'
 ht-degree: 0%
 ---
 
@@ -29,10 +29,6 @@ El uso de instancias hace que un gráfico sea reutilizable muchas veces en uno o
 <b>Dividir gráficos en varios subgráficos</b> te permite trabajar *mucho* de manera más eficiente<b>.</b>
 
 Cada vez que esté duplicando una cadena de nodos en Designer, probablemente podría dividirla en un subgráfico para que sea más fácil reutilizarla y actualizarla.
-
->[!NOTE]
->
-> En la sección [Gráficos de Substance de muestra](../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) de esta documentación hay disponible un archivo de proyecto que muestra una configuración simple de un subgráfico para un filtro *personalizado*.
 
 ### ¿Cómo se crea una instancia de gráfico?
 
@@ -75,3 +71,9 @@ Haga clic con el botón derecho en el nodo para abrir su menú contextual y sele
 > **Nodos atómicos**
 > 
 > Los nodos *Atomic* se implementan directamente a través del código en el motor del Substance y son *no* instancias de gráficas, de ahí el nombre atomic: son los *bloques de construcción más pequeños* para *todos* los demás nodos en [gráficos de Substance](../../../compositing-graphs/substance-compositing-graphs.md).
+
+### Proyecto de muestra
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

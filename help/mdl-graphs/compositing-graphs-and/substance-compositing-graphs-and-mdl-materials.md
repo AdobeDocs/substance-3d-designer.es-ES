@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/substance-3d-designer/mdl-graphs/substance-compositing-graphs-and-mdl-materials.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Descubre cómo los Substance que componen gráficos y materiales MDL trabajan juntos en Substance 3D Designer para la creación de materiales.
 helpx_creative_field: ""
 helpx_description: Designer > MDL graphs > Substance graphs and MDL materials
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Gráficos de Substance y materiales MDL
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '713'
 ht-degree: 1%
-
 ---
-
 
 # Gráficos de Substance y materiales MDL
 
@@ -52,7 +50,7 @@ Las instancias de gráfica de Substance se pueden colocar directamente en gráfi
 
 
 
-*[Gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) instancia de [archivo Substance 3D](../../getting-started/overview/overview.md) (SBS) en el gráfico MDL*
+*[Gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) instancia de [archivo Substance 3D](../../before-you-start/overview/overview.md) (SBS) en el gráfico MDL*
 
 +++
 
@@ -61,7 +59,7 @@ Las instancias de gráfica de Substance se pueden colocar directamente en gráfi
 
 
 
-*[Gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) de [recurso de Substance 3D](../../getting-started/overview/overview.md) (SBSAR) en el gráfico MDL*
+*[Gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) de [recurso de Substance 3D](../../before-you-start/overview/overview.md) (SBSAR) en el gráfico MDL*
 
 +++
 
@@ -69,10 +67,10 @@ Cuando se crea una instancia de gráfico de Substance, aparece como *nodo* con l
 
 * Un conector *de salida con tipo* para cada una de las salidas del gráfico. Los datos de salida se escriben de la siguiente manera:
   * Mapas de bits RGBA: Color (variable)
-  * Mapas de bits de escala de grises: Flotador (variable)
+  * Mapas de bits de escala de grises: Flotante (variable)
   * Valores: Coincidir con el tipo de valor (variable)
-* Una *entrada* del tipo coordenadas UV para especificar las coordenadas UV que se deben usar para asignar las texturas de salida por el gráfico del Substance. Si no está conectado, el valor predeterminado es un degradado lineal clásico 0-1 en X e Y en el espacio UV
-* El nodo está *etiquetado* después de la etiqueta de gráfico del Substance (o el identificador si no se ha definido ninguna etiqueta) y su primera salida de mapa de bits es una miniatura
+* Una *entrada* del tipo coordenadas UV para especificar las coordenadas UV que se deben usar para asignar la salida de texturas mediante el gráfico del Substance. Si no está conectado, el valor predeterminado es un degradado lineal clásico 0-1 en X e Y en el espacio UV
+* El nodo está *etiquetado* después de la etiqueta de gráfico del Substance (o identificador si no se ha definido ninguna etiqueta) y su primera salida de mapa de bits es una miniatura
 
 Las propiedades del nodo permiten modificar *todas las propiedades dinámicas* del gráfico del Substance:
 
@@ -81,7 +79,7 @@ Las propiedades del nodo permiten modificar *todas las propiedades dinámicas* d
 * Parámetros de entrada
 * …
 
-Las propiedades del nodo también le permiten establecer parámetros específicos de cómo se *asignan* texturas en el material MDL:
+Las propiedades del nodo también le permiten establecer parámetros específicos de cómo se *asignan* las texturas en el material MDL:
 
 * Mosaico
 * Usar Tamaño físico
@@ -90,8 +88,8 @@ Las propiedades del nodo también le permiten establecer parámetros específico
 
 La salida del nodo de la instancia del gráfico Substance puede estar conectada a cualquier entrada de nodo del tipo correspondiente en el gráfico MDL.
 
-Tenga en cuenta que cambiar cualquier parámetro en la sección <b>Parámetros base de SBS</b> implica volver a calcular una o más de las salidas gráficas del Substance, que utiliza el <b>motor del Substance</b> e implica una *sobrecarga de rendimiento* sobre los cálculos del gráfico MDL. Se espera un impacto en el rendimiento al *modificar un gráfico de Substance* que tiene su instancia en un gráfico MDL aplicado en la vista 3D.
+Tenga en cuenta que cambiar cualquier parámetro en la sección <b>Parámetros SBS</b> implica volver a calcular una o más de las salidas gráficas del Substance, que utiliza el <b>motor del Substance</b> e implica una *sobrecarga de rendimiento* sobre los cálculos del gráfico MDL. Se espera un impacto en el rendimiento al *modificar un gráfico de Substance* que tiene su instancia en un gráfico MDL aplicado en la vista 3D.
 
 >[!WARNING]
 >
-> Cuando se utiliza un gráfico de Substance en un gráfico MDL, la exportación del gráfico MDL implica la conversión de las salidas del gráfico de Substance en mapas de bits que se exportarán como texturas combinadas con el archivo MDL exportado. Esto significa que la naturaleza paramétrica del gráfico del Substance es *lost* en el archivo MDL exportado.
+> Cuando se utiliza un gráfico de Substance en un gráfico MDL, la exportación del gráfico MDL implica hacer un bake las salidas del gráfico de Substance en mapas de bits que se exportarán como texturas combinadas con el archivo MDL exportado. Esto significa que la naturaleza paramétrica del gráfico del Substance es *lost* en el archivo MDL exportado.

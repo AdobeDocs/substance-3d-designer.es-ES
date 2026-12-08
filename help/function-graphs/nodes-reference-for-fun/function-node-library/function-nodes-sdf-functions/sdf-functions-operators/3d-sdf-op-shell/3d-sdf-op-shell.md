@@ -1,24 +1,24 @@
 ---
 title: Concha
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance de composición > Biblioteca de nodos > Función SDF > Operador > Shell
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '84'
-ht-degree: 4%
+source-wordcount: '86'
+ht-degree: 6%
 ---
 
 # Concha
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icono de shell](./3d-sdf-op-shell.png "Shell")
 
-<b>En:</b> Función SDF > Operador
+**En:** Función SDF > Operador
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descripción
 
@@ -28,15 +28,13 @@ Hace que una forma SDF sea hueca, con thickness ajustable para su envolvente res
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
-| :--- | :--- |
-| <b>SDF</b> *Flotante* | Forma SDF de entrada. |
-| <b>Thickness</b> *Flotante* | El thickness de la cáscara, aplicado tanto hacia dentro como hacia fuera.<br>El shell se redondea al aumentar el thickness.<br><br><i>Valor predeterminado: 0,02</i> |
+| Nombre | Descripción |
+| :-- | :-- |
+| **SDF** *Flotante* | Forma SDF de entrada. |
+| **Thickness** *Flotante* | El thickness de la cáscara, aplicado tanto hacia dentro como hacia fuera.<br>El shell se redondea al aumentar el thickness.<br><br><i>Valor predeterminado: 0,02</i> |

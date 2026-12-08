@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/function-graphs/the-function-graph.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/the-function-graph.html"
+breadcrumb-title: ""
 description: Obtenga más información sobre los gráficos de funciones de Substance en Designer para crear funciones personalizadas y redes de nodos reutilizables.
 helpx_creative_field: ""
 helpx_description: Designer > Substance function graphs > The Substance function graph
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Gráfico de funciones del Substance
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '395'
 ht-degree: 0%
-
 ---
-
 
 # Similitudes con una gráfica de Substance
 
@@ -38,30 +36,13 @@ puede acceder a los nodos de la misma manera:
 
 Como en el gráfico Substance, construirá su función encadenando series de nodos, cada uno de ellos usando el resultado generado por el (los) anterior(es).
 
-El resultado definirá el valor de un parámetro o el resultado del nodo del procesador de píxeles.
+El resultado definirá el valor de un parámetro o el resultado del nodo de procesador de píxeles.
 
 ## Diferencias con una gráfica de Substance
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
-
 ### Los nodos
 
-Los nodos disponibles en el gráfico de funciones del Substance son completamente diferentes de los que encontraría en un gráfico del Substance.
-
-</td>
-<td width="25.00%" style="border: 0;" valign="top">
-
-![lista de nodos del gráfico de funciones del Substance](the-function-graph.resources/image2015-12-18-13-46-55.png "lista de nodos del gráfico de funciones del Substance")
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+Los nodos disponibles en el gráfico de funciones del Substance son completamente diferentes de los que encontraría en un gráfico del Substance. Puedes echar un vistazo al catálogo [aquí](../nodes-reference-for-fun/nodes-reference-for-function-graphs.md).
 
 ### El resultado
 
@@ -69,37 +50,31 @@ A diferencia de los Substance, una función sólo puede tener una salida.
 
 Otro punto a tener en cuenta es que no hay un nodo de salida específico donde se conecte el resultado final. En su lugar, puede marcar directamente como salida, el nodo que genera el resultado esperado:
 
-</td>
-<td style="border: 0;" valign="top">
+![nodo de salida del gráfico de funciones de Substance](the-function-graph.resources/image2015-12-18-13-49-43.png "nodo de salida del gráfico de funciones de Substance"){width="80%" align="center" zoomable="yes"}
 
-![nodo de salida del gráfico de funciones de Substance](the-function-graph.resources/image2015-12-18-13-49-43.png "nodo de salida del gráfico de funciones de Substance")
-
-</td>
-</tr>
-</table>
 
 #### ¿Cómo se define el nodo de salida?
 
 Para definir la salida, haga clic con el botón derecho en el nodo que genera la salida esperada y haga clic en *Establecer como nodo de salida:*
 
-![Definiendo el nodo de salida](the-function-graph.resources/setoutputnode.gif "Definiendo el nodo de salida")
+![Definiendo el nodo de salida](the-function-graph.resources/setoutputnode.gif "Definiendo el nodo de salida"){width="80%" align="center" zoomable="yes"}
 
 >[!WARNING]
 >
-> <b>Compruebe dos veces el tipo de resultado generado</b>
+> **Compruebe dos veces el tipo de resultado generado**
 > 
 > Si observa que *Establecer como nodo de salida* está atenuado, significa que el valor generado por el nodo es diferente del valor esperado por el parámetro o el procesador de píxeles.
 
-<table>
+<table border="0">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 En cuanto a los Substance, puede importar funciones realizadas en otro gráfico. Para abrir el gráfico de referencia, haga clic con el botón derecho en él y seleccione &quot;Abrir referencia&quot;:
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Gráfico de funciones de Substance con referencia abierta](the-function-graph.resources/image2017-6-27-10-44-55.png "Gráfico de funciones de Substance con referencia abierta")
+![Gráfico de funciones de Substance con referencia abierta](the-function-graph.resources/image2017-6-27-10-44-55.png "Gráfico de funciones de Substance con referencia abierta"){zoomable="yes"}
 
 </td>
 </tr>
@@ -107,4 +82,4 @@ En cuanto a los Substance, puede importar funciones realizadas en otro gráfico.
 
 Si tiene un subgráfico que contiene varias funciones, puede arrastrarlo y soltarlo directamente en un gráfico de funciones de Substance y elegir la función que desea importar en la lista que aparece:
 
-![Eliminar gráfico de funciones del Substance del paquete](the-function-graph.resources/sbsdrag.gif "Eliminar gráfico de funciones del Substance del paquete")
+![Eliminar gráfico de funciones del Substance del paquete](the-function-graph.resources/sbsdrag.gif "Eliminar gráfico de funciones del Substance del paquete"){width="80%" align="center" zoomable="yes"}

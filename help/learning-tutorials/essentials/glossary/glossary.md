@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/glossary.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/glossary.html"
 breadcrumb-title: ""
 description: Acceda al glosario de Substance 3D Designer para encontrar definiciones de términos, conceptos y terminología técnica.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Glosario
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '4579'
 ht-degree: 1%
@@ -23,7 +22,7 @@ ht-degree: 1%
 
 | | |
 |--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Escena 3D** | Colección de objetos y datos relacionados con la representación y animación de una visualización del espacio 3D:<ul data-preserve-html="true"> <li data-preserve-html="true">[Mallas](#m)</li> <li data-preserve-html="true">[Materiales](#m)</li> <li data-preserve-html="true">Cámaras</li> <li data-preserve-html="true">Luces</li> <li data-preserve-html="true">Animación</li> <li data-preserve-html="true">Simulaciones</li> <li data-preserve-html="true">...</li> </ul>Entre los [formatos de archivo populares](https://www.adobe.com/es/products/substance3d/discover/3d-files-formats.html) para almacenar escenas 3D se encuentran el [USD](#u) de Pixar y el FBX de Autodesk. Todos los formatos de archivo no admiten todos estos componentes |
+| **Escena 3D** | Colección de objetos y datos relacionados con la representación y animación de una visualización del espacio 3D:<ul data-preserve-html="true"> <li data-preserve-html="true">[Mallas](#m)</li> <li data-preserve-html="true">[Materiales](#m)</li> <li data-preserve-html="true">Cámaras</li> <li data-preserve-html="true">Luces</li> <li data-preserve-html="true">Animación</li> <li data-preserve-html="true">Simulaciones</li> <li data-preserve-html="true">...</li> </ul>Entre los [formatos de archivo populares](https://www.adobe.com/products/substance3d/discover/3d-files-formats.html) para almacenar escenas 3D se encuentran el [USD](#u) de Pixar y el FBX de Autodesk. Todos los formatos de archivo no admiten todos estos componentes |
 
 ## A
 

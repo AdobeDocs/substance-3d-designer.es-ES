@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
+breadcrumb-title: ""
 description: Obtenga información sobre las especificaciones de formato de rutas y la estructura de datos que utilizan los nodos de rutas y splines.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Format Specifications
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Especificaciones de formato de trazados
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 0%
-
 ---
-
 
 # Especificaciones de formato de trazados
 
@@ -77,7 +75,7 @@ Si algunos trazados están vacíos, todavía cuentan aquí. Por lo tanto, puede 
 
 El tamaño de píxel de este documento (es decir, exactamente `Float2(1,1) / $size`).
 
-Esto es útil cuando se leen las rutas de acceso desde un [procesador de píxeles](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) o un [mapa de píxeles](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), por ejemplo, cuyo tamaño de salida es diferente.
+Esto es útil cuando se leen las rutas de un [Procesador de píxeles](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) o un [mapa de efectos](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), por ejemplo, cuyo tamaño de salida es diferente.
 
 <b>W</b>
 
@@ -90,11 +88,11 @@ Esto es útil cuando se leen las rutas de acceso desde un [procesador de píxele
 
 La dirección del último vértice definido en este documento. Esto resulta útil para anexar nuevos datos.
 
-Por lo tanto, puede ser realmente cualquier dirección mayor (en orden de escaneado) que la dirección del último vértice. Debe estar en el intervalo &rbrack;0, 1[×]0, .5&lbrack;
+Por lo tanto, puede ser realmente cualquier dirección mayor (en orden de escaneado) que la dirección del último vértice. Debe estar en el intervalo ]0, 1[×]0, .5[
 
 <b>ZW</b>
 
-No utilizado, debe ser Float2(0, 1)
+No utilizado, debe ser Flotante2(0, 1)
 
 +++
 
@@ -211,7 +209,7 @@ Pero en caso de que quieras hacer algo más extraterrestre que aplicar una funci
 
 En la carpeta `Read`, puede encontrar varias de estas, útiles para recopilar información sobre las rutas:
 
-Algunos pueden proporcionarle información sobre un píxel determinado. Todos toman como entrada el valor Float4 muestreado en la parte \*top\*. Si se fijan en su implementación, son súper simples. Su objetivo es transmitir más significado que los nodos atómicos:
+Algunos pueden proporcionarle información sobre un píxel determinado. Todos toman como entrada el valor Flotante4 muestreado en la parte \*top\*. Si se fijan en su implementación, son súper simples. Su objetivo es transmitir más significado que los nodos atómicos:
 
 +++is_header
 Compruebe que el valor de muestra actual sea un encabezado de ruta o un encabezado de documento.
@@ -273,7 +271,7 @@ Puede comprobar `*paths\_trace*` [Fx-Map](../../../../../../compositing-graphs/n
 
 
 
-![Caso de uso de sample_next en rutas de previsualización (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Caso de uso de sample_next en rutas de previsualización (path_trace)")
+![Caso de uso de sample_next en la vista previa de rutas (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Caso de uso de sample_next en la vista previa de rutas (path_trace)")
 
 
 
@@ -325,7 +323,7 @@ La solución basada en [Fx-Map](../../../../../../compositing-graphs/nodes-refer
 
 En primer lugar, debe estar familiarizado con Fx-Map. Si no es así, consulte la [documentación específica](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md).
 
-Le recomendamos que examine la implementación de [Rutas de vista previa](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) en <b>*rutas\_trace.sbs*</b> y [Rutas polígono](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) en <b>*rutas\_polygon.sbs*</b> para tener una idea sobre cómo leer y escribir (respectivamente) una ruta usando un mapa de efectos.
+Le recomendamos que examine la implementación de [Paths preview](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) en <b>*paths\_trace.sbs*</b> y [Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) en <b>*paths\_polygon.sbs*</b> para tener una idea sobre cómo leer y escribir (respectivamente) una ruta usando un Fx-Map.
 
 +++
 

@@ -1,22 +1,20 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/2d-view/color-sampler.html"
-breadcrumb-title: ''
-description: Utilice la herramienta Sampler de color en la vista 2D para tomar muestras de colores de texturas para una coincidencia de color precisa.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/2d-view/color-sampler.html"
+breadcrumb-title: ""
+description: Utilice la herramienta Sampler de color de la Vista 2D para tomar muestras de colores de texturas para una coincidencia de color precisa.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 2D view > Color sampler tool
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Herramienta Muestra de color
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '406'
 ht-degree: 0%
-
 ---
-
 
 # Herramienta Muestra de color
 
@@ -24,27 +22,27 @@ ht-degree: 0%
 
 La herramienta Sampler de color te permite <b>realizar el seguimiento del valor de un píxel específico</b> en la [vista 2D](../../../interface/2d-view/2d-view.md) mientras modificas parámetros o modificas nodos.
 
-Coloca una chincheta en la ventana gráfica y toma muestras del color y la posición del píxel en esa ubicación.
+Coloca un pin en la ventana gráfica y toma muestras del color y la posición del píxel en esa ubicación.
 
 ## Uso de la herramienta
 
 Siga estos pasos para acceder a la herramienta y utilizarla:
 
-1. Haga clic en el botón ![](color-sampler.resources/color-sampler-information-button.png) <b>Información</b> en la barra de herramientas de la vista 2D para abrir el conjunto de herramientas y el conjunto de herramientas de información
+1. Haga clic en el botón ![](color-sampler.resources/color-sampler-information-button.png) <b>Información</b> en la barra de herramientas de Vista 2D para abrir el conjunto de herramientas y el conjunto de herramientas de información
 1. Haga clic en el botón ![](color-sampler.resources/color-sampler-tool-icon.png) <b>Herramienta Sampler de color</b> en la barra de herramientas Información
 1. En la ventana gráfica, haz clic en el píxel específico que deseas muestrear para colocar un ![](color-sampler.resources/color-sampler-pin-icon.png) <b>pin</b>
 1. Examine los valores muestreados en la sección dedicada del conjunto acoplado de información
-1. Cuando haya terminado con la herramienta, haga clic en el botón ![](color-sampler.resources/color-sampler-remove-pin.png) <b>Eliminar</b> para quitar la chincheta de la ventana gráfica.\
-   También puede eliminar la chincheta haciendo clic en RMB y seleccionando la acción &#39;Eliminar&#39; en el menú contextual.
+1. Cuando haya terminado con la herramienta, haga clic en el botón ![](color-sampler.resources/color-sampler-remove-pin.png) <b>Eliminar</b> para quitar el pin de la ventana gráfica.\
+   También puede eliminar el pin haciendo clic en RMB y seleccionando la acción &quot;Eliminar&quot; en el menú contextual.
 
 Aquí hay una demostración de la herramienta en acción:
 
-![Muestra de color: con la herramienta &#x200B;](color-sampler.resources/color-sampler-demo.gif "Muestra de color: usar la herramienta"){zoomable="yes"}
+![Muestra de color: con la herramienta ](color-sampler.resources/color-sampler-demo.gif "Muestra de color: usar la herramienta"){zoomable="yes"}
 
 *Haga clic para ampliar*
 
 +++Copiar los valores RGBA muestreados
-Puede copiar los valores muestreados haciendo clic en RMB en la chincheta y seleccionando la acción &#39;Copiar valores RGBA&#39; en el menú contextual.
+Puede copiar los valores muestreados haciendo clic en RMB en el pin y seleccionando la acción &#39;Copiar valores RGBA&#39; en el menú contextual.
 
 Los valores copiados se pueden <b>pegar en parámetros usando una miniatura de color</b>.
 
@@ -62,7 +60,7 @@ Las miniaturas de color del panel Información también se pueden arrastrar y so
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 La información se agrupa en tres tipos y dos formatos.
 
@@ -74,7 +72,7 @@ La información se agrupa en tres tipos y dos formatos.
   Entero/punto flotante
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Información muestreada](color-sampler.resources/color-sampler-information.png "Información muestreada"){zoomable="yes"}
 
@@ -88,5 +86,5 @@ Las profundidades de bits disponibles son:
 
 * <b>Entero de 8 bits:</b> 256 valores enteros de 0 a 255.
 * <b>Entero de 16 bits:</b> 65.536 valores enteros de 0 a 65.535.
-* <b>Baja precisión HDR (16 bits)</b>: Valor de coma flotante codificado con 16 bits.
-* <b>Alta precisión HDR (32 bits)</b>: Valor de coma flotante codificado con 32 bits. Esta es la precisión más alta disponible en Designer.
+* <b>HDR. baja precisión (16 bits)</b>: Valor de coma flotante codificado con 16 bits.
+* <b>HDR. alta precisión (32 bits)</b>: Valor de coma flotante codificado con 32 bits. Esta es la precisión más alta disponible en Designer.

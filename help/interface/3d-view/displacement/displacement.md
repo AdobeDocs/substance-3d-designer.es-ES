@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 'Vista 3D: ventana emergente de Desplazamiento'
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '501'
 ht-degree: 2%
 ---
 
@@ -21,14 +21,14 @@ ht-degree: 2%
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="vertical-align: top; border: 0">
         <td style="border: 0">
-            <p>La ventana emergente de Desplazamiento disponible en la barra de herramientas Vista 3D ofrece controles directos para el desplazamiento y la teselación de mallas.</p>
+            <p>La ventana emergente Desplazamiento disponible en la barra de herramientas Vista 3D ofrece controles directos al desplazamiento y teselación de mallas.</p>
             <p>Hay tres parámetros:<ul>
                 <li>Escala de altura</li>
                 <li>Nivel de altura</li>
                 <li>Teselación</li></ul>
         </td>
         <td style="width: 60%; margin-left: 32px; border: 0">
-            <img src="./displacement.resources/3d-view-displacement-popup-mograph.gif" alt="Ventana emergente desplazamiento en la vista 3D" />
+            <img src="./displacement.resources/3d-view-displacement-popup-mograph.gif" alt="Ventana emergente de desplazamiento en el Vista 3D" />
         </td>
     </tr>
 </table>
@@ -36,7 +36,7 @@ ht-degree: 2%
 ## Escala de altura
 
 Distancia máxima del desplazamiento para los vértices de malla a lo largo de su normal, en unidades de escena.<br>
-Esta es la distancia recorrida para un valor de 1,0 en el mapa de height.
+Esta es la distancia recorrida para un valor de 1,0 en el mapa de altura.
 
 Cuando un gráfico de Substance está conectado a un material y ese gráfico incluye un [nodo de salida](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) con
 <code>heightScale</code> , el parámetro de escala de Height en la ventana emergente está *deshabilitado* para ese material
@@ -49,7 +49,7 @@ ya que actualmente está siendo manejado por el gráfico.
 
 ## Nivel de altura
 
-Valor de escala de grises en la asignación de height que se utiliza como *punto medio* para el height de desplazamiento.
+Valor de escala de grises en el mapa de alto que se utiliza como *punto medio* para el height de desplazamiento.
 Es decir, el valor de umbral utilizado como elevación 0,0.
 
 Los valores por debajo de ese umbral dan como resultado que los vértices se desplacen hacia atrás, mientras que los valores por encima del umbral dan como resultado
@@ -67,7 +67,7 @@ por malla o por material.
 
 ### Por malla
 
-Al utilizar el procesador [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) o [Trazador de ruta de GPU](../3d-renderers/3d-renderers.md#gpu-pathtracer), cada objeto Mesh de la escena tiene *un procesador independiente*
+Cuando se usa el procesador [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) o [rastreador de ruta de GPU](../3d-renderers/3d-renderers.md#gpu-path-tracer), cada objeto Mesh de la escena tiene *un objeto independiente*
 valor de subdivisión.
 
 La subdivisión es contextual: está optimizada de tal manera que solo aparece con un *valor de height no uniforme* o
@@ -93,7 +93,7 @@ valor de height o textura.
 Puede visualizar el resultado de la teselación comprobando la **malla metálica** de la malla.<br>
 A continuación se describen los pasos para mostrar la malla metálica de cada procesador:
 
-### Rasterizador/Trazador de ruta de GPU
+### Rasterizador/rastreador de rutas de GPU
 
 Utilice la <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="22" /> **Configuración del procesador**
  y, en el conjunto acoplado Propiedades, ve a **Configuración de procesamiento > Modo de diagnóstico** y selecciona la Malla metálica **(espacio de entorno) opción**.

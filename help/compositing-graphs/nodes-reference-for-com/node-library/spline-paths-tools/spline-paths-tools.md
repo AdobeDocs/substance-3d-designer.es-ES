@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools.html"
 breadcrumb-title: ""
 description: Acceda a los nodos de la herramienta de spline y trazado para crear patrones, curvas y formas orgánicas procedimientas en los gráficos de Substance.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Herramientas de trazado polinomial
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 0%
@@ -34,4 +34,4 @@ Consulte estos tutoriales para empezar:
 
 >[!TIP]
 >
-> Se recomienda obtener información sobre [cómo trabajar con Path y Herramientas de spline](../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) para aprovechar al máximo el conjunto de herramientas.
+> Se recomienda obtener información sobre [cómo trabajar con Path y Herramientas de spline](../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) para aprovechar al máximo el conjunto de herramientas.

@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/bakers.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/bakers.html"
+breadcrumb-title: ""
 description: Aprenda a utilizar Substance 3D Designer baker para calcular información basada en malla en archivos de textura.
 helpx_creative_field: ""
 helpx_description: Designer > Bakers
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Bakers
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '597'
 ht-degree: 0%
-
 ---
-
 
 # Bakers
 
@@ -24,16 +22,16 @@ Hacer un bake se refiere a la acción de **transferir información basada en mal
 
 >[!NOTE]
 >
-> Para obtener más información sobre cómo hacer un bake, consulta la [Documentación de Haga un bake](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/home).
+> Para obtener más información sobre cómo hacer un bake, consulta la [Documentación de Haga un bake](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home).
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 Se puede tener acceso a la ventana haciendo un bake a través del archivo de malla en la ventana [Explorer](../interface/the-explorer-window/the-explorer-window.md). Haga clic con el botón derecho en el nombre de la malla y elija &quot;**Hacer un bake información del modelo**&quot; para abrir la ventana de hacer un bake.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 Opción ![&#39;Hacer un bake información de modo&#39; en el menú contextual del recurso de escena 3D](bakers.resources/sd-mesh-right-click.png "&#39;Hacer un bake información de modo&#39; en el menú contextual del recurso de escena 3D")
 
@@ -85,37 +83,37 @@ Este panel controla dónde se ubicará la textura hecha un bake.
 
 | *Parámetro* | *Descripción* |
 | --- | --- |
-| **Método** | Controla cómo se almacenarán las texturas hechas un bake con el paquete de Substance.Valores posibles:<ul data-preserve-html="true"><li data-preserve-html="true"><strong>Incrustado</strong> : las texturas hechas un bake se almacenan en una subcarpeta junto al paquete de Substance con un nombre específico.</li><li data-preserve-html="true"><strong>Vinculado</strong> (predeterminado) : la textura horneada se almacena en la carpeta definida y, a continuación, se hace referencia a ella en el Substance empaquetado.</li></ul> |
-| **Carpeta** | Ubicación de las texturas horneadas al guardarlas. Haga clic en el botón de tres puntos para abrir un cuadro de diálogo de archivo y elija la carpeta de exportación. Aparecerá una marca de verificación a la derecha para indicar si la carpeta realmente existe o no. |
-| **Nombre** | Convención de nomenclatura de las texturas horneadas. Haga clic en el botón de tres puntos para abrir un menú desplegable e insertar otros marcadores de posición (nombre de fondo, personalizado, material, malla). |
+| **Método** | Controla cómo se almacenarán las texturas hechas un bake con el paquete de Substance.Valores posibles:<ul data-preserve-html="true"><li data-preserve-html="true"><strong>Incrustado</strong> : las texturas hechas un bake se almacenan en una subcarpeta junto al paquete de Substance con un nombre específico.</li><li data-preserve-html="true"><strong>Vinculado</strong> (predeterminado) : las texturas hechas un bake se almacenan en la carpeta definida y, a continuación, se hace referencia a ellas en el paquete del Substance.</li></ul> |
+| **Carpeta** | Ubicación de las texturas hechas un bake al guardarlas. Haga clic en el botón de tres puntos para abrir un cuadro de diálogo de archivo y elija la carpeta de exportación. Aparecerá una marca de verificación a la derecha para indicar si la carpeta realmente existe o no. |
+| **Nombre** | Convención de nomenclatura de las texturas hechas un bake. Haga clic en el botón de tres puntos para abrir un menú desplegable e insertar otros marcadores de posición (nombre de fondo, personalizado, material, malla). |
 | **Ejemplo** | Simule un nombre de archivo para probar la convención de nomenclatura. |
-| **Colocar recurso en una carpeta específica de malla** | Si se activa, las texturas horneadas se guardarán dentro de una carpeta denominada archivo de malla. |
+| **Colocar recurso en una carpeta específica de malla** | Si se habilita, las texturas hechas un bake se guardarán dentro de una carpeta denominada archivo de malla. |
 
 ### Mallas de alta definición
 
-Este panel controla la lista de mallas de alta densidad y los ajustes relacionados. Consulte los [parámetros comunes](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/bakers-settings/common-parameters) para obtener más información.
+Este panel controla la lista de mallas de alta densidad y los ajustes relacionados. Consulte los [parámetros comunes](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/common-parameters) para obtener más información.
 
 ![Mallas de alta definición](bakers.resources/sd-high.png "Mallas de alta definición")
 
 ### Valores predeterminados
 
-Consulte los [parámetros comunes](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/bakers-settings/common-parameters) para obtener más información.
+Consulte los [parámetros comunes](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/common-parameters) para obtener más información.
 
 ![Valores predeterminados](bakers.resources/sd-default-values.png "Valores predeterminados")
 
-### Lista de procesamiento y ajustes de Bakers
+### Lista de procesamiento y ajustes de bakeres
 
-La **lista de procesamiento de Bakers** es donde puedes elegir qué textura horneada quieres generar. De forma predeterminada, la lista está vacía.
+La **lista de procesamiento de Bakeres** es donde puede elegir qué textura hecha un bake desea generar. De forma predeterminada, la lista está vacía.
 
-* **Agregando un nuevo panadero:** Haga clic en el botón &quot;Agregar panadero&quot;.
-* **Quitando un panadero:** Selecciona el panadero en la lista, luego haz clic en el botón &quot;Eliminar panadero&quot;.
-* **Mover un panadero a la parte superior:** Seleccione el panadero en la lista y, a continuación, haga clic en el botón &quot;Tire hacia arriba&quot;.
-* **Bajando por un panadero:** Selecciona el panadero en la lista, luego haz clic en el botón &quot;Empujar hacia abajo&quot;.
+* **Agregando un nuevo baker:** Haga clic en el botón &quot;Agregar Baker&quot;.
+* **Quitando un baker:** Seleccione el baker en la lista y, a continuación, haga clic en el botón &quot;Eliminar baker&quot;.
+* **Mover un baker a la parte superior:** Selecciona el baker en la lista y haz clic en el botón &quot;Subir a la parte superior&quot;.
+* **Bajando por un baker:** Selecciona el baker en la lista, luego haz clic en el botón &quot;Empujar hacia abajo&quot;.
 
-Cada panadero en el hereda de forma predeterminada los valores predeterminados (véase más arriba). El tamaño (resolución), por ejemplo, se puede anular haciendo clic en la celda de la línea del baker. Esto es cierto para los demás ajustes de la línea.
+Cada baker de hereda de forma predeterminada los valores predeterminados (consulte la información anterior). El tamaño (resolución), por ejemplo, se puede anular haciendo clic en la celda de la línea del baker. Esto es cierto para los demás ajustes de la línea.
 
 Al hacer clic en un baker de la lista, la vista Parámetros de Baker se actualizará con sus parámetros específicos.
 
-Para obtener más información sobre los parámetros específicos, consulte: [Configuración de Bakeres](https://experienceleague.adobe.com/es/docs/substance-3d/bakers/bakers-settings/bakers-settings).
+Para obtener más información sobre los parámetros específicos, consulte: [Configuración de Bakeres](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings).
 
 ![lista de procesamiento de Bakeres](bakers.resources/sd-baker-list.png "lista de procesamiento de Bakeres")

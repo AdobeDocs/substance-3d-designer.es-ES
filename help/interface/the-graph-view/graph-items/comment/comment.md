@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/the-graph-view/graph-items/comment.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/graph-items/comment.html"
+breadcrumb-title: ""
 description: Añada comentarios a los gráficos de Substance 3D Designer para documentar el flujo de trabajo y explicar las conexiones de nodos.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items > Comment
@@ -8,26 +8,24 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Comentario
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4b938349fed501f5f6b3e3a70a1006519749e4e1
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: a1a8bdb1edb8783023191adc10e4351c7e510782
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '351'
 ht-degree: 1%
-
 ---
-
 
 # Comentario
 
 <table>
 <tr style="border: 0;">
-<td width="25.00%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Icono de comentario](comment.resources/graphatomic-comment_1.png "Icono de comentario")
+![Elemento de gráfico: Comentario](../graph-items.resources/graphatomic_comment.png "Elemento de gráfico: Comentario"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 Un comentario es simplemente un fragmento de texto flotante que se puede colocar en cualquier parte de un gráfico.
 
@@ -47,30 +45,35 @@ El tipo predeterminado de comentario se coloca independientemente de los nodos d
 
 Se puede crear de las siguientes maneras:
 
-+++Menú Nodo
-Presione <b>Barra espaciadora</b> en la vista Gráfica para abrir el <b>menú Nodo</b> y seleccione el elemento Comentario en la lista.
++++ Menú Nodo
 
-Escriba &quot;comentario&quot; en el campo de búsqueda para que aparezca el elemento y lo encuentre más rápidamente.
+Presione **Barra espaciadora** en la vista Gráfica para abrir el **menú Nodo** y seleccione el elemento Comentario en la lista.
 
-+++
-
-+++Método abreviado
-Si hay un método abreviado de teclado asignado al elemento &quot;Comentario&quot; en [Preferencias](../../../../interface/preferences-window/preferences-window.md), presione ese método abreviado cuando la vista de gráficos esté seleccionada.
+Escriba `comment` en el campo de búsqueda para mostrar el elemento y encontrarlo más rápidamente.
 
 +++
 
-+++Menú contextual
-En la vista de gráficos, presione <b>RMB</b> en cualquier objeto o en espacio vacío y seleccione la opción <b>Agregar comentario</b>.
++++ Método abreviado
+
+Si un método abreviado de teclado está asignado al elemento &quot;Comentario&quot; en [Preferencias](../../../../interface/preferences-window/preferences-window.md), presione ese método abreviado cuando la vista de gráficos esté seleccionada.
 
 +++
 
-+++Barra de herramientas de gráficos
-En la barra de herramientas de la vista de gráficos, haz clic en el botón &quot;Comentario&quot; en la <b>Paleta de nodos</b>.
++++ Menú contextual
+
+En la vista de gráficos, presione **RMB** en cualquier objeto o en espacio vacío y seleccione la opción **Agregar comentario**.
 
 +++
 
-+++Biblioteca
-En la biblioteca, seleccione la categoría <b>Elementos de gráfico</b> y, a continuación, arrastre y suelte el elemento &#39;Comentario&#39; en la vista de gráfico.
++++ Barra de herramientas de gráficos
+
+En la barra de herramientas de la vista de gráficos, haz clic en el botón &quot;Comentario&quot; en la **Paleta de nodos**.
+
++++
+
++++ Biblioteca
+
+En la biblioteca, seleccione la categoría **Elementos de gráfico** y, a continuación, arrastre y suelte el elemento &#39;Comentario&#39; en la vista de gráfico.
 
 +++
 
@@ -82,16 +85,18 @@ En la biblioteca, seleccione la categoría <b>Elementos de gráfico</b> y, a con
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 Un comentario de elemento primario es un comentario *asociado a un nodo específico* en el gráfico para que, cuando se mueva el nodo, le siga el comentario y, cuando se elimine el nodo, se elimine el comentario junto con él.
 
 Los comentarios que se crean cuando se selecciona actualmente un *nodo único*, o a través del menú contextual de un solo nodo, se asignan a ese nodo como elemento primario.
 
-</td>
-<td width="33.33%" style="border: 0;" valign="top">
+Al pasar el ratón por encima de un comentario principal, se resaltará el nodo al que está asociado.
 
-![Comentarios: Comentarios de los padres](comment.resources/graph-comment_parented.gif "Comentarios: Comentarios de los padres")
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![Comentarios: Comentarios de los padres](comment.resources/graph-comment_parented.gif "Comentarios: Comentarios de los padres"){zoomable="yes"}
 
 </td>
 </tr>
@@ -103,6 +108,6 @@ Se puede dar formato al texto mediante etiquetas de HTML. Este formato se activa
 
 >[!TIP]
 >
-> Obtenga más información sobre esta característica en la sección <b>Descripción</b> de la documentación de [Marcos](../../../../interface/the-graph-view/graph-items/frame/frame.md).
+> Obtén más información sobre esta función en la sección <b>Descripción</b> de la documentación de [Marcos](../../../../interface/the-graph-view/graph-items/frame/frame.md).
 
-![Comentarios: Marcado de HTML](comment.resources/graph-comment_html-markup.gif "Comentarios: Marcado de HTML")
+![Comentarios: Marcado de HTML](comment.resources/graph-comment_html-markup.gif "Comentarios: Marcado de HTML"){zoomable="yes" align="center"}
