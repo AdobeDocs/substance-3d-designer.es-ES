@@ -1,7 +1,7 @@
 ---
 title: Visor 3D
 description: Designer > Gráficas de composición de Substance > Referencia de nodos para Substance > Gráficas de composición de nodos > Filtro > Efecto > Visor 3D
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1989'
 ht-degree: 0%
@@ -30,7 +30,7 @@ Calcula un procesamiento 3D para una escena SDF o de intersección especificada 
 
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 <a name="inputs"></a>
 

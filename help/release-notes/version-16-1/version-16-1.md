@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Versión 16.1
 description: Consulte las notas de la versión 16.1 de Substance 3D Designer para obtener más información sobre las nuevas funciones, mejoras y correcciones de errores.
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 Esta versión 16.1 incluye un nuevo diseño de gráfico para facilitar la lectura, una exportación nativa de MaterialX para utilizar los materiales en cualquier tubería compatible y la importación de archivos de Illustrator para reutilizar las ilustraciones vectoriales directamente en los gráficos. También presenta nuevas opciones de cambio de tamaño para mapas de bits.
 
-*Fecha de publicación: 20 de noviembre*
+*Fecha de publicación: 8 de diciembre de 2026*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Banner de la versión 16.1 de Substance 3D Designer" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -185,7 +184,7 @@ Ahora se generan iconos de gráficos con nuestros nuevos [procesadores 3D](../..
 
 ### 16.1.0
 
-*(Lanzado el 20 de noviembre)*
+*(Lanzado el 8 de diciembre de 2026)*
 
 ### Añadido
 
@@ -194,6 +193,7 @@ Ahora se generan iconos de gráficos con nuestros nuevos [procesadores 3D](../..
 * [Vista 3D] Cambie el nombre &quot;Trazador de ruta de GPU&quot; por &quot;rastreador de rutas de GPU&quot;
 * [Bitmap] Añadir opciones de cambio de tamaño al nodo Bitmap (modo de cambio de tamaño, alineación, color de relleno)
 * [Bitmap] Actualizar descripciones de parámetros de nodo de mapa de bits
+* [Motor] Actualizar a la versión 9.7.0
 * [Exportar] Exportar gráficos de Substance como MaterialX
 * [Exportar] Ocultar el cuadro combinado de espacio de color
 * [Exportar] Cambie el nombre de la pestaña &quot;Lote&quot; a &quot;texturas por lotes&quot;
@@ -223,7 +223,7 @@ Ahora se generan iconos de gráficos con nuestros nuevos [procesadores 3D](../..
 * [Propiedades] Generar iconos de gráficos con el nuevo procesador de Vista 3D
 * [Propiedades] Cambie el nombre del atributo de espacio de color &#39;NormalXYZ&#39; a &#39;DirectX/OpenGL&#39;
 * [Buscar] Hacer que las herramientas de búsqueda estén siempre visibles en el gráfico
-* [SVG] Añade vocabulario de plumas de construcción cosmética y refactoriza los modificadores de forma y trazado
+* [SVG] Comentarios del cursor para el gizmo de transformación
 * [SVG] Generador de rutas mejorado
 * [SVG] Generador de formas mejorado
 * [SVG] Compatibilidad total para bloquear la proporción de las formas
@@ -252,6 +252,7 @@ Ahora se generan iconos de gráficos con nuestros nuevos [procesadores 3D](../..
 * [Importar] Las miniaturas no están centradas en el cuadro de diálogo &quot;Seleccionar imágenes&quot; (solo macOS)
 * [Biblioteca] bloqueo aleatorio cuando se calculan las miniaturas de gráficos
 * [PSD] Los archivos con extensión .PSD (en mayúsculas) no se importan como .psd
+* [Resources] Al vincular un paquete como recurso, también se vincula su contenido
 * [Buscar] Solucionar problemas de búsqueda aproximada
 * [SVG] La vista previa del dibujo de formas y trazados ignora los colores de relleno y trazo actuales
 * [UI] El cuadro de diálogo &quot;Administrador de complementos&quot; no tiene barra de título y no se puede mover (solo macOS)

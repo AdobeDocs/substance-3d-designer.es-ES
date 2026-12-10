@@ -1,6 +1,6 @@
 ---
 helpx_url: ""
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Obtenga más información sobre el estado de fin de vida útil de la función de gráfico MDL y el procesador de Iray, y encuentre soluciones alternativas.
 helpx_creative_field: ""
 helpx_description: ""
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Faltan las funciones de representación de MDL graph e Iray
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 0b8b2d2c05587d7fe84a71bb54244a492540d6dc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '150'
+source-wordcount: '151'
 ht-degree: 0%
-
 ---
-
 
 # Faltan las funciones de representación de MDL graph e Iray
 
@@ -24,7 +22,7 @@ ht-degree: 0%
 
 Los gráficos MDL y el procesador Iray se <b>quitaron</b> en la versión <b>16.0.0</b> de Substance 3D Designer.
 
-Para representaciones 3D fotorrealistas, puede utilizar nuestro procesador de Trazador de ruta de GPU. Este procesador se desarrolla internamente y se irá implementando progresivamente en todas las aplicaciones de Substance 3D.
+Para representaciones 3D fotorrealistas, puede utilizar nuestro procesador de trazador de rutas de GPU. Este procesador se desarrolla internamente y se irá implementando progresivamente en todas las aplicaciones de Substance 3D.
 
 Con respecto a la compatibilidad con MDL, se está eliminando una parte de Substance 3D en el futuro con [MaterialX](https://materialx.org/) como idioma de sombreado preferido para las definiciones de materiales intercambiables y ampliamente compatibles.
 

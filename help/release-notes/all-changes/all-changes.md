@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Todos los cambios
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 323708f930162cdc9f1a8df90f191e447e888797
+source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
 workflow-type: tm+mt
-source-wordcount: '32210'
+source-wordcount: '32856'
 ht-degree: 0%
 ---
 
@@ -20,9 +20,86 @@ ht-degree: 0%
 
 ## Versión 16
 
+### 16.1.0
+
+*(Lanzado el 8 de diciembre de 2026)*
+
+**Agregado:**
+
+* [Vista 3D] Mantenga la escena bajo el cursor del ratón al desplazar la cámara
+* [Vista 3D] Cargar archivos de escena con materiales de OpenPBR en lugar de ASM
+* [Vista 3D] Cambie el nombre &quot;Trazador de ruta de GPU&quot; por &quot;rastreador de rutas de GPU&quot;
+* [Bitmap] Añadir opciones de cambio de tamaño al nodo Bitmap (modo de cambio de tamaño, alineación, color de relleno)
+* [Bitmap] Actualizar descripciones de parámetros de nodo de mapa de bits
+* [Motor] Actualizar a la versión 9.7.0
+* [Exportar] Exportar gráficos de Substance como MaterialX
+* [Exportar] Ocultar el cuadro combinado de espacio de color
+* [Exportar] Cambie el nombre de la pestaña &quot;Lote&quot; a &quot;texturas por lotes&quot;
+* [Exportar] Cambie el nombre de la pestaña &quot;Desde gráfico&quot; a &quot;Texturas&quot;
+* [Graph] Modernizar el aspecto y las interacciones de los gráficos
+* [Graph] Actualizar aspecto de gráfico del Substance
+* [Graph] Actualizar aspecto de gráfico de funciones
+* [Graph] Actualizar aspecto de gráfico FX-Map
+* [Graph] Añadir nodos en la ubicación del cursor al utilizar métodos abreviados
+* [Graph] Permite utilizar un color aleatorio (tono) al crear marcos
+* [Gráfico] Visualización del color completo del estado del elemento cuando se aleja el zoom
+* [Graph] Mostrar nodos con cursor encima de otros
+* [Graph] No incluya marcos en los cuadros de selección al mantener presionada la tecla Alt
+* [Graph] Resaltar elementos al pasar el cursor
+* [Graph] Omitir las conexiones seleccionadas al encuadrar objetos con la tecla &#39;F&#39;
+* [Graph] Barra de búsqueda siempre visible en la parte superior derecha
+* [Graph] Active la opción de información de gráfica &#39;Mostrar nombres de conector&#39; para gráficos FX-Map
+* [Importar] Importe archivos .ai de Illustrator y rasterice mesas de trabajo en nodos de mapa de bits
+* [Import] Usar el formato de nodo al procesar una mesa de trabajo de Illustrator
+* [Importar] Hacer coherentes los recursos de mapa de bits de vinculación en la interfaz de usuario
+* [Importar] Amplíe el ajuste &quot;Mostrar capas en documentos de Photoshop&quot; a las mesas de trabajo de Illustrator
+* [Importar] Mejorar el diseño del Explorador para recursos principales y secundarios (capas de Photoshop, mesas de trabajo de Illustrator)
+* [Import] Recarga automática de recursos de la mesa de trabajo de Illustrator y de la capa de Photoshop cuando cambia el archivo de origen
+* [Parámetros] Permitir botones en paralelo para parámetros enum
+* [Player] Compatibilidad con recursos de Illustrator
+* [Propiedades] Añadir información sobre herramientas al icono de gráfico para una previsualización más grande
+* [Propiedades] Generar iconos de gráficos con el nuevo procesador de Vista 3D
+* [Propiedades] Cambie el nombre del atributo de espacio de color &#39;NormalXYZ&#39; a &#39;DirectX/OpenGL&#39;
+* [Buscar] Hacer que las herramientas de búsqueda estén siempre visibles en el gráfico
+* [SVG] Comentarios del cursor para el gizmo de transformación
+* [SVG] Generador de rutas mejorado
+* [SVG] Generador de formas mejorado
+* [SVG] Compatibilidad total para bloquear la proporción de las formas
+* [ThirdParty] Actualización a Qt 6.8.9
+* [USD Export] Utilice el origen de las texturas para asignar un nombre a las texturas exportadas en lugar de un nombre genérico
+
+**Corregido:**
+
+* [vista 2D] La opción Mantener zoom no se ha restaurado correctamente
+* [vista 2D] Bloqueo al cambiar de UDIM para el conjunto de mapa de bits no disponible
+* [Vista 3D] Los valores de &#39;Perfeccionar nivel&#39; de 0 y 1 producen resultados idénticos
+* [Vista 3D] Bloqueo al cerrar Designer
+* [Vista 3D] Las escenas GLB/GLTF exportadas no funcionan
+* [Vista 3D] Los recursos creados a partir de &quot;Crear recurso 3D a partir de la escena actual&quot; no se colocan en &quot;&lt;pkg>/Resources&quot;
+* [Vista 3D] La ventana gráfica se dibuja con elementos no utilizados de memoria durante la inicialización en un caso específico
+* El mensaje de estado de [Accesibilidad] no se anuncia automáticamente en el cuadro de diálogo Exportar salidas (solo Windows)
+* Al botón de menú [Accesibilidad] junto a &quot;Motivo&quot; le falta una etiqueta en el cuadro de diálogo Exportar salidas (solo Windows)
+* [Contenido] Extrusión de altura: El parámetro &#39;Formato normal&#39; tiene un tipo de editor incorrecto
+* [Bloqueo] bloqueo de inicio al importar módulos integrados de Python (solo Windows)
+* Nodo de Fusión [Engine]: HDR. Máscara se fija en motores GPU con área de recorte editada
+* [Explorer] &#39;New &lt;resource>&#39; crea el recurso en &#39;Resources&#39; independientemente de la carpeta en la que se haya hecho clic
+* El cuadro de diálogo &quot;Exportar salidas&quot; muestra el mensaje &quot;Error de carga&quot; al abrirse
+* [Graph] Resultado incorrecto en el nodo de mapa de bits con la potencia de dos recursos cuando el método de cambio de tamaño es &#39;Nearest&#39;
+* [Gráfico] Al deshacer el cambio de nombre se puede activar el cuadro de diálogo Actualizar ruta en una instancia fantasma
+* [I/O] No hay miniaturas para los archivos .webp y .surface en el cuadro de diálogo Seleccionar imágenes
+* [Importar] Las miniaturas no están centradas en el cuadro de diálogo &quot;Seleccionar imágenes&quot; (solo macOS)
+* [Biblioteca] bloqueo aleatorio cuando se calculan las miniaturas de gráficos
+* [PSD] Los archivos con extensión .PSD (en mayúsculas) no se importan como .psd
+* [Resources] Al vincular un paquete como recurso, también se vincula su contenido
+* [Buscar] Solucionar problemas de búsqueda aproximada
+* [SVG] La vista previa del dibujo de formas y trazados ignora los colores de relleno y trazo actuales
+* [UI] El cuadro de diálogo &quot;Administrador de complementos&quot; no tiene barra de título y no se puede mover (solo macOS)
+* [UI] Las teclas de curva se bloquean al editar en contexto
+
+
 ### 16.0.7
 
-*(Lanzado el 8 de octubre de 2026)*
+*(Publicado El 8 De Octubre De 2026)*
 
 **Agregado:**
 
@@ -53,7 +130,7 @@ ht-degree: 0%
 
 ### 16.0.5
 
-*(Lanzado el 26 de agosto de 2026)*
+*(Publicado El 26 De Agosto De 2026)*
 
 **Agregado:**
 
@@ -86,7 +163,7 @@ ht-degree: 0%
 
 ### 16.0.4
 
-*(Publicado el 2 de julio de 2026)*
+*(Publicado El 2 De Julio De 2026)*
 
 **Agregado:**
 
@@ -127,7 +204,7 @@ ht-degree: 0%
 
 **Corregido:**
 
-* [Vista 3D] Pérdida de VRAM en el rastreador de rutas de GPU cuando el desplazamiento está activado
+* [Vista 3D] Pérdida de VRAM en el Trazador de ruta de GPU cuando el desplazamiento está activado
 * [Vista 3D] El subproceso principal permanece ocupado cuando existe la Vista 3D
 * [Vista 3D] [OpenPBR] OpenGL: Los widgets de &#39;Grosor&#39; parecen estar sujetos, pero aceptan valores fuera de rango
 * bloqueo [Bloqueo] al mover la entrada referenciada más de un lugar a la vez

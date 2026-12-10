@@ -1,24 +1,24 @@
 ---
 title: Plano
 description: Designer > Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Primitiva > Plano
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 2%
+source-wordcount: '156'
+ht-degree: 3%
 ---
 
 # Plano
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icono de plano](./3d-sdf-plane.png "Plano")
 
-<b>En:</b> Función SDF > Primitiva
+**En:** Función SDF > Primitiva
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descripción
 
@@ -28,18 +28,16 @@ Una Función SDF para un plano de orientación, posición y tamaño ajustables.
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
+| Nombre | Descripción |
 | :--- | :--- |
-| <b>Normal</b> *Flotante3* | El espacio del mundo vector normal del plano, que controla su orientación.<br>El vector está normalizado.<br><br><i>Valor predeterminado: (0, 0, 1)</i> |
-| <b>Tamaño</b> *Flotante2* | El tamaño del plano en X e Y.<br><br><i>Valor predeterminado: (1, 1)</i> |
-| <b>Thickness</b> *Flotante* | El thickness del plano, aplicado en todas las direcciones.<br>El plano se redondea al aumentar el thickness.<br><br><i>Valor predeterminado: 0</i> |
-| <b>Posición central</b> *Flotante3* | Posición del espacio de entorno del giro del plano.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
-| <b>P</b> *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |
+| **Normal** *Flotante3* | El espacio del mundo vector normal del plano, que controla su orientación.<br>El vector está normalizado.<br><br><i>Valor predeterminado: (0, 0, 1)</i> |
+| **Tamaño** *Flotante2* | El tamaño del plano en X e Y.<br><br><i>Valor predeterminado: (1, 1)</i> |
+| **Thickness** *Flotante* | El thickness del plano, aplicado en todas las direcciones.<br>El plano se redondea al aumentar el thickness.<br><br><i>Valor predeterminado: 0</i> |
+| **Posición central** *Flotante* | Posición del espacio de entorno del giro del plano.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
+| **P** *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |

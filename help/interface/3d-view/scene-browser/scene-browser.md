@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Explorador de escena
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '789'
 ht-degree: 1%
@@ -20,7 +20,7 @@ ht-degree: 1%
 
 El explorador de escenas de la vista 3D enumera todos los elementos de la escena y su jerarquía.
 
-Ofrece controles para seleccionar objetos, cambiar su visibilidad y seleccionar qué material debe [reemplazar un material de escena](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md).
+Ofrece controles para seleccionar objetos, cambiar su visibilidad y seleccionar qué material debe [reemplazar un material de escena](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md).
 
 Dado que Designer utiliza [USD](https://openusd.org/release/index.html) para describir y administrar sus escenas, su terminología y conceptos se encuentran en ese árbol de escenas.
 
@@ -32,16 +32,16 @@ Se muestra al hacer clic en su botón de alternancia dedicado ![](scene-browser.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 El explorador de escenas muestra una lista de objetos organizados en un árbol jerárquico.
 
 Los objetos se asocian a otros objetos, hasta la raíz de la escena. Un objeto principal tiene un botón de flecha que se utiliza para expandir o contraer la lista de sus elementos secundarios.
 
-Algunos objetos tienen propiedades que se pueden mostrar y editar en el conjunto acoplado [Properties](../../../interface/properties/properties.md) cuando se seleccionan: Entorno, cámara, luces, `Mesh` objetos y material [overrides](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md).
+Algunos objetos tienen propiedades que se pueden mostrar y editar en el conjunto acoplado [Properties](../../../interface/properties/properties.md) cuando se seleccionan: Entorno, cámara, luces, `Mesh` objetos y material [overrides](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Explorador de escenas - Árbol de escenas](scene-browser.resources/sceneBrowser-sceneTree.png "Explorador de escenas - Árbol de escenas"){zoomable="yes"}
 
@@ -61,16 +61,16 @@ Las mallas tienen información adicional: Recuento de vértices, recuento de car
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 Designer añade algunos objetos a cualquier escena cargada. Los objetos agregados por Designer se etiquetan en <b>bold</b>.
 
 Cuando se utiliza &#39;Editar ...&#39; acción en los menús Luces, Cámara y Entorno, estos son los objetos que se están editando, independientemente de que haya otras luces, cámaras o entornos en la escena.
 
-Estos objetos se incluyen en la escena cuando [se exportan](../../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Estos objetos se incluyen en la escena cuando [se exportan](../../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Explorador de escenas: los objetos agregados por Designer aparecen en negrita](scene-browser.resources/sceneBrowser-addedByDesigner.png "Explorador de escenas: los objetos agregados por Designer aparecen en negrita"){zoomable="yes"}
 
@@ -136,9 +136,9 @@ El explorador de escenas también le permite conectar cualquier material modific
 
 Los materiales enumerados por Designer son los objetos materiales del árbol de escenas utilizados en al menos una malla.
 
-Al [reemplazar](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) cualquiera de estos materiales, Designer crea una copia con un sufijo numérico.
+Al [reemplazar](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) cualquiera de estos materiales, Designer crea una copia con un sufijo numérico.
 
-Un material modificado ofrece un elemento adicional en su menú contextual: el submenú &#39;[Material conectado](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)&#39; muestra todos los demás materiales disponibles que se pueden usar para reemplazar este material.
+Un material modificado ofrece un elemento adicional en su menú contextual: el submenú &#39;[Material conectado](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)&#39; muestra todos los demás materiales disponibles que se pueden usar para reemplazar este material.
 
 </td>
 <td style="border: 0;" valign="top">

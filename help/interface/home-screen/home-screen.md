@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/home-screen.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Utilice la pantalla Inicio de Substance 3D Designer para acceder a proyectos, plantillas y recursos de aprendizaje recientes.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Home screen
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Pantalla de inicio
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '487'
 ht-degree: 2%
-
 ---
-
 
 # Pantalla de inicio
 
@@ -26,12 +24,12 @@ La <b>pantalla Inicio<b> </b></b> le da la bienvenida al iniciar Substance 3D De
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
 Para cerrar la pantalla de inicio, usa el botón <b>Atrás</b> de la parte superior izquierda o el botón <b>Cerrar pantalla de inicio</b> de la parte inferior izquierda. Una casilla de verificación justo debajo le permite activar o desactivar la visualización automática de la pantalla de inicio después de iniciar Designer.
 
 </td>
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
 ![Botón Atrás](home-screen.resources/home-screen-back-icon.jpg "Botón Atrás")
 
@@ -39,7 +37,7 @@ Para cerrar la pantalla de inicio, usa el botón <b>Atrás</b> de la parte super
 </tr>
 </table>
 
-![Sección principal](home-screen.resources/home-screen-home_1.jpg "Sección principal"){width="512px"}
+![Sección principal](home-screen.resources/home-screen-home_1.jpg "Sección principal"){width="512px" zoomable="yes" align="center"}
 
 ## Inicio
 
@@ -54,7 +52,7 @@ Los archivos recientes se pueden filtrar usando el campo de entrada <b>Filtro</b
 >
 > Deje el cursor en una entrada durante unos segundos para mostrar la ruta completa del archivo.
 
-![Sección de aprendizaje](home-screen.resources/home-screen-learn.jpg "Sección de aprendizaje"){width="512px"}
+![Sección de aprendizaje](home-screen.resources/home-screen-learn.jpg "Sección de aprendizaje"){width="512px" zoomable="yes" align="center"}
 
 ## Aprendizaje
 
@@ -68,7 +66,7 @@ Estos recursos se enumeran como vínculos de tarjetas y se agrupan de la siguien
   * [Quicktips](https://substance3d.adobe.com/tutorials/courses/Designer-Quicktips/youtube-Q9mEcCWsOQc) es una lista de reproducción seleccionada de técnicas para crear materiales, patrones, filtros, etc.;
   * La [documentación en línea](../../home/home.md) le lleva a esta documentación.
 
-![Pantalla Novedades](home-screen.resources/home-screen-whats-new.jpg "Pantalla Novedades"){width="512px"}
+![Pantalla Novedades](home-screen.resources/home-screen-whats-new.jpg "Pantalla Novedades"){width="512px" zoomable="yes" align="center"}
 
 ## Novedades
 
@@ -78,18 +76,29 @@ El botón ![](home-screen.resources/home-screen-whats-new-icon.jpg) <b>Novedades
 
 En la parte izquierda de la pantalla, puede encontrar una lista de métodos abreviados para crear un nuevo gráfico en un nuevo paquete:
 
-* <b>Nuevo gráfico de Substance:</b> Abre la ventana [Nuevo gráfico de Substance](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md);
-* <b>Abrir paquete:</b> Permite cargar un paquete existente;
-* <b>Importar AxF:</b> Inicia un [flujo de trabajo de importación de AxF](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md).
+* **Nuevo gráfico de Substance:** Abre la ventana [Nuevo gráfico de Substance](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
+* **Abrir paquete:** Permite cargar un paquete existente
+* **Importar AxF:** Inicia un [flujo de trabajo de importación de AxF](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
 
-![Acerca de la pantalla de Substance 3D Designer](home-screen.resources/home-screen-about.jpg "Acerca de la pantalla de Substance 3D Designer"){width="256px"}
+<table style="border: 0">
+<tr style="border: 0">
+<td width="60%" style="border: 0;" valign="top">
 
 ## Vínculos
 
 En la parte inferior izquierda de la pantalla, se muestran los siguientes enlaces útiles:
 
-* <b>Acerca de Designer:</b> Muestra la pantalla Acerca de Designer (ver arriba);
-* <b>Documentación en línea:</b> Abre una página web para [esta documentación](../../home/home.md);
-* <b>Sitio web:</b> Abre una página web en la [página de producto](https://www.adobe.com/es/products/substance3d-designer.html) de Substance 3D Designer;
-* <b>Foros:</b> Abre una página web en la [Comunidad de asistencia técnica](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer?page=1&sort=latest_replies&filter=all&lang=all&tabid=discussions) de Substance 3D Designer;
-* <b>Activos de la comunidad:</b> Abre una página web en Substance 3D [Activos de la comunidad](https://substance3d.adobe.com/community-assets/).
+* **Acerca de Designer:** Muestra la pantalla Acerca de Designer (ver arriba)
+* **Documentación en línea:** Abre una página web para [esta documentación](../../home/home.md)
+* **Sitio web:** Abre una página web en la [página de producto](https://www.adobe.com/es/products/substance3d-designer.html) de Substance 3D Designer
+* **Foros:** Abre una página web en la [Comunidad de asistencia técnica](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer?page=1&sort=latest_replies&filter=all&lang=all&tabid=discussions) de Substance 3D Designer
+* **Activos de la comunidad:** Abre una página web en Substance 3D [Activos de la comunidad](https://substance3d.adobe.com/community-assets/)
+
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
+![Acerca de la pantalla de Substance 3D Designer](home-screen.resources/home-screen-about.jpg "Acerca de la pantalla de Substance 3D Designer"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

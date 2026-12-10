@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versión 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
@@ -35,7 +35,7 @@ Esta versión 13.0 trae muchos contenidos nuevos. Encontrará principalmente dos
 * [Herramientas de spline](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md) son una colección de nodos para generar y ajustar splines, así como para usarlas para asignar, dispersar o deformar imágenes.
 * [Las herramientas de trazado](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md) son otro conjunto de nodos que se extraen, en forma de lista de segmentos, de los contornos de una máscara y, a continuación, se editan y mejoran.
 
-Todos estos nodos ofrecerán muchas posibilidades y tendrán, sin duda, un montón de aplicaciones creativas. Echa un vistazo a la sección sobre [trabajar con trazados y Herramientas de spline](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) para ver los conceptos importantes que hay que comprender para familiarizarse con este conjunto de herramientas.
+Todos estos nodos ofrecerán muchas posibilidades y tendrán, sin duda, un montón de aplicaciones creativas. Echa un vistazo a la sección sobre [trabajar con trazados y Herramientas de spline](../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) para ver los conceptos importantes que hay que comprender para familiarizarse con este conjunto de herramientas.
 
 ![Material que usa splines](version-13-0.resources/Splines.png "Material que usa splines")
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versión 14.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
@@ -129,11 +129,11 @@ Normal descombinar
 
 ## Mejoras en la calidad de vida
 
-* Se han mejorado el <b>rendimiento </b> y la <b>capacidad de respuesta</b> al trabajar en grandes proyectos. Por ejemplo, la eliminación de nodos puede ser hasta 75 veces más rápida. El tiempo de [cocción](../../glossary/glossary.md) también se ha reducido para los gráficos que hacen referencia varias veces al mismo mapa de bits.
-* <b>Parámetros heredados</b>: cuando un parámetro es [heredado](../../glossary/glossary.md), en lugar de mostrar el valor predeterminado, ahora mostramos el heredado para que sepa el valor utilizado actualmente. Obtenga más información sobre la herencia en [esta página dedicada de nuestra documentación](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
+* Se han mejorado el <b>rendimiento </b> y la <b>capacidad de respuesta</b> al trabajar en grandes proyectos. Por ejemplo, la eliminación de nodos puede ser hasta 75 veces más rápida. El tiempo de [cocción](../../learning-tutorials/essentials/glossary/glossary.md#c) también se ha reducido para los gráficos que hacen referencia varias veces al mismo mapa de bits.
+* <b>Parámetros heredados</b>: cuando un parámetro es [heredado](../../learning-tutorials/essentials/glossary/glossary.md#i), en lugar de mostrar el valor predeterminado, ahora mostramos el heredado para que sepa el valor utilizado actualmente. Obtenga más información sobre la herencia en [esta página dedicada de nuestra documentación](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
 * <b>La compatibilidad con Trackpad</b> en MacOS se ha rediseñado por completo para que sea más natural y esté en línea con otro software. También se ha rediseñado el desplazamiento de nodos más allá de los bordes de [Graph View](../../interface/the-graph-view/the-graph-view.md) para que sea más fluido y coherente en todos los sistemas operativos.
 
-* <b>vista 2D: </b>cuando la visualización en mosaico está habilitada en el [vista 2D](../../interface/2d-view/2d-view.md), ahora puedes obtener valores incluso para los píxeles que no están en el mosaico original: ayuda mucho comprobar [muestreo](../../glossary/glossary.md) y las transiciones de valores entre los mosaicos.
+* <b>vista 2D: </b>cuando la visualización en mosaico está habilitada en el [vista 2D](../../interface/2d-view/2d-view.md), ahora puedes obtener valores incluso para los píxeles que no están en el mosaico original: ayuda mucho comprobar [muestreo](../../learning-tutorials/essentials/glossary/glossary.md#t) y las transiciones de valores entre los mosaicos.
 
 ![vista 2d](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -170,7 +170,7 @@ Todos los años, la [Plataforma de Referencia de VFX](https://vfxplatform.com/) 
 
 Tenga en cuenta que estas actualizaciones tienen dos consecuencias principales:
 
-* <b>Los requisitos de Linux</b> han cambiado y Designer ahora requiere la versión 8 o 9 de RHEL (CentOS ya no es compatible). Todos los detalles se encuentran en la página [Requisitos del sistema](../../getting-started/system-requirements/system-requirements.md).
+* <b>Los requisitos de Linux</b> han cambiado y Designer ahora requiere la versión 8 o 9 de RHEL (CentOS ya no es compatible). Todos los detalles se encuentran en la página [Requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md).
 * <b>Los complementos para Designer deben actualizarse </b>ya que algunas funciones han quedado obsoletas en Qt6. Encontrará toda la información necesaria para actualizar sus complementos en el [foro de la comunidad](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559).
 
 ## Notas de la versión

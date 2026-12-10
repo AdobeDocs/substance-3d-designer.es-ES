@@ -1,24 +1,24 @@
 ---
 title: Voltear
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance de composición > Biblioteca de nodos > Función SDF > Transformar > Voltear
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '119'
-ht-degree: 3%
+source-wordcount: '121'
+ht-degree: 4%
 ---
 
 # Voltear
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Voltear icono](./3d-sdf-transform-flip.png "Voltear")
 
-<b>En:</b> Función SDF > Transformar
+**En:** Función SDF > Transformar
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descripción
 
@@ -28,16 +28,14 @@ Aplica un transforme simétrico a la forma SDF de entrada.<br>Básicamente reali
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
+| Nombre | Descripción |
 | :--- | :--- |
-| <b>SDF</b> *Flotante* | Forma SDF de entrada. |
-| <b>Eje de simetría</b> *Entero3* | Use un entero3 para establecer el eje de simetría deseado.<br>P.ej. (1, 0, 0) reflejará el eje X.<br><br><i>Valor predeterminado: (1, 0, 0)</i> |
-| <b>P</b> *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |
+| **SDF** *Flotante* | Forma SDF de entrada. |
+| **Eje de simetría** *entero* | Use un entero3 para establecer el eje de simetría deseado.<br>P.ej. (1, 0, 0) reflejará el eje X.<br><br><i>Valor predeterminado: (1, 0, 0)</i> |
+| **P** *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |

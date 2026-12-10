@@ -1,24 +1,24 @@
 ---
 title: Unión suave
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance de composición > Biblioteca de nodos > Función SDF > Operador > Suavizado de uniones
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '101'
-ht-degree: 1%
+source-wordcount: '103'
+ht-degree: 3%
 ---
 
 # Unión suave
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icono de unión suave](./3d-sdf-op-union-smooth.png "Unión suave")
 
-<b>En:</b> Función SDF > Operador
+**En:** Función SDF > Operador
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descripción
 
@@ -28,16 +28,14 @@ Devuelve los volúmenes agregados de dos formas SDF, con suavizado ajustable de 
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
+| Nombre | Descripción |
 | :--- | :--- |
 | <b>SDF 1</b> *Flotante* | La primera forma de SDF. |
 | <b>SDF 2</b> *Flotante* | La segunda forma SDF. |
-| <b>Smoothness</b> *Flotante* | El radio de suavizado, comenzando por los bordes de la intersección.<br><br><i>Valor predeterminado: 0</i><br><br><i>Nota:</i> pueden aparecer bordes duros donde se cruzan los radios de suavizado. |
+| **Smoothness** *Flotante* | El radio de suavizado, comenzando por los bordes de la intersección.<br><br><i>Valor predeterminado: 0</i><br><br><i>Nota:</i> pueden aparecer bordes duros donde se cruzan los radios de suavizado. |

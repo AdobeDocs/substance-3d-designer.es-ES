@@ -1,24 +1,24 @@
 ---
 title: Transformar
 description: Designer > Gráficos de composición de Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Operador > Transformar
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '102'
-ht-degree: 1%
+source-wordcount: '104'
+ht-degree: 3%
 ---
 
 # Transformar
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icono de transformación](./3d-sdf-op-morph.png "Cambio")
 
-<b>En:</b> Función SDF > Operador
+**En:** Función SDF > Operador
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descripción
 
@@ -28,16 +28,14 @@ Devuelve la interpolación lineal entre una forma de SDF base y una forma de SDF
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
+| Nombre | Descripción |
 | :--- | :--- |
-| <b>SDF base</b> *Flotante* | Forma SDF base. |
-| <b>SDF de destino</b> *Flotante* | Forma de SDF de destino. |
-| <b>Factor de mezcla</b> *Flotante* | El factor de mezcla utilizado para transformar las formas de entrada, donde 0 es la forma base y 1 la forma de destino. |
+| **SDF base** *Flotante* | Forma SDF base. |
+| **SDF de destino** *Flotante* | Forma de SDF de destino. |
+| **Factor de mezcla** *Flotante* | El factor de mezcla utilizado para transformar las formas de entrada, donde 0 es la forma base y 1 la forma de destino. |

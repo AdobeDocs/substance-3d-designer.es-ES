@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ Puede crear el nodo desde cero o soltar un archivo de SVG en la vista de gráfic
 |  |  |
 | --- | --- |
 | <b>Modo de color</b> *Booleano* | Determina el tipo de salida del nodo, para que se devuelva en color o en escala de grises. |
-| <b>Color de fondo</b> *Color/Escala de grises* | Define el color de fondo de la imagen de salida para que se utilice en áreas no cubiertas por una forma vectorial.   La entrada &#39;[Background](#inputs)&#39; invalida *cuando esa entrada está conectada.* |
+| <b>Color de fondo</b> *Color/Escala de grises* | Define el color de fondo de la imagen de salida para que se utilice en áreas no cubiertas por una forma vectorial.   La entrada &#39;[Background](#input-connectors)&#39; invalida *cuando esa entrada está conectada.* |
 | <b>Ruta de acceso de recurso PKG</b> *Cadena* | Ruta de acceso al [recurso SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) al que hace referencia el nodo.   Se recomienda no escribir manualmente, pero copiar un recurso del explorador y pegarlo en el campo de texto del parámetro, o arrastrar y soltar un recurso de mapa de bits directamente desde el [Explorador](../../../../interface/the-explorer-window/the-explorer-window.md) al nodo SVG en el gráfico. |
 
 ## Herramientas de edición de vectores

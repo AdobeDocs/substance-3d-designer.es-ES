@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/the-graph-view/graph-items.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Obtenga más información sobre los elementos de gráfica en Substance 3D Designer, incluidos los marcos, comentarios, pin y nodos de portal para organizarlos.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Elementos de gráfico
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4b938349fed501f5f6b3e3a70a1006519749e4e1
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 54704b58a126e5b53310be9b53de96a832f2f39d
 workflow-type: tm+mt
-source-wordcount: '96'
-ht-degree: 7%
-
+source-wordcount: '101'
+ht-degree: 3%
 ---
-
 
 # Elementos de gráfico
 
@@ -26,63 +24,38 @@ Los elementos de gráficos son objetos especiales que le ayudan a organizar sus 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Icono de nodo de punto](graph-items.resources/graphatomic-dot.png){width="128px"}](../../../interface/the-graph-view/graph-items/dot-node/dot-node.md)
+[![Elemento de gráfico: Nodo de punto (también Portal)](graph-items.resources/graphatomic_dot.png)](dot-node/dot-node.md "Graph item: Dot node (also Portal)"){width="200"}
 
-## Nodo de punto (también Portal)
-
-</td>
-<td style="border: 0;" valign="top">
-
-[![Icono de Marco](graph-items.resources/graphatomic-frame.png){width="128px"}](../../../interface/the-graph-view/graph-items/frame/frame.md)
-
-## Marco
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+**Nodo punto (también Portal)**
 
 Redirecciona y fusiona conexiones, o las transmite a otro nodo Punto del receptor.
 
 </td>
 <td style="border: 0;" valign="top">
 
+[![Elemento de gráfico: Marco](graph-items.resources/graphatomic_frame.png)](frame/frame.md "Graph item: Frame"){width="200"}
+
+**Marco**
+
 Agrupe nodos con etiquetas y códigos de color y, a continuación, muévalos fácilmente.
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Icono de comentario](graph-items.resources/graphatomic-comment.png){width="128px"}](../../../interface/the-graph-view/graph-items/comment/comment.md)
+[![Elemento de gráfico: Comentario](graph-items.resources/graphatomic_comment.png)](comment/comment.md "Graph item: Comment"){width="200"}
 
-## Comentario
-
-</td>
-<td style="border: 0;" valign="top">
-
-[![Icono de pin de navegación](graph-items.resources/graphatomic-pin.png){width="128px"}](../../../interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-
-## Pin
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+**Comentario**
 
 Anota el gráfico.
 
 </td>
 <td style="border: 0;" valign="top">
+
+[![Elemento de gráfico: Pin](graph-items.resources/graphatomic_pin.png)](navigation-pin/navigation-pin.md "Graph item: Pin"){width="200"}
+
+**Pin**
 
 Marca puntos de interés en tu gráfico y luego salta rápidamente a ellos.
 

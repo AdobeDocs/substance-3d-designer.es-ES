@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/3d-view/3d-renderers.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Elija entre los procesadores rasterizador y trazador de trazados en la vista 3D para obtener una calidad de previsualización y un rendimiento diferentes.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > 3D renderers
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Renderizadores 3D
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1632'
+source-wordcount: '1638'
 ht-degree: 7%
-
 ---
-
 
 # Renderizadores 3D
 
 La Vista 3D ofrece cuatro procesadores:
 
-* Dos versiones del procesador 3D interno de Adobe: Rasterizador para visualización en tiempo real con compatibilidad con sombras y Trazador de ruta de GPU para una representación precisa de sombras, reflejos, propiedades de materiales complejos y mucho más.
+* Dos versiones del procesador 3D interno de Adobe: Rasterizador para la visualización en tiempo real con compatibilidad con sombras y trazador de rutas de GPU para la representación precisa de sombras, reflejos, propiedades complejas de materiales y mucho más.
 * Dos procesadores obsoletos de terceros: OpenGL y NVIDIA&#39;s Iray.
 
 >[!NOTE]
@@ -33,7 +31,7 @@ La Vista 3D ofrece cuatro procesadores:
 > 
 > Puede encontrar controladores aquí: [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us) [AMD](https://www.amd.com/en/support) [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
-+++ Comparación de rasterizador/trazador de rutas de GPU
++++ Comparación de rasterizador/rastreador de rutas de GPU
 
 <table>
   <tr>
@@ -43,7 +41,7 @@ La Vista 3D ofrece cuatro procesadores:
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathTracker-2">
-      <br><i>Trazador de ruta de GPU</i>
+      <br><i>Rastreador de rutas de GPU</i>
     </td>
   </tr>
 </table>
@@ -115,7 +113,7 @@ Gracias a su dependencia de USD, puede aprovechar el [plugin USDFileFormat](http
 
 <a name="gpu-pathtracer"></a>
 
-## Trazador de ruta de GPU
+## Rastreador de rutas de GPU
 
 +++ Parámetros
 
@@ -145,7 +143,7 @@ Gracias a su dependencia de USD, puede aprovechar el [plugin USDFileFormat](http
 
 +++
 
-![Rastreador de GPU - Ejemplo 1](3d-renderers.resources/3dRendererPathtracer.jpg "Rastreador de GPU - Ejemplo 1"){zoomable="yes"}
+![Rastreador de rutas de GPU - Ejemplo 1](3d-renderers.resources/3dRendererPathtracer.jpg "Rastreador de rutas de GPU - Ejemplo 1"){zoomable="yes"}
 
 <a name="opengl"></a>
 

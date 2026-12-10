@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-vertex-processor.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Utilice el nodo Procesador de vértices de trazados para transformar y manipular los vértices de trazado con opciones avanzadas.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Vertex Processor
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Procesador de vértices de rutas
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 1%
-
 ---
-
 
 # Procesador de vértices de rutas
 
@@ -73,7 +71,7 @@ También puede tener acceso a las variables *prev[2].pos* (Flotante2), *next[2].
 
 |  |  |
 |:---|:---|
-| <b>Rutas</b> <i>Color</i> | Los trazados transformados. Puedes usar [rutas de vista previa](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para hacerte una idea de lo que representa el resultado, usar otro nodo de procesamiento de rutas o escribirlo en [rutas de acceso a spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para procesarlo aún más como splines. |
+| <b>Rutas</b> <i>Color</i> | Los trazados transformados. Puedes usar [vista previa de rutas](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para hacerte una idea de lo que representa el resultado, usar otro nodo de procesamiento de rutas o escribirlo en una [ruta a la spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para procesarla aún más como splines. |
 
 <a name="parameters"></a>
 
@@ -84,7 +82,7 @@ También puede tener acceso a las variables *prev[2].pos* (Flotante2), *next[2].
 | <b>Se ha obtenido acceso a vértices anteriores</b> <i>Entero</i> | El uso de este parámetro le permitirá obtener la posición del vértice anterior a lo largo de la ruta de acceso (*prev.pos*) y el vértice anterior (*prev[2].pos*) utilizando los nodos <b>Get</b> en la función de parámetro <b>Por función de vértice</b>. |
 | <b>Se ha obtenido acceso a los siguientes vértices</b> <i>Entero</i> | El uso de este parámetro le permitirá obtener la posición del siguiente vértice a lo largo de la ruta (*next.pos*) y el siguiente vértice (*next[2].pos*) mediante los nodos <b>Get</b> en la función de parámetro <b>Por función de vértice</b>. |
 | <b>Recuento de entrada de imagen</b> <i>Entero</i> | Número de conectores de entrada <b>Input #</b> visibles para conectar imágenes que se deben muestrear en la función de parámetro <b>Por función de vértice</b>.<br>Una vez que haya terminado de configurar todas las muestras deseadas, puede ocultar los pin no utilizados reduciendo el valor de este parámetro a 0. |
-| <b>Por función de vértice</b> <i>Float2</i> | Función aplicada a cada vértice. Debe devolver la nueva posición del vértice.<br>Consulte la sección <b>Descripción</b> de esta página para obtener instrucciones. |
+| <b>Por función de vértice</b> <i>Flotante2</i> | Función aplicada a cada vértice. Debe devolver la nueva posición del vértice.<br>Consulte la sección <b>Descripción</b> de esta página para obtener instrucciones. |
 
 ## Ejemplos
 

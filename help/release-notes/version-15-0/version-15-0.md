@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Versión 15.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1894'
 ht-degree: 0%
@@ -53,16 +53,16 @@ Además, la tecla de acceso rápido para girar la luz ambiental ha cambiado para
 
 ## Edición de activos en contexto
 
-Cuando trabajes en tus materiales, es posible que desees [obtener una vista previa en el contexto de una escena 3D específica](../../working-with-3d-scenes/working-with-3d-scenes.md). Por eso hemos añadido la posibilidad de importar y representar una escena completa, con todas sus texturas, cámaras y luces. Y, por encima de todo, si esta escena hace referencia a sombreadores de MaterialX, se procesarán correctamente con el rasterizador.
+Cuando trabajes en tus materiales, es posible que desees [obtener una vista previa en el contexto de una escena 3D específica](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md). Por eso hemos añadido la posibilidad de importar y representar una escena completa, con todas sus texturas, cámaras y luces. Y, por encima de todo, si esta escena hace referencia a sombreadores de MaterialX, se procesarán correctamente con el rasterizador.
 
 ![USD escena cargada y representada en Designer](version-15-0.resources/feature_2.png)
 
-Una vez importado, puedes trabajar en tu escena seleccionando una malla (con MAYÚS+Clic o gracias al explorador de escenas) y [anulando cualquiera de sus materiales](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md). En ese caso puede:
+Una vez importado, puedes trabajar en tu escena seleccionando una malla (con MAYÚS+Clic o gracias al explorador de escenas) y [anulando cualquiera de sus materiales](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md). En ese caso puede:
 
 * Cree o cargue un gráfico y aplíquelo a un material de escena.
-* Haz ajustes en un material existente [extrayendo sus texturas](../../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md) en una nueva gráfica.
+* Haz ajustes en un material existente [extrayendo sus texturas](../../learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md) en una nueva gráfica.
 
-Por último, una vez que edites tu escena 3d, puedes [exportarla](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) como un nuevo archivo o como una nueva capa del archivo original, lo que te evita cualquier pérdida de datos (solo para USD formato).
+Por último, una vez que edites tu escena 3d, puedes [exportarla](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md) como un nuevo archivo o como una nueva capa del archivo original, lo que te evita cualquier pérdida de datos (solo para USD formato).
 
 Por último, pero no por ello menos importante, ahora se admiten más formatos 3D tanto para la importación como para la exportación: USD (+ usda, usdc, usdz), STL, PLY y GLTF, además de los formatos ya disponibles FBX y OBJ.
 

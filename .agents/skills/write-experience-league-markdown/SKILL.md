@@ -2,10 +2,10 @@
 name: write-experience-league-markdown
 description: |
   Reglas de sintaxis, extensiones personalizadas y obstáculos para escribir contenido de marcado publicado en Adobe Experience League. Utilice esta aptitud siempre que cree o edite cualquier página en ayuda/ en este repositorio (o en cualquier otro repositorio de contenido de Experience League): encabezados, vínculos, imágenes, tablas, bloques de notas/alertas, etiquetas UICONTROL/DNL, incrustaciones de vídeo, anclajes y obstáculos de procesamiento conocidos. Fuente: https://experienceleague.adobe.com/es/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Escribir marcado de Experience League
@@ -49,10 +49,9 @@ estilo bullet en lugar de introducir uno diferente.
 archivo de destino `.md`: `[Overview](../../overview.md)`.
 * Las referencias externas deben ser direcciones URL **absolutas**.
 * Ancla en los encabezados/grupos de otra página: anexar `#anchor-id`, p. ej.
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * Los anclajes de la página se declaran como encabezado (autoslugging) o como
-explícito `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (marcado) inmediatamente antes del término —
-consulte `help/glossary/glossary.md` para ver el patrón utilizado en este repositorio.
+explícito `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (marcado) inmediatamente antes del término.
 * Los delimitadores de sección `TOC.md` utilizan la sintaxis `{#section-id}` después de un encabezado o lista
 etiqueta, p. ej. `Getting started{#getting-started}`.
 

@@ -1,24 +1,24 @@
 ---
 title: Definir color
 description: Definir el color base del material de una escena SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '89'
-ht-degree: 2%
+source-wordcount: '91'
+ht-degree: 4%
 ---
 
 # Definir color
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Establecer icono de color](set-color.png "Establecer color")
 
-<b>En:</b> Funciones 3D > Material
+**En:** Funciones 3D > Material
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descripción
 
@@ -32,14 +32,14 @@ Este color se puede recuperar para todas las formas SDF salpicadas en la salida 
 
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|                            |                                  |
+| Nombre | Descripción |
 |----------------------------|----------------------------------|
-| <b>Escena de SDF</b> *Flotante* | La escena SDF de entrada. |
-| <b>Color base</b> *Flotante3* | Valor de color base del RGB que se va a establecer. |
+| **Escena de SDF** *Flotante* | La escena SDF de entrada. |
+| **Color base** *Flotante3* | Valor de color base del RGB que se va a establecer. |
 
 
 

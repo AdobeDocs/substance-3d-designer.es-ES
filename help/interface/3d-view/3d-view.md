@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Vista 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
-source-wordcount: '3549'
+source-wordcount: '3559'
 ht-degree: 1%
 ---
 
@@ -22,7 +22,7 @@ El Vista 3D te ayuda a ver y comprender tus materiales con mallas personalizadas
 
 La vista 3D también proporciona dos métodos principales para procesar materiales en escenas 3D:
 * Visualización rápida y en tiempo real con los procesadores **Rasterizer** y **OpenGL**
-* Representaciones con trazo de rayo de alta calidad con el procesador **Trazador de ruta de GPU**
+* Procesamiento con trazo de rayo de alta calidad con el procesador **rastreador de ruta de GPU**
 
 Más información aquí: [Procesadores 3D](3d-renderers/3d-renderers.md)
 
@@ -78,7 +78,7 @@ Puede interactuar con las mallas directamente en la ventana gráfica:
 
 <b>Presione F para centrarse en una malla seleccionada</b>. Al enfocar una malla, la cámara se mueve para colocarla en el marco y orbitar a su alrededor.
 
-<b>Haz clic en RMB mientras se selecciona una malla</b> para acceder a sus [acciones de material](#material-actions) en un menú contextual.
+<b>Haga clic en RMB mientras se selecciona una malla</b> para acceder a sus acciones de material en un menú contextual.
 
 <b>Presione Escape para deseleccionar.</b> No es necesario que el cursor esté en la malla.
 
@@ -157,13 +157,13 @@ Puede ver cualquier resultado de gráfico individual expandiendo el recurso de g
 Designer ofrece una docena de mallas preestablecidas. Estas mallas tienen coordenadas UV uniformes y utilizables y sirven para la mayoría de los escenarios de texturas de mosaico. También es posible importar y ver sus propias mallas 3D.\
 Elija cualquiera de las mallas predeterminadas en el menú desplegable <b>Escena</b> de la barra superior.
 
-Para escenas 3D personalizadas, vaya a la sección [Trabajar con escenas 3D](../../working-with-3d-scenes/working-with-3d-scenes.md).
+Para escenas 3D personalizadas, vaya a la sección [Trabajar con escenas 3D](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md).
 
 ![Cambio de propiedades de material](3d-view.resources/3d-materials.gif "Cambio de propiedades de material")
 
 ## Cambiar las propiedades del sombreador
 
-Hay varios [sombreadores](../../glossary/glossary.md) diferentes disponibles de forma predeterminada en Designer, y cada sombreador tiene opciones que van más allá de los canales de textura. Se pueden configurar individualmente.
+Hay varios [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#s) diferentes disponibles de forma predeterminada en Designer, y cada sombreador tiene opciones que van más allá de los canales de textura. Se pueden configurar individualmente.
 
 Tenga en cuenta que los sombreadores son diferentes en los [procesadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) de Designer y que solo se conservarán los ajustes marcados con una etiqueta &quot;Común&quot; al cambiar de procesador.
 
@@ -180,14 +180,14 @@ Los sombreadores se pueden restablecer mediante las acciones &quot;Restablecer m
 > La teselación de una malla se puede ajustar usando el parámetro **factor de teselación** en el elemento emergente [Desplazamiento](displacement/displacement.md#tessellation).
 > La propiedad específica que controla ese parámetro varía según el procesador 3D actual:
 > 
-> * **Rasterizador/Trazador de ruta de GPU:** Propiedad por objeto denominada **Nivel de perfeccionamiento**. Seleccione un objeto `Mesh` en el [explorador de escenas](scene-browser/scene-browser.md) para mostrar sus propiedades y editarlas directamente.
+> * **Rasterizador/rastreador de ruta de GPU:** Propiedad por objeto denominada **Perfeccionar nivel**. Seleccione un objeto `Mesh` en el [explorador de escenas](scene-browser/scene-browser.md) para mostrar sus propiedades y editarlas directamente.
 > * **OpenGL:** Propiedad por material denominada **Factor de teselación**. Ve a [propiedades del material](#change-shader-properties) para editarlo directamente.
 
 ![Exportando la escena](3d-view.resources/3d-view-export-scene.gif "Exportando la escena")
 
 ## Exportar escena
 
-Obtenga información sobre la exportación de escenas 3D en [esta página](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Obtenga información sobre la exportación de escenas 3D en [esta página](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 ### Exportar malla teselada (solo procesador OpenGL)
 
@@ -220,7 +220,7 @@ Para exportar la malla de Vista 3D, vaya a <b>Escena > Exportar malla teselada..
 >
 > **TDR (solo Windows)**
 > 
-> Esta característica requiere que <b>Detección y recuperación de tiempo de espera (TDR)</b> coincida con los valores recomendados en [esta página](https://experienceleague.adobe.com/es/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) de nuestra documentación, como se indica en [Requisitos técnicos](../../getting-started/system-requirements/system-requirements.md) de Designer.
+> Esta característica requiere que <b>Detección y recuperación de tiempo de espera (TDR)</b> coincida con los valores recomendados en [esta página](https://experienceleague.adobe.com/es/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) de nuestra documentación, como se indica en [Requisitos técnicos](../../before-you-start/system-requirements/system-requirements.md) de Designer.
 
 ## Barra de menús
 
@@ -269,18 +269,18 @@ El menú <b>Escena</b> trata de la geometría (recurso 3D) mostrada y de los est
 
 <b>Crear recurso 3D a partir de la escena actual...:</b> Crea un nuevo [recurso de escena 3D](../../resources/3d-scene-resource/3d-scene-resource.md) en un paquete a partir de la escena actual.
 
-<b>Cargar archivo de estado...: </b>Carga un [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). No reemplaza la malla 3D, solo carga la configuración del procesador 3D, la cámara y las luces.
+<b>Cargar archivo de estado...: </b>Carga un [archivo de estado de escena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). No reemplaza la malla 3D, solo carga la configuración del procesador 3D, la cámara y las luces.
 
-<b>Cargar archivo de estado con malla...:</b> Carga un [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). Carga la configuración del procesador 3D, la cámara y las luces, junto con sus referencias de la escena 3D. .
+<b>Cargar archivo de estado con malla...:</b> Carga un [archivo de estado de escena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) guardado externamente (\*.sbsscn). Carga la configuración del procesador 3D, la cámara y las luces, junto con sus referencias de la escena 3D. .
 
-<b>Guardar archivo de estado...: </b>Guarda el estado actual de la vista 3D en un [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
+<b>Guardar archivo de estado...: </b>Guarda el estado actual de la vista 3D en un [archivo de estado de escena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
 
-<b>Guardar el estado actual como predeterminado: </b>Establezca el estado actual de la vista 3D como [archivo de estado de escena](../../working-with-3d-scenes/working-with-3d-scenes.md) que se usará de forma predeterminada al crear nuevas vistas 3D. Este archivo se carga cada vez que se restablece o se inicializa la vista 3D y se puede establecer en [Configuración del proyecto](../../interface/preferences-window/project-settings/project-settings.md).
+<b>Guardar el estado actual como predeterminado: </b>Establezca el estado actual de la vista 3D como [archivo de estado de escena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) que se usará de forma predeterminada al crear nuevas vistas 3D. Este archivo se carga cada vez que se restablece o se inicializa la vista 3D y se puede establecer en [Configuración del proyecto](../../interface/preferences-window/project-settings/project-settings.md).
 
-<b>Exportar escena:</b> *(Solo procesadores de rasterizado/Trazador de ruta de GPU)* Exporta la escena actual como una [escena alisada](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), donde solo se escribe la escena resultante y se pierden todas las referencias a la escena original. El contenido de la escena exportada depende de las funciones admitidas por el formato de exportación seleccionado.\
+<b>Exportar escena:</b> *(Rasterizador/rastreador de ruta de GPU solo procesadores)* Exporta la escena actual como una [escena acoplada](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), donde solo se escribe la escena resultante y se pierden todas las referencias a la escena original. El contenido de la escena exportada depende de las funciones admitidas por el formato de exportación seleccionado.\
 Formatos disponibles: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>Exportar escena con capas:</b> *(Solo procesadores rasterizer/Trazador de ruta de GPU)*Exporta la escena actual como una [escena con capas](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), en la que todas las ediciones realizadas en la escena original se guardan en archivos independientes en un flujo de trabajo no destructivo. Solo está disponible para formatos de archivo USD.\
+<b>Exportar escena con capas:</b> *(Solo procesadores de trazadores de rutas de rasterizado/GPU)*Exporta la escena actual como una [escena con capas](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), en la que todas las ediciones realizadas en la escena original se guardan en archivos independientes en un flujo de trabajo no destructivo. Solo está disponible para formatos de archivo USD.\
 Los formatos disponibles son: USDC, USD, USDA.
 
 <b>Exportar geometría teselada:</b> *(Solo procesador OpenGL)* Exporta la escena actual con teselación como geometría RAW, consulte la sección Exportar escena.
@@ -300,19 +300,19 @@ El menú &quot;Materiales&quot; muestra una lista de todos los materiales asigna
 
 <b>Editar</b>: edita la configuración del material actual en la ventana Propiedades.
 
-<b>Lista de sombreadores</b>: todos los [sombreadores](../../glossary/glossary.md) disponibles para el [procesador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) actual.
+<b>Lista de sombreadores</b>: todos los [sombreadores](../../learning-tutorials/essentials/glossary/glossary.md#s) disponibles para el [procesador 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) actual.
 
 <b>Cargar definición...: </b>(solo procesador OpenGL) Permite cargar su propio sombreador [GLSLFX personalizado.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) El sombreador se añade a la lista anterior.
 
-<b>Restablecer parámetros comunes:</b> Restablece todos los parámetros comunes entre los sombreadores. Por ejemplo, al cambiar entre los procesadores Rasterizer/Trazador de ruta de GPU y OpenGL, se transfieren varios valores de parámetro del [Adobe Standard Material](https://experienceleague.adobe.com/es/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
+<b>Restablecer parámetros comunes:</b> Restablece todos los parámetros comunes entre los sombreadores. Por ejemplo, al cambiar entre el trazador de rutas de GPU/rasterizador y los procesadores OpenGL, se transfieren varios valores de parámetro del [Adobe Standard Material](https://experienceleague.adobe.com/es/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
 
 <b>Cambiar nombre:</b> Cambie la etiqueta de este material.
 
 <b>Restablecer material:</b> Restablece todos los parámetros de sombreador a sus valores predeterminados. Si las texturas están conectadas a cualquiera de los muestreadores del sombreador, se desconectan.
 
-<b>Restablecer el material al estado de escena: </b>*(solo procesadores de rasterizado/Trazador de ruta de GPU)* Restablece todas las propiedades de [materiales modificados](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) a sus valores originales de la escena, incluidas las texturas originales si las hubiera.
+<b>Restablecer el material al estado de escena: </b>*(Rasterizador/rastreador de rutas de GPU solo procesadores)* Restablece todas las propiedades de [materiales modificados](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) a sus valores originales de la escena, incluidas las texturas originales si las hubiera.
 
-<b>Agregar: </b>Agrega un nuevo material a la lista. No se usa de forma predeterminada y puede estar [conectado a un material de escena](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) mediante el [explorador de escenas](../../interface/3d-view/scene-browser/scene-browser.md).
+<b>Agregar: </b>Agrega un nuevo material a la lista. No se usa de forma predeterminada y puede estar [conectado a un material de escena](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) mediante el [explorador de escenas](../../interface/3d-view/scene-browser/scene-browser.md).
 
 +++
 
@@ -382,7 +382,7 @@ El menú de visualización permite alternar entre los modos de visualización, l
 
 <b>Tiempo de procesamiento:</b> Tiempo necesario para calcular una muestra de la imagen completa.
 
-<b>Muestras:</b> Cantidad de muestras de píxeles calculadas para el suavizado de acumulación (rasterizador) o el trazado de rutas (trazador de rutas de GPU).
+<b>Muestras:</b> Cantidad de muestras de píxeles calculadas para el suavizado de acumulación (rasterizador) o el trazado de rutas (rastreador de rutas de GPU).
 
 <b>Sacrificio posterior:</b> Al deshabilitar esta opción, puede ver una cara de malla de *ambos lados*. La opción funciona en combinación con la Malla metálica
 
@@ -477,7 +477,7 @@ Muestra la configuración del procesador actual en el conjunto acoplado [Propert
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width="24" /> <b>Habilitar trazador de rutas</b>
 
-Cambia la selección del procesador [Trazador de ruta de GPU](3d-renderers/3d-renderers.md#gpu-pathtracer).
+Alterna la selección del procesador [rastreador de rutas de GPU](3d-renderers/3d-renderers.md#gpu-path-tracer).
 
 <br>
 
@@ -489,7 +489,7 @@ Cambia la representación de las sombras en tiempo real en el procesador [Raster
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width="24" /> <b>Habilitar plano de tierra</b>
 
-Cambia la representación del plano de tierra en los procesadores [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) y [Trazador de ruta de GPU](3d-renderers/3d-renderers.md#gpu-pathtracer).
+Cambia la representación del plano de tierra en los procesadores [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) y [trazador de rutas de GPU](3d-renderers/3d-renderers.md#gpu-path-tracer).
 
 <br>
 
@@ -560,10 +560,10 @@ La barra de herramientas <b>Display</b>, que se encuentra en la *parte inferior*
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="border: 0; vertical-align: top">
         <td style="border: 0">
-            <p>Puede mostrar diferentes <a href="../../glossary/glossary.md#aov">AOV</a> mediante el botón <img src="./3d-view.resources/aov/aov-icon.png" alt="Icono de AOV de procesamiento 3D" style="padding-left: 5px; padding-right: 5px" /> <b>AOV de representación 3D</b>.</p>
+            <p>Puede mostrar diferentes <a href="../../learning-tutorials/essentials/glossary/glossary.md#a">AOV</a> mediante el botón <img src="./3d-view.resources/aov/aov-icon.png" alt="Icono de AOV de procesamiento 3D" style="padding-left: 5px; padding-right: 5px" /> <b>AOV de representación 3D</b>.</p>
             <p>Los AOV permiten inspeccionar la información de mallas y materiales de forma aislada para realizar un trabajo específico y una depuración.</p>
             <p>Algunos AOV incluyen <i>HDR. valores</i> que se fijan en 1 (blanco puro) o 0 (negro puro) en la ventana gráfica.<br>Para inspeccionar el rango completo de valores, puede exportar un renderizado 3D del AOV a un formato de archivo de imagen que admita valores HDR., como <code>.exr</code>.<br>Utilice la opción de menú <code>Camera > Save render...</code> para exportar el AOV actual.</p>
-            <p><i>Nota:</i> los AOV solo están disponibles cuando se usan el rasterizador y los <a href="./3d-renderers/3d-renderers.md">procesadores 3D</a> de Trazador de ruta de GPU.</p>
+            <p><i>Nota:</i> los AOV solo están disponibles cuando se usan el rasterizador y el trazador de rutas de GPU <a href="./3d-renderers/3d-renderers.md">procesadores 3D</a>.</p>
         </td>
         <td style="width: 33%; border: 0">
             <img src="3d-view.resources/aov/aov-composited.jpg" alt="Renderizado en 3D de AOV compuestos" />

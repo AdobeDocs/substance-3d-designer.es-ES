@@ -1,24 +1,22 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/quad-transform-on-path.html"
-breadcrumb-title: ''
-description: Utilice el nodo Transformación cuádruple en trazado para aplicar transformaciones cuadráticas a elementos de curvas de trazado.
+breadcrumb-title: ""
+description: Utilice el nodo Transformar en trazado de cuádruple para aplicar transformaciones cuadráticas a los elementos de las curvas de trazado.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Quad Transform on Path
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Transformación cuádruple en trazado
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 29dd2e6adc826f63ee26defc0032b0e52d4e30fb
+title: Transforme cuádruple en trazado
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '182'
 ht-degree: 2%
-
 ---
 
-
-# Transformación cuádruple en trazado
+# Transforme cuádruple en trazado
 
 <table>
 <tr style="border: 0;">
@@ -53,7 +51,7 @@ Deforme trazados con 4 manejadores.
 
 |  |  |
 |:---|:---|
-| <b>Rutas</b> <i>Color</i> | Los trazados transformados. Puedes usar [rutas de vista previa](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para hacerte una idea de lo que representa el resultado, usar otro nodo de procesamiento de rutas o escribirlo en [rutas de acceso a spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para procesarlo aún más como splines. |
+| <b>Rutas</b> <i>Color</i> | Los trazados transformados. Puedes usar [vista previa de rutas](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) para hacerte una idea de lo que representa el resultado, usar otro nodo de procesamiento de rutas o escribirlo en una [ruta a la spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) para procesarla aún más como splines. |
 
 <a name="parameters"></a>
 
@@ -61,10 +59,10 @@ Deforme trazados con 4 manejadores.
 
 |  |  |
 |:---|:---|
-| <b>p00</b> <i>Float2</i> | Posición del control superior izquierdo. |
-| <b>p01</b> <i>Float2</i> | Posición del control superior derecho. |
-| <b>p02</b> <i>Float2</i> | Posición del control inferior izquierdo. |
-| <b>p03</b> <i>Float2</i> | Posición del control inferior derecho. |
+| <b>p00</b> <i>Flotante2</i> | Posición del control superior izquierdo. |
+| <b>p01</b> <i>Flotante2</i> | Posición del control superior derecho. |
+| <b>p02</b> <i>Flotante2</i> | Posición del control inferior izquierdo. |
+| <b>p03</b> <i>Flotante2</i> | Posición del control inferior derecho. |
 
 ## Ejemplos
 

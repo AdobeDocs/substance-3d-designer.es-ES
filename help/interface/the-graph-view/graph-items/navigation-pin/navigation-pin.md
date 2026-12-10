@@ -1,22 +1,20 @@
 ---
 helpx_url: "https://helpx.adobe.com/es/substance-3d-designer/interface/the-graph-view/graph-items/navigation-pin.html"
-breadcrumb-title: ''
-description: Utilice las ubicaciones de navegación en la vista de gráfico para saltar rápidamente entre diferentes ubicaciones en los gráficos de Substance 3D Designer.
+breadcrumb-title: ""
+description: Utilice los pin de navegación en la vista de gráfica para saltar rápidamente entre diferentes ubicaciones en los gráficos de Substance 3D Designer.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items > Pin
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Pin
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 01adf91721f742481a84e22a1fa0c22e5e0de887
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: a1a8bdb1edb8783023191adc10e4351c7e510782
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '234'
 ht-degree: 1%
-
 ---
-
 
 # Pin
 
@@ -24,12 +22,12 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Icono de borde de navegación](navigation-pin.resources/graphatomic-pin_1.png "Icono de borde de navegación")
+![Elemento de gráfico: Pin de navegación](../graph-items.resources/graphatomic_pin.png "Elemento de gráfico: Pin de navegación"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
-Una chincheta es un ayudante que le permite saltar rápidamente a través de ubicaciones específicas en gráficos.
+Un Pin es un ayudante que le permite saltar rápidamente a través de ubicaciones específicas en los gráficos.
 
 Puede establecer una etiqueta personalizada utilizando su propiedad <b>Description</b>.
 
@@ -37,45 +35,50 @@ Puede establecer una etiqueta personalizada utilizando su propiedad <b>Descripti
 </tr>
 </table>
 
-## Creación de ubicaciones
+## Creación de pin
 
-Los bordes se pueden crear de cualquiera de las siguientes maneras:
+Los pin se pueden crear de cualquiera de las siguientes maneras:
 
-+++Menú Nodo
-Presione <b>Barra espaciadora</b> en la vista Gráfica para abrir el <b>menú Nodo</b> y seleccione el elemento &quot;Pin&quot; en la lista.
++++ Menú Nodo
 
-Escriba &#39;pin&#39; en el campo de búsqueda para ver el elemento y encontrarlo más rápidamente.
+Presione **Barra espaciadora** en la vista Gráfica para abrir el **menú Nodo** y seleccione el elemento &quot;Pin&quot; en la lista.
 
-+++
-
-+++Método abreviado
-Si hay un método abreviado de teclado asignado al elemento &quot;Pin&quot; en [Preferencias](../../../../interface/preferences-window/preferences-window.md), presione ese método abreviado cuando la vista de gráficos esté seleccionada.
+Escriba &quot;pin&quot; en el campo de búsqueda para ver el elemento y encontrarlo más rápidamente.
 
 +++
 
-+++Menú contextual
-En la vista de gráficos, presione <b>RMB</b> en el espacio vacío y seleccione la opción <b>Agregar pin</b>.
++++ Método abreviado
+
+Si un método abreviado de teclado está asignado al elemento &quot;Pin&quot; en [Preferencias](../../../../interface/preferences-window/preferences-window.md), presione ese método abreviado cuando la vista de gráficos esté seleccionada.
 
 +++
 
-+++Barra de herramientas de gráficos
-En la barra de herramientas Vista de gráficos, haga clic en el botón &quot;Fijar&quot; en la <b>Paleta de nodos</b>.
++++ Menú contextual
+
+En la vista de gráficos, presione **RMB** en el espacio vacío y seleccione la opción **Agregar Pin**.
 
 +++
 
-+++Biblioteca
-En la biblioteca, seleccione la categoría <b>Elementos de gráfico</b> y, a continuación, arrastre y suelte el elemento &quot;Fijar&quot; en la vista de gráfico.
++++ Barra de herramientas de gráficos
+
+En la barra de herramientas Vista de gráficos, haga clic en el botón &quot;Pin&quot; en la **Paleta de nodos**.
+
++++
+
++++ Biblioteca
+
+En la biblioteca, seleccione la categoría **Elementos de gráfico** y, a continuación, arrastre y suelte el elemento &quot;Pin&quot; en la vista de gráficos.
 
 +++
 
 >[!TIP]
 >
-> Cuando se crea una chincheta, su propiedad &quot;Descripción&quot; gana enfoque automáticamente para que pueda editar inmediatamente el texto de la chincheta.
+> Cuando se crea un pin, su propiedad &#39;Description&#39; (Descripción) gana enfoque automáticamente para que pueda editar inmediatamente el texto del pin.
 
-## Saltar a chinchetas
+## Ir a pin
 
-En cualquier tipo de gráfico, al presionar <b>F2</b> se recorren todos los bordes de ese gráfico en orden de creación.
+En cualquier tipo de gráfico, al presionar **F2** se recorren todos los pin de ese gráfico en orden de creación.
 
-Los bordes se enmarcarán en la ventana gráfica al nivel de zoom actual.
+Los pin se enmarcarán en la ventana gráfica al nivel de zoom actual.
 
-![Posiciones: Saltar a chinchetas](navigation-pin.resources/graph-pin_jumping.gif "chinchetas: Saltar a ubicaciones")
+![Pin: Ir a pin](navigation-pin.resources/graph-pin_jumping.gif "Pin: Ir a pin"){width="80%" zoomable="yes" align="center"}

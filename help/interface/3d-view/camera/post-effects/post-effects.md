@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Efectos de posprocesamiento
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '726'
+source-wordcount: '727'
 ht-degree: 4%
 ---
 
@@ -22,9 +22,9 @@ ht-degree: 4%
 
 En las propiedades de la cámara, puede activar efectos de posprocesamiento para mejorar los renderizados o comprobar propiedades específicas del material.
 
-Estos efectos se desarrollan internamente y solo están disponibles para los procesadores Rasterizer y de Trazador de ruta de GPU [renderers](../../../../interface/3d-view/3d-renderers/3d-renderers.md).
+Estos efectos se desarrollan internamente y solo están disponibles para los procesadores Rasterizer y trazador de rutas de GPU [renderers](../../../../interface/3d-view/3d-renderers/3d-renderers.md).
 
-Cualquier efecto de publicación habilitado al guardar [recursos de escena 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) o [archivos de estado de escena](../../../../working-with-3d-scenes/working-with-3d-scenes.md) se guardará como parte del estado de escena.
+Cualquier efecto de publicación habilitado al guardar [recursos de escena 3D](../../../../resources/3d-scene-resource/3d-scene-resource.md) o [archivos de estado de escena](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) se guardará como parte del estado de escena.
 
 ## Asignación de tonos
 

@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Mapa de degradado
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -65,17 +64,14 @@ Se puede abrir desde las <b>propiedades</b> del nodo de Mapa de degradado de las
 * Haga clic en LMB en el botón <b>Editor de degradado</b>;
 * Haga doble clic en LMB en un pin de la barra de degradado. El pin en el que haga clic se seleccionará automáticamente en el Editor de degradado para que pueda editar directamente sus valores.
 
-![Editor de degradado](gradient-map.resources/image2017-2-17-16-13-5.png "Editor de degradado")
+![Editor de degradado](gradient-map.resources/gradient_editor.png "Editor de degradado")
 
 ### Edición de los pin de degradado
 
 Los colores y sus posiciones a lo largo del degradado se controlan mediante pin situados a lo largo de la barra de degradado.
 
-Cada pin establece un color en su posición a lo largo del degradado.
-
+Cada pin establece un color en su posición a lo largo del degradado.\
 Las partes del degradado anteriores y posteriores al primer y último pin se establecen en los colores de esos pin respectivamente.
-
-![Editor de degradado - Vista de degradado](gradient-map.resources/image2017-2-17-17-27-46.png "Editor de degradado - Vista de degradado")
 
 Los siguientes controles están disponibles para editar pin:
 
@@ -92,7 +88,7 @@ El nuevo pin se establecerá en el color del degradado en esa posición.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de degradado - Agregar pin](gradient-map.resources/move-pin.gif "Editor de degradado - Agregar pin")
+![Editor de degradado - Agregar pin](gradient-map.resources/insertpin.gif "Editor de degradado - Agregar pin")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ Mantenga presionada la tecla LMB y arrastre los pin seleccionados a lo largo de 
 
 También puede establecer la posición de un pin con un valor numérico seleccionándolo y utilizando el parámetro <b>Position</b>. La posición es un valor en el rango [0;1] donde 0 es el inicio del degradado y 1 es su final.
 
-![Editor de degradado: parámetro de posición del Pin](gradient-map.resources/image2015-8-27-13-56-2.png "Editor de degradado: parámetro de posición del Pin")
+![Editor de degradado: parámetro de posición del Pin](gradient-map.resources/pinposition.png "Editor de degradado: parámetro de posición del Pin")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de degradado - Mover pin](gradient-map.resources/movepin2.gif "Editor de degradado - Mover pin")
+![Editor de degradado - Mover pin](gradient-map.resources/movepin.gif "Editor de degradado - Mover pin")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ Refleja las posiciones de los pin seleccionados en el degradado.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de degradado: Invertir posiciones](gradient-map.resources/invert.gif "Editor de degradado: Invertir posiciones")
+![Editor de degradado - Invertir posiciones](gradient-map.resources/invert.gif "Editor de degradado - Invertir posiciones")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ Quita todos los pin de la barra de degradado.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editor de degradado - Borrar todo](gradient-map.resources/remove.gif "Editor de degradado - Borrar todo")
+![Editor de degradado - Borrar todo](gradient-map.resources/clearall.gif "Editor de degradado - Borrar todo")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ Este botón desaturará los colores establecidos en los pin seleccionados.
 ### Modos de interpolación
 
 Una vez configurados los pin, puede controlar cómo se transfieren los colores de un pin al siguiente mediante los modos de interpolación disponibles:
+
+![Editor de degradado - Modos de interpolación](gradient-map.resources/interpolationmodes.gif "Editor de degradado - Modos de interpolación")
 
 +++Lineal
 Modo de interpolación predeterminado: aplica una interpolación lineal simple entre cada pin, de modo que el degradado progresa uniformemente.
@@ -215,11 +213,11 @@ Esto da como resultado pasos duros entre colores y solo los colores establecidos
 
 +++
 
-### selector de color
+### Selector de color
 
-![Editor de degradado - Selector de color](gradient-map.resources/image2017-2-17-18-21-29.png "Editor de degradado - Selector de color")
+![Editor de degradado - Selector de color](gradient-map.resources/colorpicker.png "Editor de degradado - Selector de color")
 
-El Selector de color le permite definir un color de varias maneras:
+El selector de color le permite definir un color de varias maneras:
 
 * <b>Barra de degradado y tono</b>
 
@@ -232,7 +230,7 @@ El Selector de color le permite definir un color de varias maneras:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Selector de color: área de degradado y barra de tono](gradient-map.resources/colorpalette.gif "Selector de color: área de degradado y barra de tono")
+  ![Selector de color - Área de degradado y barra de tono](gradient-map.resources/colorpalette.gif "Selector de color - Área de degradado y barra de tono")
 
   </td>
   </tr>
@@ -251,7 +249,7 @@ El Selector de color le permite definir un color de varias maneras:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Selector de color: reguladores RGB, HSV y Alpha](gradient-map.resources/image2017-2-17-18-31-41.png "Selector de color: reguladores RGB, HSV y Alpha")
+  ![Selector de color: reguladores de RGB, HSV y Alpha](gradient-map.resources/sliders.png "Selector de color: reguladores de RGB, HSV y Alpha")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ La mitad inferior muestra el color utilizado anteriormente. Haga doble clic en L
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![Selector de color - Revertir color](gradient-map.resources/image2015-8-27-14-40-39.png "Selector de color - Revertir color")
+![Selector de color - Revertir color](gradient-map.resources/revertcolor.png "Selector de color - Revertir color")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ Además, las siguientes funciones están disponibles debajo de la miniatura de c
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Selector de color - Botones](gradient-map.resources/invert2.gif "Selector de color - Botones")
+![Selector de color - Botones](gradient-map.resources/colorthumb_buttons.gif "Selector de color - Botones")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ Además, las siguientes funciones están disponibles debajo de la miniatura de c
 
 El Cuentagotas de degradado es una de las características más útiles que ofrece este nodo, ya que puede crear degradados complejos simplemente dibujando una línea en una imagen de referencia.
 
-![Editor de degradado - Selector de degradado](gradient-map.resources/pickgradient.gif "Editor de degradado - Selector de degradado")
+![Editor de degradado - Selector de degradado](gradient-map.resources/gradient_eyedropper.gif "Editor de degradado - Selector de degradado")
 
 El regulador <b>Precisión</b> te ayudará a ajustar el degradado recién creado aumentando o disminuyendo el número de teclas: cuanto más bajos sean sus valores, más preciso será el degradado que coincida con los valores seleccionados.
 

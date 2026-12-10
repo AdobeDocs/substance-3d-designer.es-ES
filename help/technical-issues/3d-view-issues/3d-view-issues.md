@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Problemas de Vista 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1723'
+source-wordcount: '1727'
 ht-degree: 0%
 ---
 
@@ -41,13 +41,13 @@ Por ejemplo, los usuarios con una <b>Nvidia dGPU</b> pueden hacer lo siguiente:
 
 >[!WARNING]
 >
-> Tenga en cuenta que las GPU integradas (iGPU) *no son compatibles*. Puede obtener más información en la página [Requisitos del sistema](../../getting-started/system-requirements/system-requirements.md).
+> Tenga en cuenta que las GPU integradas (iGPU) *no son compatibles*. Puede obtener más información en la página [Requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Bajo rendimiento: Desplazamiento en mallas altas de polietileno
 
 ![(error)](3d-view-issues.resources/error.svg) **Problema**
 
-Al utilizar los nuevos procesadores 3D (rasterizador y Trazador de ruta de GPU), la vista 3D puede tener un rendimiento bajo al utilizar desplazamiento en mallas de poli alta.
+Al utilizar los nuevos procesadores 3D (rasterizador y trazador de rutas de GPU), la vista 3D puede tener un rendimiento bajo al utilizar desplazamiento en mallas de alta densidad.
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 
@@ -102,7 +102,7 @@ Versión 15.0 y posteriores
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) presentó nuestros nuevos [procesadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) internos que usan tecnologías modernas y, por lo tanto, no son compatibles con GPU más antiguas.
 
-Las GPU compatibles incluyen NVIDIA RTX serie 20 (Turing) o superior, según los [requisitos del sistema](../../getting-started/system-requirements/system-requirements.md) de Designer.
+Las GPU compatibles incluyen NVIDIA RTX serie 20 (Turing) o superior, según los [requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md) de Designer.
 
 Puede seguir utilizando el procesador OpenGL de forma predeterminada, utilizando la opción [new en la configuración del proyecto](../../interface/preferences-window/project-settings/project-settings.md):
 
@@ -132,7 +132,7 @@ En las versiones 15.0.0 y posteriores, el mensaje &quot;Procesador no compatible
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) presentó nuestros nuevos [procesadores 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) internos que usan tecnologías modernas y, por lo tanto, no son compatibles con GPU más antiguas.
 
-Las GPU compatibles incluyen NVIDIA RTX serie 20 (Turing) o superior, según los [requisitos del sistema](../../getting-started/system-requirements/system-requirements.md) de Designer.
+Las GPU compatibles incluyen NVIDIA RTX serie 20 (Turing) o superior, según los [requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md) de Designer.
 
 En la configuración predeterminada, la Vista 3D volverá automáticamente al procesador de OpenGL si la opción &quot;Procesador predeterminado&quot; está establecida en &quot;Predeterminado (procesador predefinido)&quot; en [Configuración del proyecto](../../interface/preferences-window/project-settings/project-settings.md).
 
@@ -213,13 +213,13 @@ Después de actualizar Designer a la versión 15.0.0, no puedo encontrar el par�
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 
-Al utilizar los nuevos procesadores (rasterizador y Trazador de ruta de GPU), el &quot;factor de teselación&quot; se encuentra en las propiedades de estos procesadores. En la Vista 3D, vaya a <b>Procesador > Editar configuración</b>. La propiedad se mostrará en el conjunto acoplado Propiedades.
+Al utilizar los nuevos procesadores (rasterizador y trazador de rutas de GPU), el &quot;factor de teselación&quot; se encuentra en las propiedades de estos procesadores. En la Vista 3D, vaya a <b>Procesador > Editar configuración</b>. La propiedad se mostrará en el conjunto acoplado Propiedades.
 
 >[!NOTE]
 >
 > El ámbito de la teselación varía según el procesador:
 > 
-> * Rasterizador/Trazador de ruta de GPU: un valor único aplicado global a toda la escena.
+> * Rasterizador/rastreador de ruta de GPU: un valor único aplicado global a toda la escena.
 > * OpenGL: un valor por material.
 > * Iray: un valor por malla.
 
@@ -231,7 +231,7 @@ El sombreado de los objetos se basa en sus vectores normales, tangentes y binorm
 
 Por ejemplo, una escala de 2 y un sesgo de -1 adapta el valor x de `[0, 1]` a `[-1, 1]` de esta forma: `x * 2 - 1`.
 
-Designer no aplica una escala ni un sesgo normales a menos que se especifiquen mediante una malla 3D. Si falta esa información, se genera una advertencia en la consola al [reemplazar cualquiera de sus materiales](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md):
+Designer no aplica una escala ni un sesgo normales a menos que se especifiquen mediante una malla 3D. Si falta esa información, se genera una advertencia en la consola al [reemplazar cualquiera de sus materiales](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer no aplica una escala ni un sesgo normales a menos que se especifiquen m
 
 Para escenas exportadas a formatos USD hace un tiempo: Vuelva a exportar la escena con una versión reciente de USD, que incluirá los datos necesarios. Preste atención a las propiedades relacionadas con la escala normal y el sesgo, si los hay, lo que dependerá del software utilizado para exportar la escena.
 
-Cuando [se reemplaza un material](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), Designer procesa la malla y calcula los datos que faltan en relación con sus normales, tangentes y binormales. Si la escala y el sesgo predeterminados de Designer coinciden con los requeridos para la malla, la malla se verá correcta cuando se reemplace.
+Cuando [se reemplaza un material](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), Designer procesa la malla y calcula los datos que faltan en relación con sus normales, tangentes y binormales. Si la escala y el sesgo predeterminados de Designer coinciden con los requeridos para la malla, la malla se verá correcta cuando se reemplace.
 
 ## Bloqueo al iniciar la Vista 3D
 
@@ -252,7 +252,7 @@ Designer crea bloqueos en el momento de iniciar el Vista 3D, al crear un proyect
 
 ![(marca)](3d-view-issues.resources/check.svg) **Pasos recomendados**
 
-Primero, asegúrate de que tu sistema cumple con los [requisitos del sistema](../../getting-started/system-requirements/system-requirements.md) de Designer.
+Primero, asegúrate de que tu sistema cumple con los [requisitos del sistema](../../before-you-start/system-requirements/system-requirements.md) de Designer.
 
 A continuación, actualice los controladores gráficos. Puede encontrar los controladores más recientes para la GPU siguiendo estos vínculos:   [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  | [AMD](https://www.amd.com/en/support)  | [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 

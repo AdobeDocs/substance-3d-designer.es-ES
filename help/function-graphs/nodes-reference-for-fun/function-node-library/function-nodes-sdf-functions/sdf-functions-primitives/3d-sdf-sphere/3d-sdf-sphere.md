@@ -1,24 +1,24 @@
 ---
 title: Esfera
 description: Designer > Substance > Referencia de nodos para Substance > Biblioteca de nodos > Función SDF > Primitiva > Esfera
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '103'
-ht-degree: 3%
+source-wordcount: '105'
+ht-degree: 5%
 ---
 
 # Esfera
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icono de esfera](./3d-sdf-sphere.png "Esfera")
 
-<b>En:</b> Función SDF > Primitiva
+**En:** Función SDF > Primitiva
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descripción
 
@@ -28,16 +28,14 @@ Una Función SDF para una esfera simple.
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../working-with-sdf-functions.md)
+> Para obtener más información sobre conceptos y flujos de trabajo que implican Funciones SDF, vaya a la página dedicada: [Trabajando con Funciones SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Entradas
 
-|  |  |
+| Nombre | Descripción |
 | :--- | :--- |
-| <b>Radio</b> *Flotante* | El radio de la esfera.<br><br><i>Valor predeterminado: 0,5</i> |
-| <b>Posición central</b> *Flotante3* | Posición del espacio de entorno del giro de la esfera.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
-| <b>P</b> *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |
+| **Radio** *Flotante* | El radio de la esfera.<br><br><i>Valor predeterminado: 0,5</i> |
+| **Posición central** *Flotante* | Posición del espacio de entorno del giro de la esfera.<br><br><i>Valor predeterminado: (0, 0, 0)</i> |
+| **P** *Flotante3* | La posición espacial mundial transformada. Utilice esta entrada para aplicar transformaciones adicionales mediante los nodos <b>Desplazamiento P</b> y <b>Rotar P</b>.<br><br><i>Valor predeterminado: La posición espacial mundial sin transformar.</i> |
