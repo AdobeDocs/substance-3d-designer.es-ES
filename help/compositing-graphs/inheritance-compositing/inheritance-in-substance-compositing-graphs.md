@@ -250,7 +250,7 @@ Las letras representan *conjuntos separados* de parámetros base y deben ayudar 
 ## Proyecto de muestra
 
 <table style="border: 0">
-{{sample-legacy}}
+{{sample-inheritance}}
 </table>
 
 ## Solución de problemas de herencia
