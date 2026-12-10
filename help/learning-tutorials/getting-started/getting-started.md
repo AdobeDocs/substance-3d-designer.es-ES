@@ -22,5 +22,5 @@ Recomendamos a los nuevos usuarios que sigan nuestra [serie de tutoriales](https
 ## Archivos de proyecto
 
 <table style="border: 0">
-{{sample-ornate-structure}}
+{{sample-ornate-fabric}}
 </table>
