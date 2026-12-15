@@ -10,15 +10,35 @@ helpx_tags: ""
 title: Todos los cambios
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
+source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
 workflow-type: tm+mt
-source-wordcount: '32856'
+source-wordcount: '32988'
 ht-degree: 0%
 ---
 
 # Todos los cambios
 
 ## Versión 16
+
+### 16.1.1
+
+*(versión 15 de diciembre de 2026)*
+
+**Agregado:**
+
+* [Motor] Actualice Substance Engine a la versión 9.8.0.
+* [Export]&#x200B;[MaterialX] Acoplar la estructura de gráficos exportada para simplificar la edición en aplicaciones de terceros
+
+**Corregido:**
+
+* [Vista 3D] [MacOS] Pérdida de memoria al actualizar texturas con el rasterizador o el rastreador de rutas de GPU
+* [Export]&#x200B;[MaterialX] Falta la salida de escala de Height en el gráfico de desplazamiento exportado
+* Los nodos de Mapa de normales [Export]&#x200B;[MaterialX] utilizan un tipo de entrada incorrecto
+* [Biblioteca] Las mesas de trabajo de Illustrator solo aparecen después de importar el archivo de origen en un paquete
+* [Biblioteca] Las miniaturas no se actualizan para los nombres de archivo que contienen determinados caracteres Unicode no canónicos
+* [Propiedades] Las ediciones consecutivas en los parámetros de enumeración en instancias de gráficos no se registran individualmente en el historial de deshacer
+* [Resources] No se pueden importar archivos de Photoshop con caracteres especiales en sus nombres
+* [Resources] No se pueden importar archivos de Illustrator con caracteres especiales en sus nombres
 
 ### 16.1.0
 

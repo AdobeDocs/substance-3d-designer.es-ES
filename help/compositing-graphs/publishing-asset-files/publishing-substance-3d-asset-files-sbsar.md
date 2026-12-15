@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Publicación de archivos de activos de Substance 3D (SBSAR)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1238'
 ht-degree: 2%
@@ -30,7 +30,7 @@ es conveniente tener en cuenta lo siguiente al publicar un gráfico de Substance
 
 * Usted<b> publica un paquete</b>, con todo su contenido, no un [gráfico de Substance](../../compositing-graphs/substance-compositing-graphs.md) individual. A continuación, un recurso de Substance 3D le permite generar contenido a partir de todos los gráficos de Substance dentro de este paquete.
 * Los paquetes publicados son <b>completamente independientes</b>: todos los recursos necesarios se incrustan en el archivo. Esto significa que son mucho más fáciles de compartir que SBS archivos.
-* El resultado de los recursos de Substance 3D puede ser <b>completamente dinámico</b>. [La resolución no está establecida; se pueden modificar los parámetros expuestos.](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md) Sin embargo, ya no es posible editar el gráfico.
+* El resultado de los recursos de Substance 3D puede ser <b>completamente dinámico</b>. [La resolución no está establecida; se pueden modificar los parámetros expuestos.](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) Sin embargo, ya no es posible editar el gráfico.
 * Los recursos de Substance 3D se pueden usar fuera de Designer, en todos los productos de Adobe de Substance 3D, Adobe Dimension y cualquier otra aplicación que tenga [Substance integration](https://experienceleague.adobe.com/es/docs/substance-3d/ecosystem/home).
 * Publicar es diferente de [Exportar](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md), asegúrate de entender bien la diferencia.
 
