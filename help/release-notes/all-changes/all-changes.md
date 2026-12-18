@@ -10,15 +10,24 @@ helpx_tags: ""
 title: Todos los cambios
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # Todos los cambios
 
 ## Versión 16
+
+### 16.1.2
+
+*(versión 18 de diciembre de 2026)*
+
+**Corregido:**
+
+* [Graph] Los atributos de Modelo de material y tipo de gráfico no se guardan correctamente al editarlos en Propiedades
+* [Graph] Velocidad de marco reducida al realizar panorámicas o aplicar zoom en gráficos de funciones con aproximadamente 50 o más nodos visibles
 
 ### 16.1.1
 
